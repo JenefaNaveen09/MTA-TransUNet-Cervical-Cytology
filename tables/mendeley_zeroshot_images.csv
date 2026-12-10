@@ -1,0 +1,2878 @@
+model,image,label,score
+MTA-TransUNet (proposed),HSIL_10-1-_jpg,1,0.9139912128448486
+MTA-TransUNet (proposed),HSIL_2-6-_jpg,1,0.9012382626533508
+MTA-TransUNet (proposed),HSIL_4-13-_jpg,1,0.5386021137237549
+MTA-TransUNet (proposed),HSIL_5-13-_jpg,1,0.8928475975990295
+MTA-TransUNet (proposed),HSIL_6-14-_jpg,1,0.892691969871521
+MTA-TransUNet (proposed),HSIL_6-25-_jpg,1,0.9474188685417175
+MTA-TransUNet (proposed),HSIL_6-3-_jpg,1,0.9822219610214233
+MTA-TransUNet (proposed),HSIL_6-8-_jpg,1,0.729904294013977
+MTA-TransUNet (proposed),HSIL_7-5-_jpg,1,0.7721757292747498
+MTA-TransUNet (proposed),HSIL_7-8-_jpg,1,0.96323561668396
+MTA-TransUNet (proposed),HSIL_8-2-_jpg,1,0.7579374313354492
+MTA-TransUNet (proposed),LSIL_1-14-_jpg,1,0.6311246156692505
+MTA-TransUNet (proposed),LSIL_1-17-_jpg,1,0.1944141983985901
+MTA-TransUNet (proposed),LSIL_1-19-_jpg,1,0.05406717211008072
+MTA-TransUNet (proposed),LSIL_1-26-_jpg,1,0.08755313605070114
+MTA-TransUNet (proposed),LSIL_1-4-_jpg,1,0.07292936742305756
+MTA-TransUNet (proposed),LSIL_1-8-_jpg,1,0.015785161405801773
+MTA-TransUNet (proposed),LSIL_2-1-_jpg,1,0.3288511633872986
+MTA-TransUNet (proposed),LSIL_2-14-_jpg,1,0.45971745252609253
+MTA-TransUNet (proposed),LSIL_2-20-_jpg,1,0.7427716255187988
+MTA-TransUNet (proposed),LSIL_3-26-_jpg,1,0.890543520450592
+MTA-TransUNet (proposed),LSIL_4-17-_jpg,1,0.9333083033561707
+MTA-TransUNet (proposed),NL_10_-13-_jpg,0,0.6487746834754944
+MTA-TransUNet (proposed),NL_10_-14-_jpg,0,0.09175602346658707
+MTA-TransUNet (proposed),NL_10_-5-_jpg,0,0.9839718341827393
+MTA-TransUNet (proposed),NL_11_-2-_jpg,0,0.011644601821899414
+MTA-TransUNet (proposed),NL_11_-6-_jpg,0,0.00977188628166914
+MTA-TransUNet (proposed),NL_11_-8-_jpg,0,0.010268187150359154
+MTA-TransUNet (proposed),NL_12_-2-_jpg,0,0.7240456342697144
+MTA-TransUNet (proposed),NL_14_-12-_jpg,0,0.5960692763328552
+MTA-TransUNet (proposed),NL_14_-22-_jpg,0,0.08999382704496384
+MTA-TransUNet (proposed),NL_15_-12-_jpg,0,0.6136045455932617
+MTA-TransUNet (proposed),NL_16_-6-_jpg,0,0.4591894745826721
+MTA-TransUNet (proposed),NL_17_-10-_jpg,0,0.1656426042318344
+MTA-TransUNet (proposed),NL_17_-13-_jpg,0,0.04465562477707863
+MTA-TransUNet (proposed),NL_17_-5-_jpg,0,0.08700653165578842
+MTA-TransUNet (proposed),NL_17_-6-_jpg,0,0.5107026100158691
+MTA-TransUNet (proposed),NL_17_-8-_jpg,0,0.07638625055551529
+MTA-TransUNet (proposed),NL_18_-5-_jpg,0,0.04377034679055214
+MTA-TransUNet (proposed),NL_19_-5-_jpg,0,0.015637682750821114
+MTA-TransUNet (proposed),NL_1_-4-_jpg,0,0.01027381420135498
+MTA-TransUNet (proposed),NL_21_-3-_jpg,0,0.0114045524969697
+MTA-TransUNet (proposed),NL_22_-13-_jpg,0,0.020792797207832336
+MTA-TransUNet (proposed),NL_22_-2-_jpg,0,0.013528958894312382
+MTA-TransUNet (proposed),NL_23_-2-_jpg,0,0.5696457624435425
+MTA-TransUNet (proposed),NL_23_-8-_jpg,0,0.4506681561470032
+MTA-TransUNet (proposed),NL_24_-10-_jpg,0,0.4799436926841736
+MTA-TransUNet (proposed),NL_24_-6-_jpg,0,0.9463263154029846
+MTA-TransUNet (proposed),NL_25_-4-_jpg,0,0.8603751063346863
+MTA-TransUNet (proposed),NL_25_-5-_jpg,0,0.5443339943885803
+MTA-TransUNet (proposed),NL_26_-12-_jpg,0,0.010071615688502789
+MTA-TransUNet (proposed),NL_26_-9-_jpg,0,0.016419792547822
+MTA-TransUNet (proposed),NL_28_-12-_jpg,0,0.8575021624565125
+MTA-TransUNet (proposed),NL_29_-14-_jpg,0,0.08309654891490936
+MTA-TransUNet (proposed),NL_2_-12-_jpg,0,0.011122067458927631
+MTA-TransUNet (proposed),NL_2_-19-_jpg,0,0.013898401521146297
+MTA-TransUNet (proposed),NL_31_-4-_jpg,0,0.5715484619140625
+MTA-TransUNet (proposed),NL_31_-5-_jpg,0,0.1395675539970398
+MTA-TransUNet (proposed),NL_32_-13-_jpg,0,0.009864275343716145
+MTA-TransUNet (proposed),NL_32_-8-_jpg,0,0.014657270163297653
+MTA-TransUNet (proposed),NL_33_-1-_jpg,0,0.0112776393070817
+MTA-TransUNet (proposed),NL_33_-11-_jpg,0,0.011066000908613205
+MTA-TransUNet (proposed),NL_33_-15-_jpg,0,0.019042860716581345
+MTA-TransUNet (proposed),NL_34_-13-_jpg,0,0.009789491072297096
+MTA-TransUNet (proposed),NL_34_-6-_jpg,0,0.18628759682178497
+MTA-TransUNet (proposed),NL_35_-11-_jpg,0,0.011344637721776962
+MTA-TransUNet (proposed),NL_35_-8-_jpg,0,0.22593972086906433
+MTA-TransUNet (proposed),NL_36_-11-_jpg,0,0.018800947815179825
+MTA-TransUNet (proposed),NL_36_-6-_jpg,0,0.019426768645644188
+MTA-TransUNet (proposed),NL_36_-8-_jpg,0,0.012476214207708836
+MTA-TransUNet (proposed),NL_37_-16-_jpg,0,0.15441589057445526
+MTA-TransUNet (proposed),NL_38_-2-_jpg,0,0.2832725942134857
+MTA-TransUNet (proposed),NL_3_-2-_jpg,0,0.16419222950935364
+MTA-TransUNet (proposed),NL_3_-5-_jpg,0,0.5539914965629578
+MTA-TransUNet (proposed),NL_40_-2-_jpg,0,0.5418806672096252
+MTA-TransUNet (proposed),NL_42_-10-_jpg,0,0.6588180065155029
+MTA-TransUNet (proposed),NL_42_-16-_jpg,0,0.016397858038544655
+MTA-TransUNet (proposed),NL_42_-4-_jpg,0,0.027939030900597572
+MTA-TransUNet (proposed),NL_43_-1-_jpg,0,0.07934071868658066
+MTA-TransUNet (proposed),NL_4_-1-_jpg,0,0.22205513715744019
+MTA-TransUNet (proposed),NL_4_-3-_jpg,0,0.1780034750699997
+MTA-TransUNet (proposed),NL_5_-1-_jpg,0,0.30798137187957764
+MTA-TransUNet (proposed),NL_6_-4-_jpg,0,0.020008495077490807
+MTA-TransUNet (proposed),NL_7_-10-_jpg,0,0.022214533761143684
+MTA-TransUNet (proposed),NL_7_-13-_jpg,0,0.06501700729131699
+MTA-TransUNet (proposed),NL_7_-5-_jpg,0,0.23967792093753815
+MTA-TransUNet (proposed),NL_9_-11-_jpg,0,0.014117693528532982
+MTA-TransUNet (proposed),NL_9_-6-_jpg,0,0.13953737914562225
+MTA-TransUNet (proposed),NL_9_-8-_jpg,0,0.011428281664848328
+MTA-TransUNet (proposed),SCC_3-1-_jpg,1,0.9741047024726868
+MTA-TransUNet (proposed),SCC_3-8-_jpg,1,0.6771926879882812
+MTA-TransUNet (proposed),scc_1-10-_jpg,1,0.23345495760440826
+MTA-TransUNet (proposed),scc_1-18-_jpg,1,0.8797640800476074
+MTA-TransUNet (proposed),scc_2-2-_jpg,1,0.9877831339836121
+MTA-TransUNet (proposed),scc_2-22-_jpg,1,0.9908892512321472
+MTA-TransUNet (proposed),scc_2-25-_jpg,1,0.9838995933532715
+MTA-TransUNet (proposed),scc_2-26-_jpg,1,0.9909902215003967
+MTA-TransUNet (proposed),HSIL_1-1-_jpg,1,0.9494399428367615
+MTA-TransUNet (proposed),HSIL_1-11-_jpg,1,0.4525485932826996
+MTA-TransUNet (proposed),HSIL_1-12-_jpg,1,0.9253877997398376
+MTA-TransUNet (proposed),HSIL_1-13-_jpg,1,0.9650396108627319
+MTA-TransUNet (proposed),HSIL_1-14-_jpg,1,0.7524279952049255
+MTA-TransUNet (proposed),HSIL_1-15-_jpg,1,0.9763059616088867
+MTA-TransUNet (proposed),HSIL_1-2-_jpg,1,0.6951408982276917
+MTA-TransUNet (proposed),HSIL_1-3-_jpg,1,0.9173073172569275
+MTA-TransUNet (proposed),HSIL_1-5-_jpg,1,0.7998332977294922
+MTA-TransUNet (proposed),HSIL_1-6-_jpg,1,0.7909721732139587
+MTA-TransUNet (proposed),HSIL_1-7-_jpg,1,0.9346267580986023
+MTA-TransUNet (proposed),HSIL_1-8-_jpg,1,0.8436307311058044
+MTA-TransUNet (proposed),HSIL_1-9-_jpg,1,0.9412990212440491
+MTA-TransUNet (proposed),HSIL_10-11-_jpg,1,0.6679551601409912
+MTA-TransUNet (proposed),HSIL_10-12-_jpg,1,0.8509750962257385
+MTA-TransUNet (proposed),HSIL_10-14-_jpg,1,0.9762035608291626
+MTA-TransUNet (proposed),HSIL_10-15-_jpg,1,0.9735530018806458
+MTA-TransUNet (proposed),HSIL_10-16-_jpg,1,0.949644148349762
+MTA-TransUNet (proposed),HSIL_10-17-_jpg,1,0.7641547918319702
+MTA-TransUNet (proposed),HSIL_10-18-_jpg,1,0.9570852518081665
+MTA-TransUNet (proposed),HSIL_10-2-_jpg,1,0.8705756068229675
+MTA-TransUNet (proposed),HSIL_10-3-_jpg,1,0.9635964035987854
+MTA-TransUNet (proposed),HSIL_10-4-_jpg,1,0.946781575679779
+MTA-TransUNet (proposed),HSIL_10-6-_jpg,1,0.8573524951934814
+MTA-TransUNet (proposed),HSIL_10-7-_jpg,1,0.9300516247749329
+MTA-TransUNet (proposed),HSIL_10-8-_jpg,1,0.7785091996192932
+MTA-TransUNet (proposed),HSIL_2-1-_jpg,1,0.8845520615577698
+MTA-TransUNet (proposed),HSIL_2-10-_jpg,1,0.8643680810928345
+MTA-TransUNet (proposed),HSIL_2-11-1-_jpg,1,0.8835986256599426
+MTA-TransUNet (proposed),HSIL_2-12-1-_jpg,1,0.9208541512489319
+MTA-TransUNet (proposed),HSIL_2-14-1-_jpg,1,0.9330572485923767
+MTA-TransUNet (proposed),HSIL_2-17-1-_jpg,1,0.8588131666183472
+MTA-TransUNet (proposed),HSIL_2-19-1-_jpg,1,0.8335198163986206
+MTA-TransUNet (proposed),HSIL_2-2-_jpg,1,0.9551878571510315
+MTA-TransUNet (proposed),HSIL_2-3-_jpg,1,0.9003418684005737
+MTA-TransUNet (proposed),HSIL_2-4-_jpg,1,0.9662913084030151
+MTA-TransUNet (proposed),HSIL_2-5-_jpg,1,0.9624296426773071
+MTA-TransUNet (proposed),HSIL_2-7-_jpg,1,0.8698480129241943
+MTA-TransUNet (proposed),HSIL_2-8-_jpg,1,0.927136242389679
+MTA-TransUNet (proposed),HSIL_2-9-_jpg,1,0.5897490978240967
+MTA-TransUNet (proposed),HSIL_3-2-_jpg,1,0.9445558786392212
+MTA-TransUNet (proposed),HSIL_3-3-_jpg,1,0.773326575756073
+MTA-TransUNet (proposed),HSIL_3-4-_jpg,1,0.2893424928188324
+MTA-TransUNet (proposed),HSIL_3-5-_jpg,1,0.7420668005943298
+MTA-TransUNet (proposed),HSIL_4-1-_jpg,1,0.9120635986328125
+MTA-TransUNet (proposed),HSIL_4-10-_jpg,1,0.07389281690120697
+MTA-TransUNet (proposed),HSIL_4-11-_jpg,1,0.5631063580513
+MTA-TransUNet (proposed),HSIL_4-12-_jpg,1,0.48579302430152893
+MTA-TransUNet (proposed),HSIL_4-14-_jpg,1,0.7688807845115662
+MTA-TransUNet (proposed),HSIL_4-15-_jpg,1,0.4300261437892914
+MTA-TransUNet (proposed),HSIL_4-17-_jpg,1,0.9841306805610657
+MTA-TransUNet (proposed),HSIL_4-3-_jpg,1,0.809422492980957
+MTA-TransUNet (proposed),HSIL_4-4-_jpg,1,0.7656632661819458
+MTA-TransUNet (proposed),HSIL_4-5-_jpg,1,0.7384064197540283
+MTA-TransUNet (proposed),HSIL_4-6-_jpg,1,0.18618974089622498
+MTA-TransUNet (proposed),HSIL_4-7-_jpg,1,0.76416015625
+MTA-TransUNet (proposed),HSIL_4-8-_jpg,1,0.7527156472206116
+MTA-TransUNet (proposed),HSIL_5-1-_jpg,1,0.9027000069618225
+MTA-TransUNet (proposed),HSIL_5-10-_jpg,1,0.9350020289421082
+MTA-TransUNet (proposed),HSIL_5-11-_jpg,1,0.8212037682533264
+MTA-TransUNet (proposed),HSIL_5-12-_jpg,1,0.9507747292518616
+MTA-TransUNet (proposed),HSIL_5-14-_jpg,1,0.8481460213661194
+MTA-TransUNet (proposed),HSIL_5-15-_jpg,1,0.9620836973190308
+MTA-TransUNet (proposed),HSIL_5-16-_jpg,1,0.9547306895256042
+MTA-TransUNet (proposed),HSIL_5-17-_jpg,1,0.9308143854141235
+MTA-TransUNet (proposed),HSIL_5-18-_jpg,1,0.9587094783782959
+MTA-TransUNet (proposed),HSIL_5-19-_jpg,1,0.9567187428474426
+MTA-TransUNet (proposed),HSIL_5-21-_jpg,1,0.8557763695716858
+MTA-TransUNet (proposed),HSIL_5-22-_jpg,1,0.9136233925819397
+MTA-TransUNet (proposed),HSIL_5-3-_jpg,1,0.7673895359039307
+MTA-TransUNet (proposed),HSIL_5-4-_jpg,1,0.9186106324195862
+MTA-TransUNet (proposed),HSIL_5-5-_jpg,1,0.8195774555206299
+MTA-TransUNet (proposed),HSIL_5-6-_jpg,1,0.835063099861145
+MTA-TransUNet (proposed),HSIL_5-7-_jpg,1,0.9070603251457214
+MTA-TransUNet (proposed),HSIL_5-8-_jpg,1,0.9430376291275024
+MTA-TransUNet (proposed),HSIL_5-9-_jpg,1,0.9640375375747681
+MTA-TransUNet (proposed),HSIL_6-1-_jpg,1,0.8502070307731628
+MTA-TransUNet (proposed),HSIL_6-10-_jpg,1,0.6943519115447998
+MTA-TransUNet (proposed),HSIL_6-12-_jpg,1,0.9590842127799988
+MTA-TransUNet (proposed),HSIL_6-13-_jpg,1,0.29925665259361267
+MTA-TransUNet (proposed),HSIL_6-15-_jpg,1,0.7712159752845764
+MTA-TransUNet (proposed),HSIL_6-16-_jpg,1,0.9376710057258606
+MTA-TransUNet (proposed),HSIL_6-17-_jpg,1,0.6960845589637756
+MTA-TransUNet (proposed),HSIL_6-18-_jpg,1,0.8645745515823364
+MTA-TransUNet (proposed),HSIL_6-2-_jpg,1,0.8797796964645386
+MTA-TransUNet (proposed),HSIL_6-20-_jpg,1,0.8063031435012817
+MTA-TransUNet (proposed),HSIL_6-24-_jpg,1,0.9730003476142883
+MTA-TransUNet (proposed),HSIL_6-26-_jpg,1,0.975601077079773
+MTA-TransUNet (proposed),HSIL_6-28-_jpg,1,0.950221836566925
+MTA-TransUNet (proposed),HSIL_6-4-_jpg,1,0.9156347513198853
+MTA-TransUNet (proposed),HSIL_6-6-_jpg,1,0.6803287863731384
+MTA-TransUNet (proposed),HSIL_6-7-_jpg,1,0.882053017616272
+MTA-TransUNet (proposed),HSIL_6-9-_jpg,1,0.8759101629257202
+MTA-TransUNet (proposed),HSIL_7-1-_jpg,1,0.9622800350189209
+MTA-TransUNet (proposed),HSIL_7-10-_jpg,1,0.9911280870437622
+MTA-TransUNet (proposed),HSIL_7-12-_jpg,1,0.9818044304847717
+MTA-TransUNet (proposed),HSIL_7-13-_jpg,1,0.9656157493591309
+MTA-TransUNet (proposed),HSIL_7-14-_jpg,1,0.9715709090232849
+MTA-TransUNet (proposed),HSIL_7-2-_jpg,1,0.7456988096237183
+MTA-TransUNet (proposed),HSIL_7-3-_jpg,1,0.9805536866188049
+MTA-TransUNet (proposed),HSIL_7-4-_jpg,1,0.9858383536338806
+MTA-TransUNet (proposed),HSIL_7-6-_jpg,1,0.9277516007423401
+MTA-TransUNet (proposed),HSIL_7-7-_jpg,1,0.9165344834327698
+MTA-TransUNet (proposed),HSIL_7-9-_jpg,1,0.9870119690895081
+MTA-TransUNet (proposed),HSIL_8-1-_jpg,1,0.9739608764648438
+MTA-TransUNet (proposed),HSIL_8-10-_jpg,1,0.963736355304718
+MTA-TransUNet (proposed),HSIL_8-11-_jpg,1,0.9229113459587097
+MTA-TransUNet (proposed),HSIL_8-12-_jpg,1,0.8794965744018555
+MTA-TransUNet (proposed),HSIL_8-13-_jpg,1,0.9827266335487366
+MTA-TransUNet (proposed),HSIL_8-14-_jpg,1,0.9700120687484741
+MTA-TransUNet (proposed),HSIL_8-5-_jpg,1,0.9332056045532227
+MTA-TransUNet (proposed),HSIL_8-6-_jpg,1,0.8371490240097046
+MTA-TransUNet (proposed),HSIL_8-7-_jpg,1,0.9609475135803223
+MTA-TransUNet (proposed),HSIL_8-8-_jpg,1,0.9618514180183411
+MTA-TransUNet (proposed),HSIL_8-9-_jpg,1,0.9788374304771423
+MTA-TransUNet (proposed),HSIL_9-1-_jpg,1,0.7975608110427856
+MTA-TransUNet (proposed),HSIL_9-2-_jpg,1,0.9733325839042664
+MTA-TransUNet (proposed),HSIL_9-3-_jpg,1,0.9704248905181885
+MTA-TransUNet (proposed),HSIL_9-4-_jpg,1,0.9455517530441284
+MTA-TransUNet (proposed),HSIL_9-5-_jpg,1,0.7228649854660034
+MTA-TransUNet (proposed),HSIL_9-6-_jpg,1,0.8798612356185913
+MTA-TransUNet (proposed),HSIL_9-7-_jpg,1,0.9730675220489502
+MTA-TransUNet (proposed),LSIL_1-1-_jpg,1,0.030853498727083206
+MTA-TransUNet (proposed),LSIL_1-10-_jpg,1,0.03083037957549095
+MTA-TransUNet (proposed),LSIL_1-11-_jpg,1,0.290487140417099
+MTA-TransUNet (proposed),LSIL_1-12-_jpg,1,0.08020572364330292
+MTA-TransUNet (proposed),LSIL_1-15-_jpg,1,0.027175024151802063
+MTA-TransUNet (proposed),LSIL_1-16-_jpg,1,0.07798916846513748
+MTA-TransUNet (proposed),LSIL_1-2-_jpg,1,0.028260724619030952
+MTA-TransUNet (proposed),LSIL_1-20-_jpg,1,0.071275494992733
+MTA-TransUNet (proposed),LSIL_1-21-_jpg,1,0.034063152968883514
+MTA-TransUNet (proposed),LSIL_1-22-_jpg,1,0.06133001670241356
+MTA-TransUNet (proposed),LSIL_1-23-_jpg,1,0.37181609869003296
+MTA-TransUNet (proposed),LSIL_1-24-_jpg,1,0.2759348154067993
+MTA-TransUNet (proposed),LSIL_1-25-_jpg,1,0.11015398800373077
+MTA-TransUNet (proposed),LSIL_1-27-_jpg,1,0.3199315071105957
+MTA-TransUNet (proposed),LSIL_1-3-_jpg,1,0.07731066644191742
+MTA-TransUNet (proposed),LSIL_1-5-_jpg,1,0.8118906617164612
+MTA-TransUNet (proposed),LSIL_1-6-_jpg,1,0.04645300656557083
+MTA-TransUNet (proposed),LSIL_2-10-_jpg,1,0.8623742461204529
+MTA-TransUNet (proposed),LSIL_2-11-_jpg,1,0.45557671785354614
+MTA-TransUNet (proposed),LSIL_2-13-_jpg,1,0.07282108813524246
+MTA-TransUNet (proposed),LSIL_2-15-_jpg,1,0.2692554295063019
+MTA-TransUNet (proposed),LSIL_2-16-_jpg,1,0.2733211815357208
+MTA-TransUNet (proposed),LSIL_2-17-_jpg,1,0.11416947841644287
+MTA-TransUNet (proposed),LSIL_2-18-_jpg,1,0.6370004415512085
+MTA-TransUNet (proposed),LSIL_2-19-_jpg,1,0.1571277678012848
+MTA-TransUNet (proposed),LSIL_2-2-_jpg,1,0.08098568767309189
+MTA-TransUNet (proposed),LSIL_2-21-_jpg,1,0.33213573694229126
+MTA-TransUNet (proposed),LSIL_2-3-_jpg,1,0.24361567199230194
+MTA-TransUNet (proposed),LSIL_2-4-_jpg,1,0.35608699917793274
+MTA-TransUNet (proposed),LSIL_2-5-_jpg,1,0.1110561415553093
+MTA-TransUNet (proposed),LSIL_2-6-_jpg,1,0.5340809226036072
+MTA-TransUNet (proposed),LSIL_2-7-_jpg,1,0.15965010225772858
+MTA-TransUNet (proposed),LSIL_2-9-_jpg,1,0.7057970762252808
+MTA-TransUNet (proposed),LSIL_3-1-_jpg,1,0.9532384276390076
+MTA-TransUNet (proposed),LSIL_3-10-_jpg,1,0.9583387970924377
+MTA-TransUNet (proposed),LSIL_3-11-_jpg,1,0.6361563801765442
+MTA-TransUNet (proposed),LSIL_3-12-_jpg,1,0.898337185382843
+MTA-TransUNet (proposed),LSIL_3-14-_jpg,1,0.9654847383499146
+MTA-TransUNet (proposed),LSIL_3-15-_jpg,1,0.9247990250587463
+MTA-TransUNet (proposed),LSIL_3-16-_jpg,1,0.9779300093650818
+MTA-TransUNet (proposed),LSIL_3-17-_jpg,1,0.9159983992576599
+MTA-TransUNet (proposed),LSIL_3-18-_jpg,1,0.9515702128410339
+MTA-TransUNet (proposed),LSIL_3-19-_jpg,1,0.9260817766189575
+MTA-TransUNet (proposed),LSIL_3-2-_jpg,1,0.6300938129425049
+MTA-TransUNet (proposed),LSIL_3-23-_jpg,1,0.5590943694114685
+MTA-TransUNet (proposed),LSIL_3-24-_jpg,1,0.9753623008728027
+MTA-TransUNet (proposed),LSIL_3-27-_jpg,1,0.9708604216575623
+MTA-TransUNet (proposed),LSIL_3-28-_jpg,1,0.9284734129905701
+MTA-TransUNet (proposed),LSIL_3-4-_jpg,1,0.6219032406806946
+MTA-TransUNet (proposed),LSIL_3-5-_jpg,1,0.6518867015838623
+MTA-TransUNet (proposed),LSIL_3-7-_jpg,1,0.8187515139579773
+MTA-TransUNet (proposed),LSIL_3-8-_jpg,1,0.961736261844635
+MTA-TransUNet (proposed),LSIL_3-9-_jpg,1,0.9830673336982727
+MTA-TransUNet (proposed),LSIL_4-1-_jpg,1,0.8344491124153137
+MTA-TransUNet (proposed),LSIL_4-10-_jpg,1,0.7709723711013794
+MTA-TransUNet (proposed),LSIL_4-12-_jpg,1,0.7735058665275574
+MTA-TransUNet (proposed),LSIL_4-14-_jpg,1,0.933013379573822
+MTA-TransUNet (proposed),LSIL_4-15-_jpg,1,0.9583665132522583
+MTA-TransUNet (proposed),LSIL_4-18-_jpg,1,0.03872429579496384
+MTA-TransUNet (proposed),LSIL_4-19-_jpg,1,0.8961144685745239
+MTA-TransUNet (proposed),LSIL_4-2-_jpg,1,0.8127840161323547
+MTA-TransUNet (proposed),LSIL_4-20-_jpg,1,0.31722503900527954
+MTA-TransUNet (proposed),LSIL_4-21-_jpg,1,0.8890441060066223
+MTA-TransUNet (proposed),LSIL_4-22-_jpg,1,0.6670347452163696
+MTA-TransUNet (proposed),LSIL_4-23-_jpg,1,0.9358533620834351
+MTA-TransUNet (proposed),LSIL_4-24-_jpg,1,0.592179000377655
+MTA-TransUNet (proposed),LSIL_4-26-_jpg,1,0.8756917715072632
+MTA-TransUNet (proposed),LSIL_4-27-_jpg,1,0.7529615759849548
+MTA-TransUNet (proposed),LSIL_4-28-_jpg,1,0.6980449557304382
+MTA-TransUNet (proposed),LSIL_4-30-_jpg,1,0.7125105857849121
+MTA-TransUNet (proposed),LSIL_4-32-_jpg,1,0.9413861036300659
+MTA-TransUNet (proposed),LSIL_4-33-_jpg,1,0.9154779314994812
+MTA-TransUNet (proposed),LSIL_4-34-_jpg,1,0.9398065805435181
+MTA-TransUNet (proposed),LSIL_4-35-_jpg,1,0.4453984498977661
+MTA-TransUNet (proposed),LSIL_4-36-_jpg,1,0.9284130334854126
+MTA-TransUNet (proposed),LSIL_4-37-_jpg,1,0.4241715967655182
+MTA-TransUNet (proposed),LSIL_4-4-_jpg,1,0.9080877900123596
+MTA-TransUNet (proposed),LSIL_4-5-_jpg,1,0.8333048224449158
+MTA-TransUNet (proposed),LSIL_4-6-_jpg,1,0.9545794129371643
+MTA-TransUNet (proposed),LSIL_4-7-_jpg,1,0.9870983362197876
+MTA-TransUNet (proposed),LSIL_4-8-_jpg,1,0.811319887638092
+MTA-TransUNet (proposed),LSIL_4-9-_jpg,1,0.869381844997406
+MTA-TransUNet (proposed),NL_10_-1-_jpg,0,0.13901135325431824
+MTA-TransUNet (proposed),NL_10_-11-_jpg,0,0.744937002658844
+MTA-TransUNet (proposed),NL_10_-3-_jpg,0,0.2340928167104721
+MTA-TransUNet (proposed),NL_10_-6-_jpg,0,0.6644248366355896
+MTA-TransUNet (proposed),NL_10_-7-_jpg,0,0.36306944489479065
+MTA-TransUNet (proposed),NL_10_-8-_jpg,0,0.6271995306015015
+MTA-TransUNet (proposed),NL_10_-9-_jpg,0,0.6143051385879517
+MTA-TransUNet (proposed),NL_11_-10-_jpg,0,0.022549889981746674
+MTA-TransUNet (proposed),NL_11_-11-_jpg,0,0.011118285357952118
+MTA-TransUNet (proposed),NL_11_-13-_jpg,0,0.050221119076013565
+MTA-TransUNet (proposed),NL_11_-14-_jpg,0,0.019375717267394066
+MTA-TransUNet (proposed),NL_11_-15-_jpg,0,0.020704854279756546
+MTA-TransUNet (proposed),NL_11_-3-_jpg,0,0.01165776140987873
+MTA-TransUNet (proposed),NL_11_-4-_jpg,0,0.01047300174832344
+MTA-TransUNet (proposed),NL_11_-7-_jpg,0,0.011236635036766529
+MTA-TransUNet (proposed),NL_12_-1-_jpg,0,0.602673351764679
+MTA-TransUNet (proposed),NL_12_-10-_jpg,0,0.8107889294624329
+MTA-TransUNet (proposed),NL_12_-11-_jpg,0,0.93280029296875
+MTA-TransUNet (proposed),NL_12_-12-_jpg,0,0.6221182942390442
+MTA-TransUNet (proposed),NL_12_-13-_jpg,0,0.8406091928482056
+MTA-TransUNet (proposed),NL_12_-14-_jpg,0,0.5616100430488586
+MTA-TransUNet (proposed),NL_12_-15-_jpg,0,0.011066066101193428
+MTA-TransUNet (proposed),NL_12_-16-_jpg,0,0.7060807943344116
+MTA-TransUNet (proposed),NL_12_-3-_jpg,0,0.19064578413963318
+MTA-TransUNet (proposed),NL_12_-4-_jpg,0,0.5433576703071594
+MTA-TransUNet (proposed),NL_12_-5-_jpg,0,0.5604971647262573
+MTA-TransUNet (proposed),NL_12_-6-_jpg,0,0.5586873292922974
+MTA-TransUNet (proposed),NL_12_-7-_jpg,0,0.701217770576477
+MTA-TransUNet (proposed),NL_12_-8-_jpg,0,0.6580026745796204
+MTA-TransUNet (proposed),NL_12_-9-_jpg,0,0.5854408740997314
+MTA-TransUNet (proposed),NL_13_-1-_jpg,0,0.3520801365375519
+MTA-TransUNet (proposed),NL_13_-11-_jpg,0,0.46521586179733276
+MTA-TransUNet (proposed),NL_13_-12-_jpg,0,0.5969106554985046
+MTA-TransUNet (proposed),NL_13_-13-_jpg,0,0.20251891016960144
+MTA-TransUNet (proposed),NL_13_-14-_jpg,0,0.12641730904579163
+MTA-TransUNet (proposed),NL_13_-15-_jpg,0,0.4432947039604187
+MTA-TransUNet (proposed),NL_13_-2-_jpg,0,0.2826572060585022
+MTA-TransUNet (proposed),NL_13_-3-_jpg,0,0.46399450302124023
+MTA-TransUNet (proposed),NL_13_-6-_jpg,0,0.37453240156173706
+MTA-TransUNet (proposed),NL_13_-7-_jpg,0,0.16694164276123047
+MTA-TransUNet (proposed),NL_13_-8-_jpg,0,0.5344498753547668
+MTA-TransUNet (proposed),NL_13_-9-_jpg,0,0.0484401173889637
+MTA-TransUNet (proposed),NL_14_-1-_jpg,0,0.37944918870925903
+MTA-TransUNet (proposed),NL_14_-10-_jpg,0,0.7560896873474121
+MTA-TransUNet (proposed),NL_14_-11-_jpg,0,0.11563027650117874
+MTA-TransUNet (proposed),NL_14_-13-_jpg,0,0.19680510461330414
+MTA-TransUNet (proposed),NL_14_-14-_jpg,0,0.5356994867324829
+MTA-TransUNet (proposed),NL_14_-15-_jpg,0,0.03033258579671383
+MTA-TransUNet (proposed),NL_14_-16-_jpg,0,0.4866510331630707
+MTA-TransUNet (proposed),NL_14_-17-_jpg,0,0.5157519578933716
+MTA-TransUNet (proposed),NL_14_-19-_jpg,0,0.7084302306175232
+MTA-TransUNet (proposed),NL_14_-2-_jpg,0,0.018452487885951996
+MTA-TransUNet (proposed),NL_14_-21-_jpg,0,0.011162275448441505
+MTA-TransUNet (proposed),NL_14_-23-_jpg,0,0.7174378037452698
+MTA-TransUNet (proposed),NL_14_-24-_jpg,0,0.27676430344581604
+MTA-TransUNet (proposed),NL_14_-3-_jpg,0,0.31339606642723083
+MTA-TransUNet (proposed),NL_14_-4-_jpg,0,0.017402024939656258
+MTA-TransUNet (proposed),NL_14_-5-_jpg,0,0.0332384891808033
+MTA-TransUNet (proposed),NL_14_-6-_jpg,0,0.29753196239471436
+MTA-TransUNet (proposed),NL_14_-7-_jpg,0,0.04274693876504898
+MTA-TransUNet (proposed),NL_14_-9-_jpg,0,0.8826374411582947
+MTA-TransUNet (proposed),NL_15_-1-_jpg,0,0.9182065725326538
+MTA-TransUNet (proposed),NL_15_-10-_jpg,0,0.8232292532920837
+MTA-TransUNet (proposed),NL_15_-11-_jpg,0,0.4735108017921448
+MTA-TransUNet (proposed),NL_15_-13-_jpg,0,0.5613611936569214
+MTA-TransUNet (proposed),NL_15_-14-_jpg,0,0.855137288570404
+MTA-TransUNet (proposed),NL_15_-15-_jpg,0,0.8687343597412109
+MTA-TransUNet (proposed),NL_15_-2-_jpg,0,0.9370155930519104
+MTA-TransUNet (proposed),NL_15_-4-_jpg,0,0.6026597619056702
+MTA-TransUNet (proposed),NL_15_-5-_jpg,0,0.8613633513450623
+MTA-TransUNet (proposed),NL_15_-6-_jpg,0,0.966299295425415
+MTA-TransUNet (proposed),NL_15_-7-_jpg,0,0.5699177980422974
+MTA-TransUNet (proposed),NL_15_-8-_jpg,0,0.8729842305183411
+MTA-TransUNet (proposed),NL_15_-9-_jpg,0,0.0539327897131443
+MTA-TransUNet (proposed),NL_16_-1-_jpg,0,0.3833460509777069
+MTA-TransUNet (proposed),NL_16_-10-_jpg,0,0.05676281079649925
+MTA-TransUNet (proposed),NL_16_-11-_jpg,0,0.05625263229012489
+MTA-TransUNet (proposed),NL_16_-12-_jpg,0,0.26217368245124817
+MTA-TransUNet (proposed),NL_16_-13-_jpg,0,0.3357097804546356
+MTA-TransUNet (proposed),NL_16_-14-_jpg,0,0.5310574769973755
+MTA-TransUNet (proposed),NL_16_-15-_jpg,0,0.20559237897396088
+MTA-TransUNet (proposed),NL_16_-2-_jpg,0,0.2653351128101349
+MTA-TransUNet (proposed),NL_16_-3-_jpg,0,0.7699571847915649
+MTA-TransUNet (proposed),NL_16_-4-_jpg,0,0.05541256442666054
+MTA-TransUNet (proposed),NL_16_-5-_jpg,0,0.1618652194738388
+MTA-TransUNet (proposed),NL_16_-8-_jpg,0,0.17398066818714142
+MTA-TransUNet (proposed),NL_16_-9-_jpg,0,0.8670401573181152
+MTA-TransUNet (proposed),NL_17_-1-_jpg,0,0.4316540062427521
+MTA-TransUNet (proposed),NL_17_-11-_jpg,0,0.02563157118856907
+MTA-TransUNet (proposed),NL_17_-12-_jpg,0,0.9499611258506775
+MTA-TransUNet (proposed),NL_17_-14-_jpg,0,0.3006879687309265
+MTA-TransUNet (proposed),NL_17_-15-_jpg,0,0.38691607117652893
+MTA-TransUNet (proposed),NL_17_-2-_jpg,0,0.12063775956630707
+MTA-TransUNet (proposed),NL_17_-3-_jpg,0,0.5524080991744995
+MTA-TransUNet (proposed),NL_17_-4-_jpg,0,0.5702334642410278
+MTA-TransUNet (proposed),NL_17_-7-_jpg,0,0.8810819387435913
+MTA-TransUNet (proposed),NL_17_-9-_jpg,0,0.18695864081382751
+MTA-TransUNet (proposed),NL_18_-1-_jpg,0,0.025864655151963234
+MTA-TransUNet (proposed),NL_18_-10-_jpg,0,0.014311929233372211
+MTA-TransUNet (proposed),NL_18_-11-_jpg,0,0.020500175654888153
+MTA-TransUNet (proposed),NL_18_-15-_jpg,0,0.025514092296361923
+MTA-TransUNet (proposed),NL_18_-16-_jpg,0,0.03649171441793442
+MTA-TransUNet (proposed),NL_18_-18-_jpg,0,0.09275346249341965
+MTA-TransUNet (proposed),NL_18_-2-_jpg,0,0.02383461594581604
+MTA-TransUNet (proposed),NL_18_-20-_jpg,0,0.03661365434527397
+MTA-TransUNet (proposed),NL_18_-21-_jpg,0,0.058083027601242065
+MTA-TransUNet (proposed),NL_18_-3-_jpg,0,0.017469780519604683
+MTA-TransUNet (proposed),NL_18_-4-_jpg,0,0.015505204908549786
+MTA-TransUNet (proposed),NL_18_-6-_jpg,0,0.026969175785779953
+MTA-TransUNet (proposed),NL_18_-8-_jpg,0,0.016226915642619133
+MTA-TransUNet (proposed),NL_18_-9-_jpg,0,0.1194886863231659
+MTA-TransUNet (proposed),NL_19_-10-_jpg,0,0.27582213282585144
+MTA-TransUNet (proposed),NL_19_-2-_jpg,0,0.05518041178584099
+MTA-TransUNet (proposed),NL_19_-3-_jpg,0,0.4007398188114166
+MTA-TransUNet (proposed),NL_19_-4-_jpg,0,0.6875736713409424
+MTA-TransUNet (proposed),NL_19_-6-_jpg,0,0.10668778419494629
+MTA-TransUNet (proposed),NL_19_-7-_jpg,0,0.04739077016711235
+MTA-TransUNet (proposed),NL_19_-8-_jpg,0,0.09849203377962112
+MTA-TransUNet (proposed),NL_19_-9-_jpg,0,0.5548693537712097
+MTA-TransUNet (proposed),NL_1_-1-_jpg,0,0.016856549307703972
+MTA-TransUNet (proposed),NL_1_-10-_jpg,0,0.01690596342086792
+MTA-TransUNet (proposed),NL_1_-11-_jpg,0,0.011599240824580193
+MTA-TransUNet (proposed),NL_1_-12-_jpg,0,0.3251856565475464
+MTA-TransUNet (proposed),NL_1_-14-_jpg,0,0.4562024474143982
+MTA-TransUNet (proposed),NL_1_-16-_jpg,0,0.01031404733657837
+MTA-TransUNet (proposed),NL_1_-17-_jpg,0,0.009673607535660267
+MTA-TransUNet (proposed),NL_1_-19-_jpg,0,0.525783121585846
+MTA-TransUNet (proposed),NL_1_-5-_jpg,0,0.180579274892807
+MTA-TransUNet (proposed),NL_1_-9-_jpg,0,0.013151823543012142
+MTA-TransUNet (proposed),NL_20_-1-_jpg,0,0.00994271133095026
+MTA-TransUNet (proposed),NL_20_-2-_jpg,0,0.20987480878829956
+MTA-TransUNet (proposed),NL_21_-1-_jpg,0,0.011437281966209412
+MTA-TransUNet (proposed),NL_21_-10-_jpg,0,0.014726366847753525
+MTA-TransUNet (proposed),NL_21_-11-_jpg,0,0.013627193868160248
+MTA-TransUNet (proposed),NL_21_-12-_jpg,0,0.016392838209867477
+MTA-TransUNet (proposed),NL_21_-14-_jpg,0,0.009870050475001335
+MTA-TransUNet (proposed),NL_21_-15-_jpg,0,0.07305954396724701
+MTA-TransUNet (proposed),NL_21_-2-_jpg,0,0.01601061038672924
+MTA-TransUNet (proposed),NL_21_-4-_jpg,0,0.01155175268650055
+MTA-TransUNet (proposed),NL_21_-5-_jpg,0,0.06378640234470367
+MTA-TransUNet (proposed),NL_21_-6-_jpg,0,0.01058603823184967
+MTA-TransUNet (proposed),NL_21_-7-_jpg,0,0.011433232575654984
+MTA-TransUNet (proposed),NL_21_-8-_jpg,0,0.017219841480255127
+MTA-TransUNet (proposed),NL_21_-9-_jpg,0,0.675788938999176
+MTA-TransUNet (proposed),NL_22_-1-_jpg,0,0.04837831109762192
+MTA-TransUNet (proposed),NL_22_-10-_jpg,0,0.030255433171987534
+MTA-TransUNet (proposed),NL_22_-11-_jpg,0,0.1701563149690628
+MTA-TransUNet (proposed),NL_22_-12-_jpg,0,0.16205257177352905
+MTA-TransUNet (proposed),NL_22_-14-_jpg,0,0.01603415608406067
+MTA-TransUNet (proposed),NL_22_-15-_jpg,0,0.2042662650346756
+MTA-TransUNet (proposed),NL_22_-3-_jpg,0,0.1720873862504959
+MTA-TransUNet (proposed),NL_22_-4-_jpg,0,0.0096401022747159
+MTA-TransUNet (proposed),NL_22_-6-_jpg,0,0.016192549839615822
+MTA-TransUNet (proposed),NL_22_-7-_jpg,0,0.047648172825574875
+MTA-TransUNet (proposed),NL_22_-8-_jpg,0,0.01581503637135029
+MTA-TransUNet (proposed),NL_23_-4-_jpg,0,0.1260635107755661
+MTA-TransUNet (proposed),NL_23_-5-_jpg,0,0.270862340927124
+MTA-TransUNet (proposed),NL_23_-6-_jpg,0,0.5937186479568481
+MTA-TransUNet (proposed),NL_23_-9-_jpg,0,0.23345059156417847
+MTA-TransUNet (proposed),NL_24_-1-_jpg,0,0.9703029990196228
+MTA-TransUNet (proposed),NL_24_-2-_jpg,0,0.898256242275238
+MTA-TransUNet (proposed),NL_24_-3-_jpg,0,0.9315024614334106
+MTA-TransUNet (proposed),NL_24_-4-_jpg,0,0.2935639023780823
+MTA-TransUNet (proposed),NL_24_-5-_jpg,0,0.18550753593444824
+MTA-TransUNet (proposed),NL_24_-7-_jpg,0,0.07660146802663803
+MTA-TransUNet (proposed),NL_24_-8-_jpg,0,0.9173198342323303
+MTA-TransUNet (proposed),NL_25_-1-_jpg,0,0.20223161578178406
+MTA-TransUNet (proposed),NL_25_-10-_jpg,0,0.05234662815928459
+MTA-TransUNet (proposed),NL_25_-6-_jpg,0,0.5389202237129211
+MTA-TransUNet (proposed),NL_25_-7-_jpg,0,0.7239025235176086
+MTA-TransUNet (proposed),NL_25_-8-_jpg,0,0.32733359932899475
+MTA-TransUNet (proposed),NL_25_-9-_jpg,0,0.7135833501815796
+MTA-TransUNet (proposed),NL_26_-1-_jpg,0,0.3327484726905823
+MTA-TransUNet (proposed),NL_26_-11-_jpg,0,0.012354823760688305
+MTA-TransUNet (proposed),NL_26_-14-_jpg,0,0.01151240337640047
+MTA-TransUNet (proposed),NL_26_-15-_jpg,0,0.01256120577454567
+MTA-TransUNet (proposed),NL_26_-2-_jpg,0,0.06306730955839157
+MTA-TransUNet (proposed),NL_26_-3-_jpg,0,0.011981888674199581
+MTA-TransUNet (proposed),NL_26_-4-_jpg,0,0.25657394528388977
+MTA-TransUNet (proposed),NL_26_-6-_jpg,0,0.021581802517175674
+MTA-TransUNet (proposed),NL_26_-7-_jpg,0,0.011448580771684647
+MTA-TransUNet (proposed),NL_26_-8-_jpg,0,0.013886022381484509
+MTA-TransUNet (proposed),NL_27_-1-_jpg,0,0.5962932705879211
+MTA-TransUNet (proposed),NL_27_-3-_jpg,0,0.7097311019897461
+MTA-TransUNet (proposed),NL_27_-4-_jpg,0,0.687991738319397
+MTA-TransUNet (proposed),NL_27_-5-_jpg,0,0.8325427174568176
+MTA-TransUNet (proposed),NL_28_-1-_jpg,0,0.5007921457290649
+MTA-TransUNet (proposed),NL_28_-11-_jpg,0,0.747888445854187
+MTA-TransUNet (proposed),NL_28_-14-_jpg,0,0.5805999040603638
+MTA-TransUNet (proposed),NL_28_-2-_jpg,0,0.5239768624305725
+MTA-TransUNet (proposed),NL_28_-4-_jpg,0,0.5913916826248169
+MTA-TransUNet (proposed),NL_28_-5-_jpg,0,0.5762810707092285
+MTA-TransUNet (proposed),NL_28_-6-_jpg,0,0.3274807035923004
+MTA-TransUNet (proposed),NL_28_-7-_jpg,0,0.49340707063674927
+MTA-TransUNet (proposed),NL_28_-8-_jpg,0,0.3484535217285156
+MTA-TransUNet (proposed),NL_28_-9-_jpg,0,0.6548591256141663
+MTA-TransUNet (proposed),NL_29_-10-_jpg,0,0.2100551575422287
+MTA-TransUNet (proposed),NL_29_-12-_jpg,0,0.675896942615509
+MTA-TransUNet (proposed),NL_29_-13-_jpg,0,0.032023727893829346
+MTA-TransUNet (proposed),NL_29_-2-_jpg,0,0.035343870520591736
+MTA-TransUNet (proposed),NL_29_-3-_jpg,0,0.20128008723258972
+MTA-TransUNet (proposed),NL_29_-4-_jpg,0,0.01903749257326126
+MTA-TransUNet (proposed),NL_29_-5-_jpg,0,0.12735632061958313
+MTA-TransUNet (proposed),NL_29_-6-_jpg,0,0.033496126532554626
+MTA-TransUNet (proposed),NL_29_-8-_jpg,0,0.0571243017911911
+MTA-TransUNet (proposed),NL_29_-9-_jpg,0,0.6412727236747742
+MTA-TransUNet (proposed),NL_2_-1-_jpg,0,0.03902996703982353
+MTA-TransUNet (proposed),NL_2_-11-_jpg,0,0.11372660845518112
+MTA-TransUNet (proposed),NL_2_-13-_jpg,0,0.01392799336463213
+MTA-TransUNet (proposed),NL_2_-15-_jpg,0,0.06150881201028824
+MTA-TransUNet (proposed),NL_2_-2-_jpg,0,0.01331331953406334
+MTA-TransUNet (proposed),NL_2_-20-_jpg,0,0.01526754628866911
+MTA-TransUNet (proposed),NL_2_-4-_jpg,0,0.010911816731095314
+MTA-TransUNet (proposed),NL_2_-5-_jpg,0,0.012284455820918083
+MTA-TransUNet (proposed),NL_2_-6-_jpg,0,0.013268286362290382
+MTA-TransUNet (proposed),NL_2_-7-_jpg,0,0.011105327866971493
+MTA-TransUNet (proposed),NL_30_-4-_jpg,0,0.6049920916557312
+MTA-TransUNet (proposed),NL_30_-5-_jpg,0,0.6035327315330505
+MTA-TransUNet (proposed),NL_30_-6-_jpg,0,0.8192327618598938
+MTA-TransUNet (proposed),NL_30_-8-_jpg,0,0.39179420471191406
+MTA-TransUNet (proposed),NL_30_-9-_jpg,0,0.1807132512331009
+MTA-TransUNet (proposed),NL_31_-1-_jpg,0,0.2707549035549164
+MTA-TransUNet (proposed),NL_31_-2-_jpg,0,0.1049753874540329
+MTA-TransUNet (proposed),NL_31_-3-_jpg,0,0.3983141779899597
+MTA-TransUNet (proposed),NL_32_-1-_jpg,0,0.02225477248430252
+MTA-TransUNet (proposed),NL_32_-10-_jpg,0,0.011204238049685955
+MTA-TransUNet (proposed),NL_32_-11-_jpg,0,0.024209987372159958
+MTA-TransUNet (proposed),NL_32_-14-_jpg,0,0.009705465286970139
+MTA-TransUNet (proposed),NL_32_-15-_jpg,0,0.012474696151912212
+MTA-TransUNet (proposed),NL_32_-3-_jpg,0,0.015988782048225403
+MTA-TransUNet (proposed),NL_32_-4-_jpg,0,0.01750118099153042
+MTA-TransUNet (proposed),NL_32_-5-_jpg,0,0.2104831039905548
+MTA-TransUNet (proposed),NL_32_-7-_jpg,0,0.0688944011926651
+MTA-TransUNet (proposed),NL_32_-9-_jpg,0,0.011790330521762371
+MTA-TransUNet (proposed),NL_33_-14-_jpg,0,0.009928627870976925
+MTA-TransUNet (proposed),NL_33_-2-_jpg,0,0.493282288312912
+MTA-TransUNet (proposed),NL_33_-3-_jpg,0,0.011136494576931
+MTA-TransUNet (proposed),NL_33_-4-_jpg,0,0.2065984457731247
+MTA-TransUNet (proposed),NL_33_-6-_jpg,0,0.00957862101495266
+MTA-TransUNet (proposed),NL_33_-7-_jpg,0,0.011268655769526958
+MTA-TransUNet (proposed),NL_33_-8-_jpg,0,0.011279301717877388
+MTA-TransUNet (proposed),NL_33_-9-_jpg,0,0.010395425371825695
+MTA-TransUNet (proposed),NL_34_-1-_jpg,0,0.3492843508720398
+MTA-TransUNet (proposed),NL_34_-10-_jpg,0,0.017602793872356415
+MTA-TransUNet (proposed),NL_34_-11-_jpg,0,0.4383784234523773
+MTA-TransUNet (proposed),NL_34_-12-_jpg,0,0.10626965761184692
+MTA-TransUNet (proposed),NL_34_-14-_jpg,0,0.014756623655557632
+MTA-TransUNet (proposed),NL_34_-15-_jpg,0,0.23437704145908356
+MTA-TransUNet (proposed),NL_34_-2-_jpg,0,0.012687130831182003
+MTA-TransUNet (proposed),NL_34_-3-_jpg,0,0.04977928474545479
+MTA-TransUNet (proposed),NL_34_-4-_jpg,0,0.39684709906578064
+MTA-TransUNet (proposed),NL_34_-5-_jpg,0,0.26380640268325806
+MTA-TransUNet (proposed),NL_34_-7-_jpg,0,0.009713536128401756
+MTA-TransUNet (proposed),NL_34_-8-_jpg,0,0.4849267601966858
+MTA-TransUNet (proposed),NL_34_-9-_jpg,0,0.009785043075680733
+MTA-TransUNet (proposed),NL_35_-1-_jpg,0,0.04633376747369766
+MTA-TransUNet (proposed),NL_35_-10-_jpg,0,0.010967640206217766
+MTA-TransUNet (proposed),NL_35_-12-_jpg,0,0.0470893420279026
+MTA-TransUNet (proposed),NL_35_-13-_jpg,0,0.013490937650203705
+MTA-TransUNet (proposed),NL_35_-14-_jpg,0,0.40003544092178345
+MTA-TransUNet (proposed),NL_35_-15-_jpg,0,0.0117252292111516
+MTA-TransUNet (proposed),NL_35_-16-_jpg,0,0.00945711974054575
+MTA-TransUNet (proposed),NL_35_-17-_jpg,0,0.4741526246070862
+MTA-TransUNet (proposed),NL_35_-2-_jpg,0,0.14388152956962585
+MTA-TransUNet (proposed),NL_35_-5-_jpg,0,0.4232795238494873
+MTA-TransUNet (proposed),NL_35_-6-_jpg,0,0.35489726066589355
+MTA-TransUNet (proposed),NL_35_-7-_jpg,0,0.18560458719730377
+MTA-TransUNet (proposed),NL_36_-1-_jpg,0,0.013938207179307938
+MTA-TransUNet (proposed),NL_36_-10-_jpg,0,0.029123879969120026
+MTA-TransUNet (proposed),NL_36_-12-_jpg,0,0.02663549594581127
+MTA-TransUNet (proposed),NL_36_-13-_jpg,0,0.015013052150607109
+MTA-TransUNet (proposed),NL_36_-14-_jpg,0,0.018587402999401093
+MTA-TransUNet (proposed),NL_36_-15-_jpg,0,0.1787489652633667
+MTA-TransUNet (proposed),NL_36_-16-_jpg,0,0.011467067524790764
+MTA-TransUNet (proposed),NL_36_-17-_jpg,0,0.014188643544912338
+MTA-TransUNet (proposed),NL_36_-18-_jpg,0,0.013858960010111332
+MTA-TransUNet (proposed),NL_36_-19-_jpg,0,0.011710600927472115
+MTA-TransUNet (proposed),NL_36_-2-_jpg,0,0.2844110429286957
+MTA-TransUNet (proposed),NL_36_-20-_jpg,0,0.02123979479074478
+MTA-TransUNet (proposed),NL_36_-4-_jpg,0,0.018300602212548256
+MTA-TransUNet (proposed),NL_36_-5-_jpg,0,0.4585072100162506
+MTA-TransUNet (proposed),NL_36_-9-_jpg,0,0.09291021525859833
+MTA-TransUNet (proposed),NL_37_-10-_jpg,0,0.011104283854365349
+MTA-TransUNet (proposed),NL_37_-11-_jpg,0,0.017764175310730934
+MTA-TransUNet (proposed),NL_37_-12-_jpg,0,0.3180815279483795
+MTA-TransUNet (proposed),NL_37_-13-_jpg,0,0.08647691458463669
+MTA-TransUNet (proposed),NL_37_-14-_jpg,0,0.17012721300125122
+MTA-TransUNet (proposed),NL_37_-17-_jpg,0,0.11721021682024002
+MTA-TransUNet (proposed),NL_37_-18-_jpg,0,0.8226895928382874
+MTA-TransUNet (proposed),NL_37_-2-_jpg,0,0.8708537220954895
+MTA-TransUNet (proposed),NL_37_-3-_jpg,0,0.6216482520103455
+MTA-TransUNet (proposed),NL_37_-4-_jpg,0,0.013169550336897373
+MTA-TransUNet (proposed),NL_37_-5-_jpg,0,0.27576008439064026
+MTA-TransUNet (proposed),NL_37_-7-_jpg,0,0.47717881202697754
+MTA-TransUNet (proposed),NL_37_-8-_jpg,0,0.6988598704338074
+MTA-TransUNet (proposed),NL_37_-9-_jpg,0,0.051935337483882904
+MTA-TransUNet (proposed),NL_38_-1-_jpg,0,0.6895713806152344
+MTA-TransUNet (proposed),NL_38_-10-_jpg,0,0.18754658102989197
+MTA-TransUNet (proposed),NL_38_-12-_jpg,0,0.01518454123288393
+MTA-TransUNet (proposed),NL_38_-13-_jpg,0,0.12237650156021118
+MTA-TransUNet (proposed),NL_38_-14-_jpg,0,0.09305218607187271
+MTA-TransUNet (proposed),NL_38_-3-_jpg,0,0.7278620004653931
+MTA-TransUNet (proposed),NL_38_-4-_jpg,0,0.7083207964897156
+MTA-TransUNet (proposed),NL_38_-6-_jpg,0,0.04657931998372078
+MTA-TransUNet (proposed),NL_38_-7-_jpg,0,0.04565645754337311
+MTA-TransUNet (proposed),NL_38_-9-_jpg,0,0.043590694665908813
+MTA-TransUNet (proposed),NL_39_-1-_jpg,0,0.9753795862197876
+MTA-TransUNet (proposed),NL_39_-10-_jpg,0,0.9550065994262695
+MTA-TransUNet (proposed),NL_39_-12-_jpg,0,0.8521050810813904
+MTA-TransUNet (proposed),NL_39_-13-_jpg,0,0.2877136468887329
+MTA-TransUNet (proposed),NL_39_-15-_jpg,0,0.7642008662223816
+MTA-TransUNet (proposed),NL_39_-16-_jpg,0,0.9674412608146667
+MTA-TransUNet (proposed),NL_39_-2-_jpg,0,0.9793296456336975
+MTA-TransUNet (proposed),NL_39_-3-_jpg,0,0.7052649855613708
+MTA-TransUNet (proposed),NL_39_-4-_jpg,0,0.9503468871116638
+MTA-TransUNet (proposed),NL_39_-6-_jpg,0,0.5241975784301758
+MTA-TransUNet (proposed),NL_39_-8-_jpg,0,0.833180844783783
+MTA-TransUNet (proposed),NL_3_-1-_jpg,0,0.1587677001953125
+MTA-TransUNet (proposed),NL_3_-12-_jpg,0,0.14480546116828918
+MTA-TransUNet (proposed),NL_3_-13-_jpg,0,0.3711468279361725
+MTA-TransUNet (proposed),NL_3_-14-_jpg,0,0.34830114245414734
+MTA-TransUNet (proposed),NL_3_-15-_jpg,0,0.8653762340545654
+MTA-TransUNet (proposed),NL_3_-6-_jpg,0,0.23464663326740265
+MTA-TransUNet (proposed),NL_3_-7-_jpg,0,0.31149619817733765
+MTA-TransUNet (proposed),NL_3_-8-_jpg,0,0.6198608875274658
+MTA-TransUNet (proposed),NL_3_-9-_jpg,0,0.3141929805278778
+MTA-TransUNet (proposed),NL_40_-1-_jpg,0,0.023360013961791992
+MTA-TransUNet (proposed),NL_40_-10-_jpg,0,0.01666371338069439
+MTA-TransUNet (proposed),NL_40_-11-_jpg,0,0.708721935749054
+MTA-TransUNet (proposed),NL_40_-12-_jpg,0,0.6467742323875427
+MTA-TransUNet (proposed),NL_40_-15-_jpg,0,0.30048859119415283
+MTA-TransUNet (proposed),NL_40_-4-_jpg,0,0.07896722853183746
+MTA-TransUNet (proposed),NL_40_-5-_jpg,0,0.6016823649406433
+MTA-TransUNet (proposed),NL_40_-6-_jpg,0,0.24995557963848114
+MTA-TransUNet (proposed),NL_40_-7-_jpg,0,0.2946483790874481
+MTA-TransUNet (proposed),NL_40_-8-_jpg,0,0.04821406677365303
+MTA-TransUNet (proposed),NL_40_-9-_jpg,0,0.2937053143978119
+MTA-TransUNet (proposed),NL_41_-1-_jpg,0,0.014219204895198345
+MTA-TransUNet (proposed),NL_41_-11-_jpg,0,0.11321327090263367
+MTA-TransUNet (proposed),NL_41_-15-_jpg,0,0.4468652904033661
+MTA-TransUNet (proposed),NL_41_-16-_jpg,0,0.04446623474359512
+MTA-TransUNet (proposed),NL_41_-2-_jpg,0,0.016093188896775246
+MTA-TransUNet (proposed),NL_41_-4-_jpg,0,0.28572580218315125
+MTA-TransUNet (proposed),NL_41_-5-_jpg,0,0.05707580968737602
+MTA-TransUNet (proposed),NL_41_-6-_jpg,0,0.23199951648712158
+MTA-TransUNet (proposed),NL_41_-7-_jpg,0,0.8008279204368591
+MTA-TransUNet (proposed),NL_41_-9-_jpg,0,0.8325220346450806
+MTA-TransUNet (proposed),NL_42_-12-_jpg,0,0.10406389087438583
+MTA-TransUNet (proposed),NL_42_-13-_jpg,0,0.541865348815918
+MTA-TransUNet (proposed),NL_42_-15-_jpg,0,0.021639687940478325
+MTA-TransUNet (proposed),NL_42_-2-_jpg,0,0.011272353120148182
+MTA-TransUNet (proposed),NL_42_-5-_jpg,0,0.05063101276755333
+MTA-TransUNet (proposed),NL_42_-6-_jpg,0,0.014348994009196758
+MTA-TransUNet (proposed),NL_42_-8-_jpg,0,0.10119901597499847
+MTA-TransUNet (proposed),NL_42_-9-_jpg,0,0.5136850476264954
+MTA-TransUNet (proposed),NL_43_-11-_jpg,0,0.009698324836790562
+MTA-TransUNet (proposed),NL_43_-14-_jpg,0,0.0120059410110116
+MTA-TransUNet (proposed),NL_43_-15-_jpg,0,0.030667327344417572
+MTA-TransUNet (proposed),NL_43_-3-_jpg,0,0.014588541351258755
+MTA-TransUNet (proposed),NL_43_-4-_jpg,0,0.21841879189014435
+MTA-TransUNet (proposed),NL_43_-5-_jpg,0,0.088017538189888
+MTA-TransUNet (proposed),NL_43_-6-_jpg,0,0.14298713207244873
+MTA-TransUNet (proposed),NL_43_-7-_jpg,0,0.16458453238010406
+MTA-TransUNet (proposed),NL_43_-8-_jpg,0,0.014982776716351509
+MTA-TransUNet (proposed),NL_43_-9-_jpg,0,0.014220536686480045
+MTA-TransUNet (proposed),NL_4_-2-_jpg,0,0.014945459552109241
+MTA-TransUNet (proposed),NL_4_-5-_jpg,0,0.20591115951538086
+MTA-TransUNet (proposed),NL_4_-6-_jpg,0,0.025076251477003098
+MTA-TransUNet (proposed),NL_5_-10-_jpg,0,0.013294529169797897
+MTA-TransUNet (proposed),NL_5_-11-_jpg,0,0.011592877097427845
+MTA-TransUNet (proposed),NL_5_-12-_jpg,0,0.010721597820520401
+MTA-TransUNet (proposed),NL_5_-14-_jpg,0,0.1947617530822754
+MTA-TransUNet (proposed),NL_5_-2-_jpg,0,0.014469868503510952
+MTA-TransUNet (proposed),NL_5_-3-_jpg,0,0.012994485907256603
+MTA-TransUNet (proposed),NL_5_-4-_jpg,0,0.15184783935546875
+MTA-TransUNet (proposed),NL_5_-5-_jpg,0,0.02365647628903389
+MTA-TransUNet (proposed),NL_5_-7-_jpg,0,0.04451437294483185
+MTA-TransUNet (proposed),NL_5_-8-_jpg,0,0.0787774845957756
+MTA-TransUNet (proposed),NL_5_-9-_jpg,0,0.011122249066829681
+MTA-TransUNet (proposed),NL_6_-1-_jpg,0,0.016175273805856705
+MTA-TransUNet (proposed),NL_6_-2-_jpg,0,0.13302303850650787
+MTA-TransUNet (proposed),NL_6_-5-_jpg,0,0.017346326261758804
+MTA-TransUNet (proposed),NL_7_-1-_jpg,0,0.18649031221866608
+MTA-TransUNet (proposed),NL_7_-11-_jpg,0,0.36440908908843994
+MTA-TransUNet (proposed),NL_7_-12-_jpg,0,0.2276919037103653
+MTA-TransUNet (proposed),NL_7_-15-_jpg,0,0.5514248013496399
+MTA-TransUNet (proposed),NL_7_-16-_jpg,0,0.016490882262587547
+MTA-TransUNet (proposed),NL_7_-2-_jpg,0,0.3934377133846283
+MTA-TransUNet (proposed),NL_7_-3-_jpg,0,0.03281218558549881
+MTA-TransUNet (proposed),NL_7_-4-_jpg,0,0.5069077014923096
+MTA-TransUNet (proposed),NL_7_-8-_jpg,0,0.3335326611995697
+MTA-TransUNet (proposed),NL_7_-9-_jpg,0,0.01194728072732687
+MTA-TransUNet (proposed),NL_8_-1-_jpg,0,0.3158239722251892
+MTA-TransUNet (proposed),NL_8_-11-_jpg,0,0.1604638546705246
+MTA-TransUNet (proposed),NL_8_-12-_jpg,0,0.15871739387512207
+MTA-TransUNet (proposed),NL_8_-13-_jpg,0,0.03044794499874115
+MTA-TransUNet (proposed),NL_8_-14-_jpg,0,0.01166001707315445
+MTA-TransUNet (proposed),NL_8_-15-_jpg,0,0.021139880642294884
+MTA-TransUNet (proposed),NL_8_-2-_jpg,0,0.6232386827468872
+MTA-TransUNet (proposed),NL_8_-4-_jpg,0,0.5768941640853882
+MTA-TransUNet (proposed),NL_8_-5-_jpg,0,0.6290494799613953
+MTA-TransUNet (proposed),NL_8_-6-_jpg,0,0.3695250451564789
+MTA-TransUNet (proposed),NL_8_-7-_jpg,0,0.35498175024986267
+MTA-TransUNet (proposed),NL_8_-9-_jpg,0,0.34419354796409607
+MTA-TransUNet (proposed),NL_9_-1-_jpg,0,0.012641188688576221
+MTA-TransUNet (proposed),NL_9_-13-_jpg,0,0.011030475609004498
+MTA-TransUNet (proposed),NL_9_-14-_jpg,0,0.016551505774259567
+MTA-TransUNet (proposed),NL_9_-2-_jpg,0,0.30116623640060425
+MTA-TransUNet (proposed),NL_9_-3-_jpg,0,0.010936537757515907
+MTA-TransUNet (proposed),NL_9_-4-_jpg,0,0.011499238200485706
+MTA-TransUNet (proposed),NL_9_-7-_jpg,0,0.011781317181885242
+MTA-TransUNet (proposed),NL_9_-9-_jpg,0,0.021768607199192047
+MTA-TransUNet (proposed),SCC_3-11-_jpg,1,0.952479898929596
+MTA-TransUNet (proposed),SCC_3-2-_jpg,1,0.9601905345916748
+MTA-TransUNet (proposed),SCC_3-3-_jpg,1,0.8778751492500305
+MTA-TransUNet (proposed),SCC_3-4-_jpg,1,0.9238677024841309
+MTA-TransUNet (proposed),SCC_3-5-_jpg,1,0.97386634349823
+MTA-TransUNet (proposed),SCC_3-6-_jpg,1,0.9772670865058899
+MTA-TransUNet (proposed),SCC_3-7-_jpg,1,0.972736120223999
+MTA-TransUNet (proposed),SCC_3-9-_jpg,1,0.5391388535499573
+MTA-TransUNet (proposed),SCC_4-1-_jpg,1,0.9100008606910706
+MTA-TransUNet (proposed),SCC_4-10-_jpg,1,0.591703474521637
+MTA-TransUNet (proposed),SCC_4-11-_jpg,1,0.6329746842384338
+MTA-TransUNet (proposed),SCC_4-12-_jpg,1,0.9008331298828125
+MTA-TransUNet (proposed),SCC_4-13-_jpg,1,0.9147517681121826
+MTA-TransUNet (proposed),SCC_4-14-_jpg,1,0.9513002038002014
+MTA-TransUNet (proposed),SCC_4-15-_jpg,1,0.9741728901863098
+MTA-TransUNet (proposed),SCC_4-2-_jpg,1,0.28774771094322205
+MTA-TransUNet (proposed),SCC_4-6-_jpg,1,0.9090787768363953
+MTA-TransUNet (proposed),SCC_4-7-_jpg,1,0.936785101890564
+MTA-TransUNet (proposed),SCC_4-8-_jpg,1,0.9391638040542603
+MTA-TransUNet (proposed),SCC_4-9-_jpg,1,0.5752371549606323
+MTA-TransUNet (proposed),scc_1-1-_jpg,1,0.9454100131988525
+MTA-TransUNet (proposed),scc_1-11-_jpg,1,0.880332350730896
+MTA-TransUNet (proposed),scc_1-12-_jpg,1,0.879486083984375
+MTA-TransUNet (proposed),scc_1-14-_jpg,1,0.4856845438480377
+MTA-TransUNet (proposed),scc_1-15-_jpg,1,0.5522618293762207
+MTA-TransUNet (proposed),scc_1-16-_jpg,1,0.9468954801559448
+MTA-TransUNet (proposed),scc_1-17-_jpg,1,0.9794687032699585
+MTA-TransUNet (proposed),scc_1-19-_jpg,1,0.8133004903793335
+MTA-TransUNet (proposed),scc_1-2-_jpg,1,0.7213994264602661
+MTA-TransUNet (proposed),scc_1-20-_jpg,1,0.282073974609375
+MTA-TransUNet (proposed),scc_1-21-_jpg,1,0.7182755470275879
+MTA-TransUNet (proposed),scc_1-3-_jpg,1,0.9201349020004272
+MTA-TransUNet (proposed),scc_1-4-_jpg,1,0.7964159250259399
+MTA-TransUNet (proposed),scc_1-5-_jpg,1,0.41998711228370667
+MTA-TransUNet (proposed),scc_1-6-_jpg,1,0.7856146097183228
+MTA-TransUNet (proposed),scc_1-7-_jpg,1,0.8211419582366943
+MTA-TransUNet (proposed),scc_1-8-_jpg,1,0.6313619017601013
+MTA-TransUNet (proposed),scc_1-9-_jpg,1,0.49929314851760864
+MTA-TransUNet (proposed),scc_2-10-_jpg,1,0.9702029228210449
+MTA-TransUNet (proposed),scc_2-11-_jpg,1,0.9766329526901245
+MTA-TransUNet (proposed),scc_2-13-_jpg,1,0.9489462971687317
+MTA-TransUNet (proposed),scc_2-14-_jpg,1,0.9625409841537476
+MTA-TransUNet (proposed),scc_2-15-_jpg,1,0.9928885102272034
+MTA-TransUNet (proposed),scc_2-16-_jpg,1,0.9893818497657776
+MTA-TransUNet (proposed),scc_2-18-_jpg,1,0.9790314435958862
+MTA-TransUNet (proposed),scc_2-19-_jpg,1,0.9796421527862549
+MTA-TransUNet (proposed),scc_2-20-_jpg,1,0.9712015390396118
+MTA-TransUNet (proposed),scc_2-21-_jpg,1,0.9902982115745544
+MTA-TransUNet (proposed),scc_2-24-_jpg,1,0.9360170364379883
+MTA-TransUNet (proposed),scc_2-3-_jpg,1,0.9778757691383362
+MTA-TransUNet (proposed),scc_2-4-_jpg,1,0.9427564740180969
+MTA-TransUNet (proposed),scc_2-5-_jpg,1,0.9905211925506592
+MTA-TransUNet (proposed),scc_2-6-_jpg,1,0.9890224933624268
+MTA-TransUNet (proposed),scc_2-7-_jpg,1,0.9575738310813904
+MTA-TransUNet (proposed),scc_2-8-_jpg,1,0.9867024421691895
+MTA-TransUNet (proposed),HSIL_1-10-_jpg,1,0.9340775609016418
+MTA-TransUNet (proposed),HSIL_1-4-_jpg,1,0.9395202398300171
+MTA-TransUNet (proposed),HSIL_10-10-_jpg,1,0.9022828340530396
+MTA-TransUNet (proposed),HSIL_10-13-_jpg,1,0.9157419800758362
+MTA-TransUNet (proposed),HSIL_10-19-_jpg,1,0.9372144341468811
+MTA-TransUNet (proposed),HSIL_10-5-_jpg,1,0.9344103336334229
+MTA-TransUNet (proposed),HSIL_10-9-_jpg,1,0.8771564364433289
+MTA-TransUNet (proposed),HSIL_2-13-1-_jpg,1,0.8576956987380981
+MTA-TransUNet (proposed),HSIL_2-15-1-_jpg,1,0.9281188249588013
+MTA-TransUNet (proposed),HSIL_2-16-1-_jpg,1,0.915976881980896
+MTA-TransUNet (proposed),HSIL_2-18-_jpg,1,0.8216990232467651
+MTA-TransUNet (proposed),HSIL_2-20-1-_jpg,1,0.9678069949150085
+MTA-TransUNet (proposed),HSIL_3-1-_jpg,1,0.8729652762413025
+MTA-TransUNet (proposed),HSIL_4-16-_jpg,1,0.8898399472236633
+MTA-TransUNet (proposed),HSIL_4-2-_jpg,1,0.41264548897743225
+MTA-TransUNet (proposed),HSIL_4-9-_jpg,1,0.8841065764427185
+MTA-TransUNet (proposed),HSIL_5-2-_jpg,1,0.8913822770118713
+MTA-TransUNet (proposed),HSIL_5-20-_jpg,1,0.943814218044281
+MTA-TransUNet (proposed),HSIL_5-23-_jpg,1,0.9391535520553589
+MTA-TransUNet (proposed),HSIL_6-11-_jpg,1,0.5634236335754395
+MTA-TransUNet (proposed),HSIL_6-19-_jpg,1,0.9594960808753967
+MTA-TransUNet (proposed),HSIL_6-21-_jpg,1,0.8290458917617798
+MTA-TransUNet (proposed),HSIL_6-22-_jpg,1,0.5893575549125671
+MTA-TransUNet (proposed),HSIL_6-23-_jpg,1,0.9466640949249268
+MTA-TransUNet (proposed),HSIL_6-27-_jpg,1,0.9050997495651245
+MTA-TransUNet (proposed),HSIL_6-5-_jpg,1,0.35253778100013733
+MTA-TransUNet (proposed),HSIL_7-11-_jpg,1,0.9338882565498352
+MTA-TransUNet (proposed),HSIL_7-15-_jpg,1,0.9558799862861633
+MTA-TransUNet (proposed),HSIL_8-3-_jpg,1,0.9660770893096924
+MTA-TransUNet (proposed),HSIL_8-4-_jpg,1,0.6188081502914429
+MTA-TransUNet (proposed),LSIL_1-13-_jpg,1,0.18219374120235443
+MTA-TransUNet (proposed),LSIL_1-18-_jpg,1,0.1912977397441864
+MTA-TransUNet (proposed),LSIL_1-7-_jpg,1,0.39654064178466797
+MTA-TransUNet (proposed),LSIL_1-9-_jpg,1,0.28233450651168823
+MTA-TransUNet (proposed),LSIL_2-12-_jpg,1,0.725448489189148
+MTA-TransUNet (proposed),LSIL_2-8-_jpg,1,0.6837726831436157
+MTA-TransUNet (proposed),LSIL_3-13-_jpg,1,0.7701622843742371
+MTA-TransUNet (proposed),LSIL_3-20-_jpg,1,0.899974524974823
+MTA-TransUNet (proposed),LSIL_3-21-_jpg,1,0.9765095114707947
+MTA-TransUNet (proposed),LSIL_3-22-_jpg,1,0.9357653856277466
+MTA-TransUNet (proposed),LSIL_3-25-_jpg,1,0.9124391078948975
+MTA-TransUNet (proposed),LSIL_3-3-_jpg,1,0.7568554282188416
+MTA-TransUNet (proposed),LSIL_3-6-_jpg,1,0.9643648862838745
+MTA-TransUNet (proposed),LSIL_4-11-_jpg,1,0.48881423473358154
+MTA-TransUNet (proposed),LSIL_4-13-_jpg,1,0.7126092314720154
+MTA-TransUNet (proposed),LSIL_4-16-_jpg,1,0.9305346608161926
+MTA-TransUNet (proposed),LSIL_4-25-_jpg,1,0.14675834774971008
+MTA-TransUNet (proposed),LSIL_4-29-_jpg,1,0.7286583185195923
+MTA-TransUNet (proposed),LSIL_4-3-_jpg,1,0.2303939163684845
+MTA-TransUNet (proposed),LSIL_4-31-_jpg,1,0.9234521389007568
+MTA-TransUNet (proposed),NL_10_-10-_jpg,0,0.5022917985916138
+MTA-TransUNet (proposed),NL_10_-12-_jpg,0,0.9299652576446533
+MTA-TransUNet (proposed),NL_10_-15-_jpg,0,0.3148620128631592
+MTA-TransUNet (proposed),NL_10_-2-_jpg,0,0.548884391784668
+MTA-TransUNet (proposed),NL_10_-4-_jpg,0,0.8141719102859497
+MTA-TransUNet (proposed),NL_11_-1-_jpg,0,0.0748232901096344
+MTA-TransUNet (proposed),NL_11_-12-_jpg,0,0.8372038006782532
+MTA-TransUNet (proposed),NL_11_-5-_jpg,0,0.014809716492891312
+MTA-TransUNet (proposed),NL_11_-9-_jpg,0,0.19218862056732178
+MTA-TransUNet (proposed),NL_13_-10-_jpg,0,0.5634050965309143
+MTA-TransUNet (proposed),NL_13_-4-_jpg,0,0.8267117738723755
+MTA-TransUNet (proposed),NL_13_-5-_jpg,0,0.9299867153167725
+MTA-TransUNet (proposed),NL_14_-18-_jpg,0,0.0809554010629654
+MTA-TransUNet (proposed),NL_14_-20-_jpg,0,0.3870629668235779
+MTA-TransUNet (proposed),NL_14_-25-_jpg,0,0.26040470600128174
+MTA-TransUNet (proposed),NL_14_-8-_jpg,0,0.5551701784133911
+MTA-TransUNet (proposed),NL_15_-3-_jpg,0,0.8874557614326477
+MTA-TransUNet (proposed),NL_16_-7-_jpg,0,0.42179426550865173
+MTA-TransUNet (proposed),NL_18_-12-_jpg,0,0.017749888822436333
+MTA-TransUNet (proposed),NL_18_-13-_jpg,1,0.02970062755048275
+MTA-TransUNet (proposed),NL_18_-14-_jpg,0,0.04773595184087753
+MTA-TransUNet (proposed),NL_18_-17-_jpg,0,0.03299395740032196
+MTA-TransUNet (proposed),NL_18_-19-_jpg,0,0.021859094500541687
+MTA-TransUNet (proposed),NL_18_-7-_jpg,0,0.019455119967460632
+MTA-TransUNet (proposed),NL_19_-1-_jpg,0,0.04260530322790146
+MTA-TransUNet (proposed),NL_1_-13-_jpg,0,0.010971897281706333
+MTA-TransUNet (proposed),NL_1_-15-_jpg,0,0.024167120456695557
+MTA-TransUNet (proposed),NL_1_-18-_jpg,0,0.009936061687767506
+MTA-TransUNet (proposed),NL_1_-2-_jpg,0,0.01198829710483551
+MTA-TransUNet (proposed),NL_1_-20-_jpg,0,0.014061764813959599
+MTA-TransUNet (proposed),NL_1_-6-_jpg,0,0.018689502030611038
+MTA-TransUNet (proposed),NL_1_-7-_jpg,0,0.009560451842844486
+MTA-TransUNet (proposed),NL_1_-8-_jpg,0,0.013282107189297676
+MTA-TransUNet (proposed),NL_21_-13-_jpg,0,0.009920590557157993
+MTA-TransUNet (proposed),NL_22_-5-_jpg,0,0.7273873090744019
+MTA-TransUNet (proposed),NL_22_-9-_jpg,0,0.4912198781967163
+MTA-TransUNet (proposed),NL_23_-1-_jpg,0,0.32058367133140564
+MTA-TransUNet (proposed),NL_23_-10-_jpg,0,0.7130510210990906
+MTA-TransUNet (proposed),NL_23_-3-_jpg,0,0.49425220489501953
+MTA-TransUNet (proposed),NL_23_-7-_jpg,0,0.7162721157073975
+MTA-TransUNet (proposed),NL_24_-9-_jpg,0,0.8117430806159973
+MTA-TransUNet (proposed),NL_25_-2-_jpg,0,0.59906005859375
+MTA-TransUNet (proposed),NL_25_-3-_jpg,0,0.8804094195365906
+MTA-TransUNet (proposed),NL_26_-10-_jpg,0,0.15335334837436676
+MTA-TransUNet (proposed),NL_26_-13-_jpg,0,0.020051119849085808
+MTA-TransUNet (proposed),NL_26_-5-_jpg,0,0.1273413747549057
+MTA-TransUNet (proposed),NL_27_-2-_jpg,0,0.8057262897491455
+MTA-TransUNet (proposed),NL_28_-10-_jpg,0,0.0154689596965909
+MTA-TransUNet (proposed),NL_28_-13-_jpg,0,0.5642407536506653
+MTA-TransUNet (proposed),NL_28_-15-_jpg,0,0.8687739968299866
+MTA-TransUNet (proposed),NL_28_-3-_jpg,0,0.8659263253211975
+MTA-TransUNet (proposed),NL_29_-1-_jpg,0,0.020769953727722168
+MTA-TransUNet (proposed),NL_29_-11-_jpg,0,0.26760607957839966
+MTA-TransUNet (proposed),NL_29_-15-_jpg,0,0.4286828935146332
+MTA-TransUNet (proposed),NL_29_-7-_jpg,0,0.017236268147826195
+MTA-TransUNet (proposed),NL_2_-10-_jpg,0,0.03494732826948166
+MTA-TransUNet (proposed),NL_2_-14-_jpg,0,0.020801760256290436
+MTA-TransUNet (proposed),NL_2_-16-_jpg,0,0.03620341792702675
+MTA-TransUNet (proposed),NL_2_-17-_jpg,0,0.011044777929782867
+MTA-TransUNet (proposed),NL_2_-18-_jpg,0,0.011497901752591133
+MTA-TransUNet (proposed),NL_2_-3-_jpg,0,0.011195534840226173
+MTA-TransUNet (proposed),NL_2_-8-_jpg,0,0.009961665607988834
+MTA-TransUNet (proposed),NL_2_-9-_jpg,0,0.011207964271306992
+MTA-TransUNet (proposed),NL_30_-1-_jpg,0,0.8059676289558411
+MTA-TransUNet (proposed),NL_30_-10-_jpg,0,0.7147146463394165
+MTA-TransUNet (proposed),NL_30_-2-_jpg,0,0.011506542563438416
+MTA-TransUNet (proposed),NL_30_-3-_jpg,0,0.6241306662559509
+MTA-TransUNet (proposed),NL_30_-7-_jpg,0,0.059550296515226364
+MTA-TransUNet (proposed),NL_32_-12-_jpg,0,0.01142843347042799
+MTA-TransUNet (proposed),NL_32_-2-_jpg,0,0.00976916030049324
+MTA-TransUNet (proposed),NL_32_-6-_jpg,0,0.16984902322292328
+MTA-TransUNet (proposed),NL_33_-10-_jpg,0,0.01033530943095684
+MTA-TransUNet (proposed),NL_33_-12-_jpg,0,0.01841338351368904
+MTA-TransUNet (proposed),NL_33_-13-_jpg,0,0.11905710399150848
+MTA-TransUNet (proposed),NL_33_-5-_jpg,0,0.011102799326181412
+MTA-TransUNet (proposed),NL_35_-3-_jpg,0,0.21031764149665833
+MTA-TransUNet (proposed),NL_35_-4-_jpg,0,0.011410444043576717
+MTA-TransUNet (proposed),NL_35_-9-_jpg,0,0.31470075249671936
+MTA-TransUNet (proposed),NL_36_-3-_jpg,0,0.020515495911240578
+MTA-TransUNet (proposed),NL_36_-7-_jpg,0,0.16574235260486603
+MTA-TransUNet (proposed),NL_37_-1-_jpg,0,0.5575063824653625
+MTA-TransUNet (proposed),NL_37_-15-_jpg,0,0.1652841866016388
+MTA-TransUNet (proposed),NL_37_-6-_jpg,0,0.06840254366397858
+MTA-TransUNet (proposed),NL_38_-11-_jpg,0,0.03322379291057587
+MTA-TransUNet (proposed),NL_38_-15-_jpg,0,0.0701557919383049
+MTA-TransUNet (proposed),NL_38_-16-_jpg,0,0.03741253539919853
+MTA-TransUNet (proposed),NL_38_-5-_jpg,0,0.5754773616790771
+MTA-TransUNet (proposed),NL_38_-8-_jpg,0,0.2390419840812683
+MTA-TransUNet (proposed),NL_39_-11-_jpg,0,0.7598924040794373
+MTA-TransUNet (proposed),NL_39_-14-_jpg,0,0.7647709846496582
+MTA-TransUNet (proposed),NL_39_-5-_jpg,0,0.8907102942466736
+MTA-TransUNet (proposed),NL_39_-7-_jpg,0,0.9738753437995911
+MTA-TransUNet (proposed),NL_39_-9-_jpg,0,0.5259156227111816
+MTA-TransUNet (proposed),NL_3_-10-_jpg,0,0.02696104161441326
+MTA-TransUNet (proposed),NL_3_-11-_jpg,0,0.20715349912643433
+MTA-TransUNet (proposed),NL_3_-3-_jpg,0,0.0128371836617589
+MTA-TransUNet (proposed),NL_3_-4-_jpg,0,0.16339419782161713
+MTA-TransUNet (proposed),NL_40_-13-_jpg,0,0.20319893956184387
+MTA-TransUNet (proposed),NL_40_-14-_jpg,0,0.32172685861587524
+MTA-TransUNet (proposed),NL_40_-3-_jpg,0,0.3738529086112976
+MTA-TransUNet (proposed),NL_41_-10-_jpg,0,0.01715308241546154
+MTA-TransUNet (proposed),NL_41_-12-_jpg,0,0.03544047102332115
+MTA-TransUNet (proposed),NL_41_-13-_jpg,0,0.06030579283833504
+MTA-TransUNet (proposed),NL_41_-14-_jpg,0,0.014959955587983131
+MTA-TransUNet (proposed),NL_41_-3-_jpg,0,0.3585832715034485
+MTA-TransUNet (proposed),NL_41_-8-_jpg,0,0.8805680274963379
+MTA-TransUNet (proposed),NL_42_-1-_jpg,0,0.7072563171386719
+MTA-TransUNet (proposed),NL_42_-11-_jpg,0,0.14750000834465027
+MTA-TransUNet (proposed),NL_42_-14-_jpg,0,0.010081392712891102
+MTA-TransUNet (proposed),NL_42_-17-_jpg,0,0.935305655002594
+MTA-TransUNet (proposed),NL_42_-3-_jpg,0,0.09740983694791794
+MTA-TransUNet (proposed),NL_42_-7-_jpg,0,0.01210145466029644
+MTA-TransUNet (proposed),NL_43_-10-_jpg,0,0.011303876526653767
+MTA-TransUNet (proposed),NL_43_-12-_jpg,0,0.26098397374153137
+MTA-TransUNet (proposed),NL_43_-13-_jpg,0,0.4752956032752991
+MTA-TransUNet (proposed),NL_43_-2-_jpg,0,0.13077113032341003
+MTA-TransUNet (proposed),NL_4_-4-_jpg,0,0.6892892718315125
+MTA-TransUNet (proposed),NL_5_-13-_jpg,0,0.043252695351839066
+MTA-TransUNet (proposed),NL_5_-6-_jpg,0,0.28327617049217224
+MTA-TransUNet (proposed),NL_6_-3-_jpg,0,0.21031880378723145
+MTA-TransUNet (proposed),NL_6_-6-_jpg,0,0.02789715677499771
+MTA-TransUNet (proposed),NL_7_-14-_jpg,0,0.29228904843330383
+MTA-TransUNet (proposed),NL_7_-6-_jpg,0,0.21454323828220367
+MTA-TransUNet (proposed),NL_7_-7-_jpg,0,0.23208193480968475
+MTA-TransUNet (proposed),NL_8_-10-_jpg,0,0.07670861482620239
+MTA-TransUNet (proposed),NL_8_-3-_jpg,0,0.5845929980278015
+MTA-TransUNet (proposed),NL_8_-8-_jpg,0,0.42505770921707153
+MTA-TransUNet (proposed),NL_9_-10-_jpg,0,0.02134908363223076
+MTA-TransUNet (proposed),NL_9_-12-_jpg,0,0.023260409012436867
+MTA-TransUNet (proposed),NL_9_-5-_jpg,0,0.022692736238241196
+MTA-TransUNet (proposed),SCC_3-10-_jpg,1,0.7712987661361694
+MTA-TransUNet (proposed),SCC_4-3-_jpg,1,0.9744091629981995
+MTA-TransUNet (proposed),SCC_4-4-_jpg,1,0.8789679408073425
+MTA-TransUNet (proposed),SCC_4-5-_jpg,1,0.966458261013031
+MTA-TransUNet (proposed),scc_1-13-_jpg,1,0.9294283986091614
+MTA-TransUNet (proposed),scc_2-1-_jpg,1,0.9876142144203186
+MTA-TransUNet (proposed),scc_2-12-_jpg,1,0.9282336831092834
+MTA-TransUNet (proposed),scc_2-17-_jpg,1,0.9544723629951477
+MTA-TransUNet (proposed),scc_2-23-_jpg,1,0.947603702545166
+MTA-TransUNet (proposed),scc_2-27-_jpg,1,0.9846082925796509
+MTA-TransUNet (proposed),scc_2-9-_jpg,1,0.9829939603805542
+SegFormer,HSIL_10-1-_jpg,1,0.9528064727783203
+SegFormer,HSIL_2-6-_jpg,1,0.4615623354911804
+SegFormer,HSIL_4-13-_jpg,1,0.9717153310775757
+SegFormer,HSIL_5-13-_jpg,1,0.7858574986457825
+SegFormer,HSIL_6-14-_jpg,1,0.23525497317314148
+SegFormer,HSIL_6-25-_jpg,1,0.20142297446727753
+SegFormer,HSIL_6-3-_jpg,1,0.9958246946334839
+SegFormer,HSIL_6-8-_jpg,1,0.8045200109481812
+SegFormer,HSIL_7-5-_jpg,1,0.9650021195411682
+SegFormer,HSIL_7-8-_jpg,1,0.9990465044975281
+SegFormer,HSIL_8-2-_jpg,1,0.5623043775558472
+SegFormer,LSIL_1-14-_jpg,1,0.6813613772392273
+SegFormer,LSIL_1-17-_jpg,1,0.5553115010261536
+SegFormer,LSIL_1-19-_jpg,1,0.015607147477567196
+SegFormer,LSIL_1-26-_jpg,1,0.2975803017616272
+SegFormer,LSIL_1-4-_jpg,1,0.20434804260730743
+SegFormer,LSIL_1-8-_jpg,1,0.023686684668064117
+SegFormer,LSIL_2-1-_jpg,1,0.11885113269090652
+SegFormer,LSIL_2-14-_jpg,1,0.18500080704689026
+SegFormer,LSIL_2-20-_jpg,1,0.9272777438163757
+SegFormer,LSIL_3-26-_jpg,1,0.38158443570137024
+SegFormer,LSIL_4-17-_jpg,1,0.349674791097641
+SegFormer,NL_10_-13-_jpg,0,0.0035622480791062117
+SegFormer,NL_10_-14-_jpg,0,0.0017298141028732061
+SegFormer,NL_10_-5-_jpg,0,0.8627092242240906
+SegFormer,NL_11_-2-_jpg,0,0.0033864197321236134
+SegFormer,NL_11_-6-_jpg,0,0.0008360379724763334
+SegFormer,NL_11_-8-_jpg,0,0.0013626014115288854
+SegFormer,NL_12_-2-_jpg,0,0.23919105529785156
+SegFormer,NL_14_-12-_jpg,0,0.0034604298416525126
+SegFormer,NL_14_-22-_jpg,0,0.017420969903469086
+SegFormer,NL_15_-12-_jpg,0,0.015531866811215878
+SegFormer,NL_16_-6-_jpg,0,0.0051308320835232735
+SegFormer,NL_17_-10-_jpg,0,0.006223040167242289
+SegFormer,NL_17_-13-_jpg,0,0.003681957721710205
+SegFormer,NL_17_-5-_jpg,0,0.021152038127183914
+SegFormer,NL_17_-6-_jpg,0,0.07733000069856644
+SegFormer,NL_17_-8-_jpg,0,0.0028858149889856577
+SegFormer,NL_18_-5-_jpg,0,0.015067961998283863
+SegFormer,NL_19_-5-_jpg,0,0.0023187727201730013
+SegFormer,NL_1_-4-_jpg,0,0.0006528532830998302
+SegFormer,NL_21_-3-_jpg,0,0.0009387883474119008
+SegFormer,NL_22_-13-_jpg,0,0.0019327752524986863
+SegFormer,NL_22_-2-_jpg,0,0.001109499018639326
+SegFormer,NL_23_-2-_jpg,0,0.513507604598999
+SegFormer,NL_23_-8-_jpg,0,0.036832183599472046
+SegFormer,NL_24_-10-_jpg,0,0.013519390486180782
+SegFormer,NL_24_-6-_jpg,0,0.9805689454078674
+SegFormer,NL_25_-4-_jpg,0,0.9075104594230652
+SegFormer,NL_25_-5-_jpg,0,0.08757199347019196
+SegFormer,NL_26_-12-_jpg,0,0.0018041026778519154
+SegFormer,NL_26_-9-_jpg,0,0.0009888290660455823
+SegFormer,NL_28_-12-_jpg,0,0.6142159700393677
+SegFormer,NL_29_-14-_jpg,0,0.001460430328734219
+SegFormer,NL_2_-12-_jpg,0,0.0009384212899021804
+SegFormer,NL_2_-19-_jpg,0,0.0008265057695098221
+SegFormer,NL_31_-4-_jpg,0,0.0014345203526318073
+SegFormer,NL_31_-5-_jpg,0,0.002328387228772044
+SegFormer,NL_32_-13-_jpg,0,0.0008864998817443848
+SegFormer,NL_32_-8-_jpg,0,0.0010981466621160507
+SegFormer,NL_33_-1-_jpg,0,0.03541538491845131
+SegFormer,NL_33_-11-_jpg,0,0.0017427416751161218
+SegFormer,NL_33_-15-_jpg,0,0.11754772067070007
+SegFormer,NL_34_-13-_jpg,0,0.0022755819372832775
+SegFormer,NL_34_-6-_jpg,0,0.09273386001586914
+SegFormer,NL_35_-11-_jpg,0,0.0004470109997782856
+SegFormer,NL_35_-8-_jpg,0,0.0009616464376449585
+SegFormer,NL_36_-11-_jpg,0,0.004068690352141857
+SegFormer,NL_36_-6-_jpg,0,0.0016108534764498472
+SegFormer,NL_36_-8-_jpg,0,0.001024739001877606
+SegFormer,NL_37_-16-_jpg,0,0.005803773645311594
+SegFormer,NL_38_-2-_jpg,0,0.1789560616016388
+SegFormer,NL_3_-2-_jpg,0,0.0019377826247364283
+SegFormer,NL_3_-5-_jpg,0,0.08317762613296509
+SegFormer,NL_40_-2-_jpg,0,0.004157696850597858
+SegFormer,NL_42_-10-_jpg,0,0.8575919270515442
+SegFormer,NL_42_-16-_jpg,0,0.004083402920514345
+SegFormer,NL_42_-4-_jpg,0,0.0012713370379060507
+SegFormer,NL_43_-1-_jpg,0,0.00047319557052105665
+SegFormer,NL_4_-1-_jpg,0,0.013754183426499367
+SegFormer,NL_4_-3-_jpg,0,0.002494717948138714
+SegFormer,NL_5_-1-_jpg,0,0.08435547351837158
+SegFormer,NL_6_-4-_jpg,0,0.04626760259270668
+SegFormer,NL_7_-10-_jpg,0,0.001726871938444674
+SegFormer,NL_7_-13-_jpg,0,0.0064110420644283295
+SegFormer,NL_7_-5-_jpg,0,0.031078198924660683
+SegFormer,NL_9_-11-_jpg,0,0.0014851059531792998
+SegFormer,NL_9_-6-_jpg,0,0.004220067989081144
+SegFormer,NL_9_-8-_jpg,0,0.0007876817253418267
+SegFormer,SCC_3-1-_jpg,1,0.9916066527366638
+SegFormer,SCC_3-8-_jpg,1,0.6424510478973389
+SegFormer,scc_1-10-_jpg,1,0.34708458185195923
+SegFormer,scc_1-18-_jpg,1,0.7180237174034119
+SegFormer,scc_2-2-_jpg,1,0.9985160827636719
+SegFormer,scc_2-22-_jpg,1,0.9996833205223083
+SegFormer,scc_2-25-_jpg,1,0.9992492198944092
+SegFormer,scc_2-26-_jpg,1,0.9995522499084473
+SegFormer,HSIL_1-1-_jpg,1,0.9947649240493774
+SegFormer,HSIL_1-11-_jpg,1,0.34796079993247986
+SegFormer,HSIL_1-12-_jpg,1,0.9888566136360168
+SegFormer,HSIL_1-13-_jpg,1,0.9863157868385315
+SegFormer,HSIL_1-14-_jpg,1,0.8141283988952637
+SegFormer,HSIL_1-15-_jpg,1,0.9973496794700623
+SegFormer,HSIL_1-2-_jpg,1,0.5707964301109314
+SegFormer,HSIL_1-3-_jpg,1,0.9780364632606506
+SegFormer,HSIL_1-5-_jpg,1,0.7344512939453125
+SegFormer,HSIL_1-6-_jpg,1,0.941792368888855
+SegFormer,HSIL_1-7-_jpg,1,0.9686070084571838
+SegFormer,HSIL_1-8-_jpg,1,0.9452278017997742
+SegFormer,HSIL_1-9-_jpg,1,0.8400338292121887
+SegFormer,HSIL_10-11-_jpg,1,0.8191332817077637
+SegFormer,HSIL_10-12-_jpg,1,0.8347949385643005
+SegFormer,HSIL_10-14-_jpg,1,0.9989888668060303
+SegFormer,HSIL_10-15-_jpg,1,0.999537467956543
+SegFormer,HSIL_10-16-_jpg,1,0.937524139881134
+SegFormer,HSIL_10-17-_jpg,1,0.9579329490661621
+SegFormer,HSIL_10-18-_jpg,1,0.9260701537132263
+SegFormer,HSIL_10-2-_jpg,1,0.8290706276893616
+SegFormer,HSIL_10-3-_jpg,1,0.9981439709663391
+SegFormer,HSIL_10-4-_jpg,1,0.9825707674026489
+SegFormer,HSIL_10-6-_jpg,1,0.9976316094398499
+SegFormer,HSIL_10-7-_jpg,1,0.9990138411521912
+SegFormer,HSIL_10-8-_jpg,1,0.9698554873466492
+SegFormer,HSIL_2-1-_jpg,1,0.9884769916534424
+SegFormer,HSIL_2-10-_jpg,1,0.9949393272399902
+SegFormer,HSIL_2-11-1-_jpg,1,0.9901394844055176
+SegFormer,HSIL_2-12-1-_jpg,1,0.9921056032180786
+SegFormer,HSIL_2-14-1-_jpg,1,0.9804056286811829
+SegFormer,HSIL_2-17-1-_jpg,1,0.9792170524597168
+SegFormer,HSIL_2-19-1-_jpg,1,0.8185243606567383
+SegFormer,HSIL_2-2-_jpg,1,0.9973734021186829
+SegFormer,HSIL_2-3-_jpg,1,0.9951539635658264
+SegFormer,HSIL_2-4-_jpg,1,0.9952543377876282
+SegFormer,HSIL_2-5-_jpg,1,0.9969422221183777
+SegFormer,HSIL_2-7-_jpg,1,0.9698198437690735
+SegFormer,HSIL_2-8-_jpg,1,0.9843562245368958
+SegFormer,HSIL_2-9-_jpg,1,0.24674421548843384
+SegFormer,HSIL_3-2-_jpg,1,0.872766375541687
+SegFormer,HSIL_3-3-_jpg,1,0.9932246208190918
+SegFormer,HSIL_3-4-_jpg,1,0.4599498510360718
+SegFormer,HSIL_3-5-_jpg,1,0.8550019264221191
+SegFormer,HSIL_4-1-_jpg,1,0.98548424243927
+SegFormer,HSIL_4-10-_jpg,1,0.5048600435256958
+SegFormer,HSIL_4-11-_jpg,1,0.8956438899040222
+SegFormer,HSIL_4-12-_jpg,1,0.6483553647994995
+SegFormer,HSIL_4-14-_jpg,1,0.6249472498893738
+SegFormer,HSIL_4-15-_jpg,1,0.47268950939178467
+SegFormer,HSIL_4-17-_jpg,1,0.9981575012207031
+SegFormer,HSIL_4-3-_jpg,1,0.8781356811523438
+SegFormer,HSIL_4-4-_jpg,1,0.43200138211250305
+SegFormer,HSIL_4-5-_jpg,1,0.6865610480308533
+SegFormer,HSIL_4-6-_jpg,1,0.39463967084884644
+SegFormer,HSIL_4-7-_jpg,1,0.8568969368934631
+SegFormer,HSIL_4-8-_jpg,1,0.9525443911552429
+SegFormer,HSIL_5-1-_jpg,1,0.9751283526420593
+SegFormer,HSIL_5-10-_jpg,1,0.992999255657196
+SegFormer,HSIL_5-11-_jpg,1,0.9854940176010132
+SegFormer,HSIL_5-12-_jpg,1,0.9838226437568665
+SegFormer,HSIL_5-14-_jpg,1,0.8861091136932373
+SegFormer,HSIL_5-15-_jpg,1,0.9961786866188049
+SegFormer,HSIL_5-16-_jpg,1,0.9937856197357178
+SegFormer,HSIL_5-17-_jpg,1,0.9659665822982788
+SegFormer,HSIL_5-18-_jpg,1,0.9850220680236816
+SegFormer,HSIL_5-19-_jpg,1,0.9984855651855469
+SegFormer,HSIL_5-21-_jpg,1,0.9683513641357422
+SegFormer,HSIL_5-22-_jpg,1,0.9605131149291992
+SegFormer,HSIL_5-3-_jpg,1,0.9876390695571899
+SegFormer,HSIL_5-4-_jpg,1,0.996258556842804
+SegFormer,HSIL_5-5-_jpg,1,0.8861683011054993
+SegFormer,HSIL_5-6-_jpg,1,0.9625388383865356
+SegFormer,HSIL_5-7-_jpg,1,0.9827388525009155
+SegFormer,HSIL_5-8-_jpg,1,0.9964339137077332
+SegFormer,HSIL_5-9-_jpg,1,0.9802069067955017
+SegFormer,HSIL_6-1-_jpg,1,0.8474463224411011
+SegFormer,HSIL_6-10-_jpg,1,0.6612545251846313
+SegFormer,HSIL_6-12-_jpg,1,0.9029883742332458
+SegFormer,HSIL_6-13-_jpg,1,0.14647822082042694
+SegFormer,HSIL_6-15-_jpg,1,0.522828996181488
+SegFormer,HSIL_6-16-_jpg,1,0.9841588139533997
+SegFormer,HSIL_6-17-_jpg,1,0.7371628880500793
+SegFormer,HSIL_6-18-_jpg,1,0.6201755404472351
+SegFormer,HSIL_6-2-_jpg,1,0.6078541278839111
+SegFormer,HSIL_6-20-_jpg,1,0.8080152869224548
+SegFormer,HSIL_6-24-_jpg,1,0.34104490280151367
+SegFormer,HSIL_6-26-_jpg,1,0.9915519952774048
+SegFormer,HSIL_6-28-_jpg,1,0.9275184869766235
+SegFormer,HSIL_6-4-_jpg,1,0.6100130081176758
+SegFormer,HSIL_6-6-_jpg,1,0.6088843941688538
+SegFormer,HSIL_6-7-_jpg,1,0.053667254745960236
+SegFormer,HSIL_6-9-_jpg,1,0.4857257306575775
+SegFormer,HSIL_7-1-_jpg,1,0.9513358473777771
+SegFormer,HSIL_7-10-_jpg,1,0.9982162714004517
+SegFormer,HSIL_7-12-_jpg,1,0.9986335635185242
+SegFormer,HSIL_7-13-_jpg,1,0.9994513988494873
+SegFormer,HSIL_7-14-_jpg,1,0.9970178604125977
+SegFormer,HSIL_7-2-_jpg,1,0.9267137050628662
+SegFormer,HSIL_7-3-_jpg,1,0.9986027479171753
+SegFormer,HSIL_7-4-_jpg,1,0.9989054799079895
+SegFormer,HSIL_7-6-_jpg,1,0.9592637419700623
+SegFormer,HSIL_7-7-_jpg,1,0.9896546006202698
+SegFormer,HSIL_7-9-_jpg,1,0.9996574521064758
+SegFormer,HSIL_8-1-_jpg,1,0.997748851776123
+SegFormer,HSIL_8-10-_jpg,1,0.9978384971618652
+SegFormer,HSIL_8-11-_jpg,1,0.966702938079834
+SegFormer,HSIL_8-12-_jpg,1,0.9980327486991882
+SegFormer,HSIL_8-13-_jpg,1,0.9972627758979797
+SegFormer,HSIL_8-14-_jpg,1,0.9972312450408936
+SegFormer,HSIL_8-5-_jpg,1,0.9898074865341187
+SegFormer,HSIL_8-6-_jpg,1,0.985998272895813
+SegFormer,HSIL_8-7-_jpg,1,0.9992244243621826
+SegFormer,HSIL_8-8-_jpg,1,0.9959514141082764
+SegFormer,HSIL_8-9-_jpg,1,0.9970332980155945
+SegFormer,HSIL_9-1-_jpg,1,0.9087876677513123
+SegFormer,HSIL_9-2-_jpg,1,0.8279974460601807
+SegFormer,HSIL_9-3-_jpg,1,0.9908202290534973
+SegFormer,HSIL_9-4-_jpg,1,0.9058970808982849
+SegFormer,HSIL_9-5-_jpg,1,0.9355975985527039
+SegFormer,HSIL_9-6-_jpg,1,0.8006224036216736
+SegFormer,HSIL_9-7-_jpg,1,0.9901862144470215
+SegFormer,LSIL_1-1-_jpg,1,0.0792761892080307
+SegFormer,LSIL_1-10-_jpg,1,0.46076032519340515
+SegFormer,LSIL_1-11-_jpg,1,0.386779248714447
+SegFormer,LSIL_1-12-_jpg,1,0.5757039189338684
+SegFormer,LSIL_1-15-_jpg,1,0.10794873535633087
+SegFormer,LSIL_1-16-_jpg,1,0.12679854035377502
+SegFormer,LSIL_1-2-_jpg,1,0.028475472703576088
+SegFormer,LSIL_1-20-_jpg,1,0.4598817825317383
+SegFormer,LSIL_1-21-_jpg,1,0.022786946967244148
+SegFormer,LSIL_1-22-_jpg,1,0.43348264694213867
+SegFormer,LSIL_1-23-_jpg,1,0.5950817465782166
+SegFormer,LSIL_1-24-_jpg,1,0.6745154857635498
+SegFormer,LSIL_1-25-_jpg,1,0.17339318990707397
+SegFormer,LSIL_1-27-_jpg,1,0.34745755791664124
+SegFormer,LSIL_1-3-_jpg,1,0.04780120402574539
+SegFormer,LSIL_1-5-_jpg,1,0.9295902252197266
+SegFormer,LSIL_1-6-_jpg,1,0.061001550406217575
+SegFormer,LSIL_2-10-_jpg,1,0.9032926559448242
+SegFormer,LSIL_2-11-_jpg,1,0.3416745960712433
+SegFormer,LSIL_2-13-_jpg,1,0.02085423842072487
+SegFormer,LSIL_2-15-_jpg,1,0.1923825591802597
+SegFormer,LSIL_2-16-_jpg,1,0.19336211681365967
+SegFormer,LSIL_2-17-_jpg,1,0.24747265875339508
+SegFormer,LSIL_2-18-_jpg,1,0.13204482197761536
+SegFormer,LSIL_2-19-_jpg,1,0.11773271858692169
+SegFormer,LSIL_2-2-_jpg,1,0.1605471968650818
+SegFormer,LSIL_2-21-_jpg,1,0.036563970148563385
+SegFormer,LSIL_2-3-_jpg,1,0.1697399914264679
+SegFormer,LSIL_2-4-_jpg,1,0.10531022399663925
+SegFormer,LSIL_2-5-_jpg,1,0.19373436272144318
+SegFormer,LSIL_2-6-_jpg,1,0.5779303312301636
+SegFormer,LSIL_2-7-_jpg,1,0.28301095962524414
+SegFormer,LSIL_2-9-_jpg,1,0.6274492740631104
+SegFormer,LSIL_3-1-_jpg,1,0.9917420744895935
+SegFormer,LSIL_3-10-_jpg,1,0.5623340606689453
+SegFormer,LSIL_3-11-_jpg,1,0.9255326390266418
+SegFormer,LSIL_3-12-_jpg,1,0.6476801037788391
+SegFormer,LSIL_3-14-_jpg,1,0.8433715105056763
+SegFormer,LSIL_3-15-_jpg,1,0.9745242595672607
+SegFormer,LSIL_3-16-_jpg,1,0.9589532613754272
+SegFormer,LSIL_3-17-_jpg,1,0.9325393438339233
+SegFormer,LSIL_3-18-_jpg,1,0.8323843479156494
+SegFormer,LSIL_3-19-_jpg,1,0.3410082459449768
+SegFormer,LSIL_3-2-_jpg,1,0.23303574323654175
+SegFormer,LSIL_3-23-_jpg,1,0.5972549319267273
+SegFormer,LSIL_3-24-_jpg,1,0.9906923770904541
+SegFormer,LSIL_3-27-_jpg,1,0.8107131123542786
+SegFormer,LSIL_3-28-_jpg,1,0.9561107754707336
+SegFormer,LSIL_3-4-_jpg,1,0.47629624605178833
+SegFormer,LSIL_3-5-_jpg,1,0.4829343259334564
+SegFormer,LSIL_3-7-_jpg,1,0.04549784958362579
+SegFormer,LSIL_3-8-_jpg,1,0.9544611573219299
+SegFormer,LSIL_3-9-_jpg,1,0.9692498445510864
+SegFormer,LSIL_4-1-_jpg,1,0.24425794184207916
+SegFormer,LSIL_4-10-_jpg,1,0.8465116620063782
+SegFormer,LSIL_4-12-_jpg,1,0.6444687843322754
+SegFormer,LSIL_4-14-_jpg,1,0.8969237208366394
+SegFormer,LSIL_4-15-_jpg,1,0.8100257515907288
+SegFormer,LSIL_4-18-_jpg,1,0.007744232192635536
+SegFormer,LSIL_4-19-_jpg,1,0.33015310764312744
+SegFormer,LSIL_4-2-_jpg,1,0.05817258358001709
+SegFormer,LSIL_4-20-_jpg,1,0.028638489544391632
+SegFormer,LSIL_4-21-_jpg,1,0.5804821252822876
+SegFormer,LSIL_4-22-_jpg,1,0.3806253969669342
+SegFormer,LSIL_4-23-_jpg,1,0.9358842372894287
+SegFormer,LSIL_4-24-_jpg,1,0.33111515641212463
+SegFormer,LSIL_4-26-_jpg,1,0.6941860318183899
+SegFormer,LSIL_4-27-_jpg,1,0.37581703066825867
+SegFormer,LSIL_4-28-_jpg,1,0.5931804776191711
+SegFormer,LSIL_4-30-_jpg,1,0.9211836457252502
+SegFormer,LSIL_4-32-_jpg,1,0.6843968629837036
+SegFormer,LSIL_4-33-_jpg,1,0.819648265838623
+SegFormer,LSIL_4-34-_jpg,1,0.9137448072433472
+SegFormer,LSIL_4-35-_jpg,1,0.42842110991477966
+SegFormer,LSIL_4-36-_jpg,1,0.6832098960876465
+SegFormer,LSIL_4-37-_jpg,1,0.30564746260643005
+SegFormer,LSIL_4-4-_jpg,1,0.9908219575881958
+SegFormer,LSIL_4-5-_jpg,1,0.8430119156837463
+SegFormer,LSIL_4-6-_jpg,1,0.47462692856788635
+SegFormer,LSIL_4-7-_jpg,1,0.9958968758583069
+SegFormer,LSIL_4-8-_jpg,1,0.46119362115859985
+SegFormer,LSIL_4-9-_jpg,1,0.9068805575370789
+SegFormer,NL_10_-1-_jpg,0,0.009567853063344955
+SegFormer,NL_10_-11-_jpg,0,0.8934468030929565
+SegFormer,NL_10_-3-_jpg,0,0.0016214590286836028
+SegFormer,NL_10_-6-_jpg,0,0.061499614268541336
+SegFormer,NL_10_-7-_jpg,0,0.00413964968174696
+SegFormer,NL_10_-8-_jpg,0,0.11611314117908478
+SegFormer,NL_10_-9-_jpg,0,0.07118481397628784
+SegFormer,NL_11_-10-_jpg,0,0.0006745658465661108
+SegFormer,NL_11_-11-_jpg,0,0.0013497655745595694
+SegFormer,NL_11_-13-_jpg,0,0.008447881788015366
+SegFormer,NL_11_-14-_jpg,0,0.0021324169356375933
+SegFormer,NL_11_-15-_jpg,0,0.009963459335267544
+SegFormer,NL_11_-3-_jpg,0,0.0016646861331537366
+SegFormer,NL_11_-4-_jpg,0,0.0015765295829623938
+SegFormer,NL_11_-7-_jpg,0,0.0026379686314612627
+SegFormer,NL_12_-1-_jpg,0,0.09712275117635727
+SegFormer,NL_12_-10-_jpg,0,0.6412538886070251
+SegFormer,NL_12_-11-_jpg,0,0.07393383234739304
+SegFormer,NL_12_-12-_jpg,0,0.017141956835985184
+SegFormer,NL_12_-13-_jpg,0,0.07886222004890442
+SegFormer,NL_12_-14-_jpg,0,0.016937538981437683
+SegFormer,NL_12_-15-_jpg,0,0.0012871671933680773
+SegFormer,NL_12_-16-_jpg,0,0.009880186058580875
+SegFormer,NL_12_-3-_jpg,0,0.004588395822793245
+SegFormer,NL_12_-4-_jpg,0,0.004671950358897448
+SegFormer,NL_12_-5-_jpg,0,0.06547151505947113
+SegFormer,NL_12_-6-_jpg,0,0.012786506675183773
+SegFormer,NL_12_-7-_jpg,0,0.012751922942698002
+SegFormer,NL_12_-8-_jpg,0,0.21646185219287872
+SegFormer,NL_12_-9-_jpg,0,0.20887833833694458
+SegFormer,NL_13_-1-_jpg,0,0.0122980372980237
+SegFormer,NL_13_-11-_jpg,0,0.0017006848938763142
+SegFormer,NL_13_-12-_jpg,0,0.0018626735545694828
+SegFormer,NL_13_-13-_jpg,0,0.0010870055994018912
+SegFormer,NL_13_-14-_jpg,0,0.016743293032050133
+SegFormer,NL_13_-15-_jpg,0,0.0019214721396565437
+SegFormer,NL_13_-2-_jpg,0,0.0015365839935839176
+SegFormer,NL_13_-3-_jpg,0,0.017917199060320854
+SegFormer,NL_13_-6-_jpg,0,0.02739177830517292
+SegFormer,NL_13_-7-_jpg,0,0.0024310736916959286
+SegFormer,NL_13_-8-_jpg,0,0.007931793108582497
+SegFormer,NL_13_-9-_jpg,0,0.0044468240812420845
+SegFormer,NL_14_-1-_jpg,0,0.005936969071626663
+SegFormer,NL_14_-10-_jpg,0,0.3352440595626831
+SegFormer,NL_14_-11-_jpg,0,0.02461903728544712
+SegFormer,NL_14_-13-_jpg,0,0.002197724301367998
+SegFormer,NL_14_-14-_jpg,0,0.03954083099961281
+SegFormer,NL_14_-15-_jpg,0,0.0008674916462041438
+SegFormer,NL_14_-16-_jpg,0,0.03599227964878082
+SegFormer,NL_14_-17-_jpg,0,0.001824153121560812
+SegFormer,NL_14_-19-_jpg,0,0.2073802500963211
+SegFormer,NL_14_-2-_jpg,0,0.008915252983570099
+SegFormer,NL_14_-21-_jpg,0,0.0005799204809591174
+SegFormer,NL_14_-23-_jpg,0,0.3284996449947357
+SegFormer,NL_14_-24-_jpg,0,0.07383742928504944
+SegFormer,NL_14_-3-_jpg,0,0.049069009721279144
+SegFormer,NL_14_-4-_jpg,0,0.0007758302963338792
+SegFormer,NL_14_-5-_jpg,0,0.029032569378614426
+SegFormer,NL_14_-6-_jpg,0,0.1182723268866539
+SegFormer,NL_14_-7-_jpg,0,0.0012409245828166604
+SegFormer,NL_14_-9-_jpg,0,0.7414798736572266
+SegFormer,NL_15_-1-_jpg,0,0.6355764865875244
+SegFormer,NL_15_-10-_jpg,0,0.009362902492284775
+SegFormer,NL_15_-11-_jpg,0,0.6680174469947815
+SegFormer,NL_15_-13-_jpg,0,0.008319435641169548
+SegFormer,NL_15_-14-_jpg,0,0.026033567264676094
+SegFormer,NL_15_-15-_jpg,0,0.18308091163635254
+SegFormer,NL_15_-2-_jpg,0,0.7385760545730591
+SegFormer,NL_15_-4-_jpg,0,0.05836451053619385
+SegFormer,NL_15_-5-_jpg,0,0.2163817435503006
+SegFormer,NL_15_-6-_jpg,0,0.8779107332229614
+SegFormer,NL_15_-7-_jpg,0,0.015996254980564117
+SegFormer,NL_15_-8-_jpg,0,0.5641853213310242
+SegFormer,NL_15_-9-_jpg,0,0.00284336949698627
+SegFormer,NL_16_-1-_jpg,0,0.01998044177889824
+SegFormer,NL_16_-10-_jpg,0,0.0031347305048257113
+SegFormer,NL_16_-11-_jpg,0,0.006886228919029236
+SegFormer,NL_16_-12-_jpg,0,0.0024572766851633787
+SegFormer,NL_16_-13-_jpg,0,0.6218827962875366
+SegFormer,NL_16_-14-_jpg,0,0.022840695455670357
+SegFormer,NL_16_-15-_jpg,0,0.004899763967841864
+SegFormer,NL_16_-2-_jpg,0,0.027196377515792847
+SegFormer,NL_16_-3-_jpg,0,0.4104808270931244
+SegFormer,NL_16_-4-_jpg,0,0.0009454798419028521
+SegFormer,NL_16_-5-_jpg,0,0.017127299681305885
+SegFormer,NL_16_-8-_jpg,0,0.0263394583016634
+SegFormer,NL_16_-9-_jpg,0,0.8156828284263611
+SegFormer,NL_17_-1-_jpg,0,0.013342740014195442
+SegFormer,NL_17_-11-_jpg,0,0.05549028888344765
+SegFormer,NL_17_-12-_jpg,0,0.9899218082427979
+SegFormer,NL_17_-14-_jpg,0,0.06392288953065872
+SegFormer,NL_17_-15-_jpg,0,0.11746344715356827
+SegFormer,NL_17_-2-_jpg,0,0.0017285700887441635
+SegFormer,NL_17_-3-_jpg,0,0.029763778671622276
+SegFormer,NL_17_-4-_jpg,0,0.20944352447986603
+SegFormer,NL_17_-7-_jpg,0,0.37912625074386597
+SegFormer,NL_17_-9-_jpg,0,0.006399426609277725
+SegFormer,NL_18_-1-_jpg,0,0.006964918691664934
+SegFormer,NL_18_-10-_jpg,0,0.0007223570137284696
+SegFormer,NL_18_-11-_jpg,0,0.002440652810037136
+SegFormer,NL_18_-15-_jpg,0,0.005108022131025791
+SegFormer,NL_18_-16-_jpg,0,0.00223541003651917
+SegFormer,NL_18_-18-_jpg,0,0.002211192389950156
+SegFormer,NL_18_-2-_jpg,0,0.002969620283693075
+SegFormer,NL_18_-20-_jpg,0,0.0026446166448295116
+SegFormer,NL_18_-21-_jpg,0,0.020161103457212448
+SegFormer,NL_18_-3-_jpg,0,0.0019621208775788546
+SegFormer,NL_18_-4-_jpg,0,0.008434420451521873
+SegFormer,NL_18_-6-_jpg,0,0.003229333320632577
+SegFormer,NL_18_-8-_jpg,0,0.0011040900135412812
+SegFormer,NL_18_-9-_jpg,0,0.04847901687026024
+SegFormer,NL_19_-10-_jpg,0,0.0571487657725811
+SegFormer,NL_19_-2-_jpg,0,0.06001114845275879
+SegFormer,NL_19_-3-_jpg,0,0.08821805566549301
+SegFormer,NL_19_-4-_jpg,0,0.10891447961330414
+SegFormer,NL_19_-6-_jpg,0,0.0015767941949889064
+SegFormer,NL_19_-7-_jpg,0,0.004853727761656046
+SegFormer,NL_19_-8-_jpg,0,0.10463644564151764
+SegFormer,NL_19_-9-_jpg,0,0.005038673989474773
+SegFormer,NL_1_-1-_jpg,0,0.0006066517671570182
+SegFormer,NL_1_-10-_jpg,0,0.004015021026134491
+SegFormer,NL_1_-11-_jpg,0,0.001273540430702269
+SegFormer,NL_1_-12-_jpg,0,0.0017820528009906411
+SegFormer,NL_1_-14-_jpg,0,0.05452370643615723
+SegFormer,NL_1_-16-_jpg,0,0.0004538701905403286
+SegFormer,NL_1_-17-_jpg,0,0.0006430905195884407
+SegFormer,NL_1_-19-_jpg,0,0.0019622717518359423
+SegFormer,NL_1_-5-_jpg,0,0.057374704629182816
+SegFormer,NL_1_-9-_jpg,0,0.0004862775094807148
+SegFormer,NL_20_-1-_jpg,0,0.0008568616467528045
+SegFormer,NL_20_-2-_jpg,0,0.0010049305856227875
+SegFormer,NL_21_-1-_jpg,0,0.003999478183686733
+SegFormer,NL_21_-10-_jpg,0,0.0009056354174390435
+SegFormer,NL_21_-11-_jpg,0,0.0007746258052065969
+SegFormer,NL_21_-12-_jpg,0,0.0007569146109744906
+SegFormer,NL_21_-14-_jpg,0,0.000931406335439533
+SegFormer,NL_21_-15-_jpg,0,0.0015951693058013916
+SegFormer,NL_21_-2-_jpg,0,0.000897698977496475
+SegFormer,NL_21_-4-_jpg,0,0.0009582063648849726
+SegFormer,NL_21_-5-_jpg,0,0.0012450807262212038
+SegFormer,NL_21_-6-_jpg,0,0.0008392907329834998
+SegFormer,NL_21_-7-_jpg,0,0.0008732081041671336
+SegFormer,NL_21_-8-_jpg,0,0.0019206618890166283
+SegFormer,NL_21_-9-_jpg,0,0.029753204435110092
+SegFormer,NL_22_-1-_jpg,0,0.10021919012069702
+SegFormer,NL_22_-10-_jpg,0,0.0020128507167100906
+SegFormer,NL_22_-11-_jpg,0,0.0008894667844288051
+SegFormer,NL_22_-12-_jpg,0,0.001609467319212854
+SegFormer,NL_22_-14-_jpg,0,0.0018013474764302373
+SegFormer,NL_22_-15-_jpg,0,0.0022618849761784077
+SegFormer,NL_22_-3-_jpg,0,0.0042823380790650845
+SegFormer,NL_22_-4-_jpg,0,0.0006845684256404638
+SegFormer,NL_22_-6-_jpg,0,0.0008716423762962222
+SegFormer,NL_22_-7-_jpg,0,0.0008216375135816634
+SegFormer,NL_22_-8-_jpg,0,0.0017020495142787695
+SegFormer,NL_23_-4-_jpg,0,0.003165885806083679
+SegFormer,NL_23_-5-_jpg,0,0.42278364300727844
+SegFormer,NL_23_-6-_jpg,0,0.14363445341587067
+SegFormer,NL_23_-9-_jpg,0,0.05671225115656853
+SegFormer,NL_24_-1-_jpg,0,0.9971444010734558
+SegFormer,NL_24_-2-_jpg,0,0.8666444420814514
+SegFormer,NL_24_-3-_jpg,0,0.7944355607032776
+SegFormer,NL_24_-4-_jpg,0,0.015395848080515862
+SegFormer,NL_24_-5-_jpg,0,0.07205542922019958
+SegFormer,NL_24_-7-_jpg,0,0.008196157403290272
+SegFormer,NL_24_-8-_jpg,0,0.9002508521080017
+SegFormer,NL_25_-1-_jpg,0,0.0035991575568914413
+SegFormer,NL_25_-10-_jpg,0,0.009327713400125504
+SegFormer,NL_25_-6-_jpg,0,0.3384667634963989
+SegFormer,NL_25_-7-_jpg,0,0.7800313234329224
+SegFormer,NL_25_-8-_jpg,0,0.09137220680713654
+SegFormer,NL_25_-9-_jpg,0,0.4772357940673828
+SegFormer,NL_26_-1-_jpg,0,0.11429999023675919
+SegFormer,NL_26_-11-_jpg,0,0.0021945952903479338
+SegFormer,NL_26_-14-_jpg,0,0.001654717605561018
+SegFormer,NL_26_-15-_jpg,0,0.0013656612718477845
+SegFormer,NL_26_-2-_jpg,0,0.06459962576627731
+SegFormer,NL_26_-3-_jpg,0,0.0012092103715986013
+SegFormer,NL_26_-4-_jpg,0,0.0013927487889304757
+SegFormer,NL_26_-6-_jpg,0,0.004601190332323313
+SegFormer,NL_26_-7-_jpg,0,0.0011210613884031773
+SegFormer,NL_26_-8-_jpg,0,0.001331831212155521
+SegFormer,NL_27_-1-_jpg,0,0.2381453514099121
+SegFormer,NL_27_-3-_jpg,0,0.6025629639625549
+SegFormer,NL_27_-4-_jpg,0,0.10224830359220505
+SegFormer,NL_27_-5-_jpg,0,0.8293972015380859
+SegFormer,NL_28_-1-_jpg,0,0.22349679470062256
+SegFormer,NL_28_-11-_jpg,0,0.029522497206926346
+SegFormer,NL_28_-14-_jpg,0,0.06839480251073837
+SegFormer,NL_28_-2-_jpg,0,0.16810242831707
+SegFormer,NL_28_-4-_jpg,0,0.1669529676437378
+SegFormer,NL_28_-5-_jpg,0,0.1900627613067627
+SegFormer,NL_28_-6-_jpg,0,0.04611755162477493
+SegFormer,NL_28_-7-_jpg,0,0.14022229611873627
+SegFormer,NL_28_-8-_jpg,0,0.006818445865064859
+SegFormer,NL_28_-9-_jpg,0,0.025064969435334206
+SegFormer,NL_29_-10-_jpg,0,0.004279599525034428
+SegFormer,NL_29_-12-_jpg,0,0.04013752192258835
+SegFormer,NL_29_-13-_jpg,0,0.0028201318345963955
+SegFormer,NL_29_-2-_jpg,0,0.0012628397671505809
+SegFormer,NL_29_-3-_jpg,0,0.0032895016483962536
+SegFormer,NL_29_-4-_jpg,0,0.002415403723716736
+SegFormer,NL_29_-5-_jpg,0,0.005622576456516981
+SegFormer,NL_29_-6-_jpg,0,0.007741196546703577
+SegFormer,NL_29_-8-_jpg,0,0.0024990832898765802
+SegFormer,NL_29_-9-_jpg,0,0.006298762280493975
+SegFormer,NL_2_-1-_jpg,0,0.003111619735136628
+SegFormer,NL_2_-11-_jpg,0,0.0009527042857371271
+SegFormer,NL_2_-13-_jpg,0,0.0023859264329075813
+SegFormer,NL_2_-15-_jpg,0,0.002127723302692175
+SegFormer,NL_2_-2-_jpg,0,0.0006757458322681487
+SegFormer,NL_2_-20-_jpg,0,0.007126053795218468
+SegFormer,NL_2_-4-_jpg,0,0.0006774109206162393
+SegFormer,NL_2_-5-_jpg,0,0.0005649732775054872
+SegFormer,NL_2_-6-_jpg,0,0.0006652285228483379
+SegFormer,NL_2_-7-_jpg,0,0.0009336303337477148
+SegFormer,NL_30_-4-_jpg,0,0.0962534099817276
+SegFormer,NL_30_-5-_jpg,0,0.14088381826877594
+SegFormer,NL_30_-6-_jpg,0,0.053468186408281326
+SegFormer,NL_30_-8-_jpg,0,0.12084096670150757
+SegFormer,NL_30_-9-_jpg,0,0.003661584574729204
+SegFormer,NL_31_-1-_jpg,0,0.010025707073509693
+SegFormer,NL_31_-2-_jpg,0,0.16967299580574036
+SegFormer,NL_31_-3-_jpg,0,0.0055670603178441525
+SegFormer,NL_32_-1-_jpg,0,0.0009496244019828737
+SegFormer,NL_32_-10-_jpg,0,0.0008947201422415674
+SegFormer,NL_32_-11-_jpg,0,0.0010748819913715124
+SegFormer,NL_32_-14-_jpg,0,0.0005874059279449284
+SegFormer,NL_32_-15-_jpg,0,0.0011368832783773541
+SegFormer,NL_32_-3-_jpg,0,0.0009776834631338716
+SegFormer,NL_32_-4-_jpg,0,0.004868099465966225
+SegFormer,NL_32_-5-_jpg,0,0.004682400729507208
+SegFormer,NL_32_-7-_jpg,0,0.0022053616121411324
+SegFormer,NL_32_-9-_jpg,0,0.0010891614947468042
+SegFormer,NL_33_-14-_jpg,0,0.0010806511854752898
+SegFormer,NL_33_-2-_jpg,0,0.014217453077435493
+SegFormer,NL_33_-3-_jpg,0,0.004047351889312267
+SegFormer,NL_33_-4-_jpg,0,0.05993187054991722
+SegFormer,NL_33_-6-_jpg,0,0.0013288503978401423
+SegFormer,NL_33_-7-_jpg,0,0.003625912591814995
+SegFormer,NL_33_-8-_jpg,0,0.0014665719354525208
+SegFormer,NL_33_-9-_jpg,0,0.004085988737642765
+SegFormer,NL_34_-1-_jpg,0,0.0010192866902798414
+SegFormer,NL_34_-10-_jpg,0,0.0009093344560824335
+SegFormer,NL_34_-11-_jpg,0,0.030951835215091705
+SegFormer,NL_34_-12-_jpg,0,0.004590481519699097
+SegFormer,NL_34_-14-_jpg,0,0.002121157944202423
+SegFormer,NL_34_-15-_jpg,0,0.0019280366832390428
+SegFormer,NL_34_-2-_jpg,0,0.004788273014128208
+SegFormer,NL_34_-3-_jpg,0,0.001875669346190989
+SegFormer,NL_34_-4-_jpg,0,0.020803434774279594
+SegFormer,NL_34_-5-_jpg,0,0.030529124662280083
+SegFormer,NL_34_-7-_jpg,0,0.001885244157165289
+SegFormer,NL_34_-8-_jpg,0,0.16423840820789337
+SegFormer,NL_34_-9-_jpg,0,0.0031338033732026815
+SegFormer,NL_35_-1-_jpg,0,0.0007139900117181242
+SegFormer,NL_35_-10-_jpg,0,0.0012153595453128219
+SegFormer,NL_35_-12-_jpg,0,0.0008712047128938138
+SegFormer,NL_35_-13-_jpg,0,0.0025777702685445547
+SegFormer,NL_35_-14-_jpg,0,0.018337419256567955
+SegFormer,NL_35_-15-_jpg,0,0.0007318135467357934
+SegFormer,NL_35_-16-_jpg,0,0.001021760981529951
+SegFormer,NL_35_-17-_jpg,0,0.021957043558359146
+SegFormer,NL_35_-2-_jpg,0,0.04463133588433266
+SegFormer,NL_35_-5-_jpg,0,0.009355766698718071
+SegFormer,NL_35_-6-_jpg,0,0.006296017672866583
+SegFormer,NL_35_-7-_jpg,0,0.004930275026708841
+SegFormer,NL_36_-1-_jpg,0,0.0010544854449108243
+SegFormer,NL_36_-10-_jpg,0,0.005160976201295853
+SegFormer,NL_36_-12-_jpg,0,0.0013767117634415627
+SegFormer,NL_36_-13-_jpg,0,0.00422006007283926
+SegFormer,NL_36_-14-_jpg,0,0.0013652462512254715
+SegFormer,NL_36_-15-_jpg,0,0.012725570239126682
+SegFormer,NL_36_-16-_jpg,0,0.0008623332250863314
+SegFormer,NL_36_-17-_jpg,0,0.0010553122265264392
+SegFormer,NL_36_-18-_jpg,0,0.0017083532875403762
+SegFormer,NL_36_-19-_jpg,0,0.0008984516025520861
+SegFormer,NL_36_-2-_jpg,0,0.008650435134768486
+SegFormer,NL_36_-20-_jpg,0,0.0018655036110430956
+SegFormer,NL_36_-4-_jpg,0,0.0019920431077480316
+SegFormer,NL_36_-5-_jpg,0,0.02196786366403103
+SegFormer,NL_36_-9-_jpg,0,0.007814066484570503
+SegFormer,NL_37_-10-_jpg,0,0.002784044248983264
+SegFormer,NL_37_-11-_jpg,0,0.041512928903102875
+SegFormer,NL_37_-12-_jpg,0,0.05060617998242378
+SegFormer,NL_37_-13-_jpg,0,0.002614988712593913
+SegFormer,NL_37_-14-_jpg,0,0.004056529141962528
+SegFormer,NL_37_-17-_jpg,0,0.0018052223604172468
+SegFormer,NL_37_-18-_jpg,0,0.7483348250389099
+SegFormer,NL_37_-2-_jpg,0,0.027172524482011795
+SegFormer,NL_37_-3-_jpg,0,0.2103375643491745
+SegFormer,NL_37_-4-_jpg,0,0.0008075911900959909
+SegFormer,NL_37_-5-_jpg,0,0.0014906038995832205
+SegFormer,NL_37_-7-_jpg,0,0.0038821829948574305
+SegFormer,NL_37_-8-_jpg,0,0.19148576259613037
+SegFormer,NL_37_-9-_jpg,0,0.003271216992288828
+SegFormer,NL_38_-1-_jpg,0,0.03502108156681061
+SegFormer,NL_38_-10-_jpg,0,0.015445602126419544
+SegFormer,NL_38_-12-_jpg,0,0.0026786152739077806
+SegFormer,NL_38_-13-_jpg,0,0.0041658347472548485
+SegFormer,NL_38_-14-_jpg,0,0.00161473557818681
+SegFormer,NL_38_-3-_jpg,0,0.5090847611427307
+SegFormer,NL_38_-4-_jpg,0,0.31249719858169556
+SegFormer,NL_38_-6-_jpg,0,0.0030677150934934616
+SegFormer,NL_38_-7-_jpg,0,0.009787105955183506
+SegFormer,NL_38_-9-_jpg,0,0.003993295133113861
+SegFormer,NL_39_-1-_jpg,0,0.8927597999572754
+SegFormer,NL_39_-10-_jpg,0,0.941972553730011
+SegFormer,NL_39_-12-_jpg,0,0.8669321537017822
+SegFormer,NL_39_-13-_jpg,0,0.0026251033414155245
+SegFormer,NL_39_-15-_jpg,0,0.7421590089797974
+SegFormer,NL_39_-16-_jpg,0,0.7521696090698242
+SegFormer,NL_39_-2-_jpg,0,0.9988464117050171
+SegFormer,NL_39_-3-_jpg,0,0.33808305859565735
+SegFormer,NL_39_-4-_jpg,0,0.8688492774963379
+SegFormer,NL_39_-6-_jpg,0,0.5731609463691711
+SegFormer,NL_39_-8-_jpg,0,0.6106858253479004
+SegFormer,NL_3_-1-_jpg,0,0.020787449553608894
+SegFormer,NL_3_-12-_jpg,0,0.0032821695785969496
+SegFormer,NL_3_-13-_jpg,0,0.11774618923664093
+SegFormer,NL_3_-14-_jpg,0,0.17113928496837616
+SegFormer,NL_3_-15-_jpg,0,0.2956088185310364
+SegFormer,NL_3_-6-_jpg,0,0.17074966430664062
+SegFormer,NL_3_-7-_jpg,0,0.5819087624549866
+SegFormer,NL_3_-8-_jpg,0,0.0316518098115921
+SegFormer,NL_3_-9-_jpg,0,0.15045472979545593
+SegFormer,NL_40_-1-_jpg,0,0.001444972469471395
+SegFormer,NL_40_-10-_jpg,0,0.010702951811254025
+SegFormer,NL_40_-11-_jpg,0,0.02302306704223156
+SegFormer,NL_40_-12-_jpg,0,0.00973519030958414
+SegFormer,NL_40_-15-_jpg,0,0.009341388009488583
+SegFormer,NL_40_-4-_jpg,0,0.005244009662419558
+SegFormer,NL_40_-5-_jpg,0,0.011015168391168118
+SegFormer,NL_40_-6-_jpg,0,0.10478246957063675
+SegFormer,NL_40_-7-_jpg,0,0.004085402935743332
+SegFormer,NL_40_-8-_jpg,0,0.013026571832597256
+SegFormer,NL_40_-9-_jpg,0,0.020038092508912086
+SegFormer,NL_41_-1-_jpg,0,0.002517343033105135
+SegFormer,NL_41_-11-_jpg,0,0.008848343975841999
+SegFormer,NL_41_-15-_jpg,0,0.0028588029090315104
+SegFormer,NL_41_-16-_jpg,0,0.001810687710531056
+SegFormer,NL_41_-2-_jpg,0,0.0011925054714083672
+SegFormer,NL_41_-4-_jpg,0,0.001711836433969438
+SegFormer,NL_41_-5-_jpg,0,0.0025320681743323803
+SegFormer,NL_41_-6-_jpg,0,0.0016293579246848822
+SegFormer,NL_41_-7-_jpg,0,0.11883081495761871
+SegFormer,NL_41_-9-_jpg,0,0.0049368939362466335
+SegFormer,NL_42_-12-_jpg,0,0.0022953683510422707
+SegFormer,NL_42_-13-_jpg,0,0.02162782847881317
+SegFormer,NL_42_-15-_jpg,0,0.0015885949833318591
+SegFormer,NL_42_-2-_jpg,0,0.006573717575520277
+SegFormer,NL_42_-5-_jpg,0,0.003029977437108755
+SegFormer,NL_42_-6-_jpg,0,0.0015852854121476412
+SegFormer,NL_42_-8-_jpg,0,0.12077131867408752
+SegFormer,NL_42_-9-_jpg,0,0.1456625759601593
+SegFormer,NL_43_-11-_jpg,0,0.0005633019609376788
+SegFormer,NL_43_-14-_jpg,0,0.0007261420832946897
+SegFormer,NL_43_-15-_jpg,0,0.0009330658940598369
+SegFormer,NL_43_-3-_jpg,0,0.0005014186608605087
+SegFormer,NL_43_-4-_jpg,0,0.0023901397362351418
+SegFormer,NL_43_-5-_jpg,0,0.0009289985173381865
+SegFormer,NL_43_-6-_jpg,0,0.004802772309631109
+SegFormer,NL_43_-7-_jpg,0,0.030124681070446968
+SegFormer,NL_43_-8-_jpg,0,0.0006934706470929086
+SegFormer,NL_43_-9-_jpg,0,0.0006545002106577158
+SegFormer,NL_4_-2-_jpg,0,0.003922503907233477
+SegFormer,NL_4_-5-_jpg,0,0.015242137014865875
+SegFormer,NL_4_-6-_jpg,0,0.004333886317908764
+SegFormer,NL_5_-10-_jpg,0,0.0029891033191233873
+SegFormer,NL_5_-11-_jpg,0,0.0055466704070568085
+SegFormer,NL_5_-12-_jpg,0,0.0015148200327530503
+SegFormer,NL_5_-14-_jpg,0,0.0027178877498954535
+SegFormer,NL_5_-2-_jpg,0,0.005467015318572521
+SegFormer,NL_5_-3-_jpg,0,0.001584082841873169
+SegFormer,NL_5_-4-_jpg,0,0.005827269982546568
+SegFormer,NL_5_-5-_jpg,0,0.02637360990047455
+SegFormer,NL_5_-7-_jpg,0,0.019616156816482544
+SegFormer,NL_5_-8-_jpg,0,0.006481535732746124
+SegFormer,NL_5_-9-_jpg,0,0.0031407272908836603
+SegFormer,NL_6_-1-_jpg,0,0.026669152081012726
+SegFormer,NL_6_-2-_jpg,0,0.0603482685983181
+SegFormer,NL_6_-5-_jpg,0,0.007241967599838972
+SegFormer,NL_7_-1-_jpg,0,0.04513036087155342
+SegFormer,NL_7_-11-_jpg,0,0.15853862464427948
+SegFormer,NL_7_-12-_jpg,0,0.002385592320933938
+SegFormer,NL_7_-15-_jpg,0,0.25762423872947693
+SegFormer,NL_7_-16-_jpg,0,0.019211875274777412
+SegFormer,NL_7_-2-_jpg,0,0.15014082193374634
+SegFormer,NL_7_-3-_jpg,0,0.0052457028068602085
+SegFormer,NL_7_-4-_jpg,0,0.08284708857536316
+SegFormer,NL_7_-8-_jpg,0,0.1638287454843521
+SegFormer,NL_7_-9-_jpg,0,0.002091611037030816
+SegFormer,NL_8_-1-_jpg,0,0.016747206449508667
+SegFormer,NL_8_-11-_jpg,0,0.002728841034695506
+SegFormer,NL_8_-12-_jpg,0,0.0027065169997513294
+SegFormer,NL_8_-13-_jpg,0,0.0012933542020618916
+SegFormer,NL_8_-14-_jpg,0,0.0010680286213755608
+SegFormer,NL_8_-15-_jpg,0,0.002811293350532651
+SegFormer,NL_8_-2-_jpg,0,0.019238946959376335
+SegFormer,NL_8_-4-_jpg,0,0.1212865486741066
+SegFormer,NL_8_-5-_jpg,0,0.0998649150133133
+SegFormer,NL_8_-6-_jpg,0,0.004177139140665531
+SegFormer,NL_8_-7-_jpg,0,0.004161279182881117
+SegFormer,NL_8_-9-_jpg,0,0.006838646717369556
+SegFormer,NL_9_-1-_jpg,0,0.0007490679272450507
+SegFormer,NL_9_-13-_jpg,0,0.0010573462350293994
+SegFormer,NL_9_-14-_jpg,0,0.0009379147668369114
+SegFormer,NL_9_-2-_jpg,0,0.008597921580076218
+SegFormer,NL_9_-3-_jpg,0,0.000930571579374373
+SegFormer,NL_9_-4-_jpg,0,0.0016865609213709831
+SegFormer,NL_9_-7-_jpg,0,0.0008892162586562335
+SegFormer,NL_9_-9-_jpg,0,0.0028212666511535645
+SegFormer,SCC_3-11-_jpg,1,0.9941965937614441
+SegFormer,SCC_3-2-_jpg,1,0.9968786239624023
+SegFormer,SCC_3-3-_jpg,1,0.9634504914283752
+SegFormer,SCC_3-4-_jpg,1,0.9990829825401306
+SegFormer,SCC_3-5-_jpg,1,0.9959628582000732
+SegFormer,SCC_3-6-_jpg,1,0.999387264251709
+SegFormer,SCC_3-7-_jpg,1,0.9996762871742249
+SegFormer,SCC_3-9-_jpg,1,0.9512377977371216
+SegFormer,SCC_4-1-_jpg,1,0.9825366139411926
+SegFormer,SCC_4-10-_jpg,1,0.9615603089332581
+SegFormer,SCC_4-11-_jpg,1,0.9407268166542053
+SegFormer,SCC_4-12-_jpg,1,0.9870485067367554
+SegFormer,SCC_4-13-_jpg,1,0.934799313545227
+SegFormer,SCC_4-14-_jpg,1,0.9889718294143677
+SegFormer,SCC_4-15-_jpg,1,0.9974002242088318
+SegFormer,SCC_4-2-_jpg,1,0.4531264305114746
+SegFormer,SCC_4-6-_jpg,1,0.9692192077636719
+SegFormer,SCC_4-7-_jpg,1,0.9883926510810852
+SegFormer,SCC_4-8-_jpg,1,0.9958807826042175
+SegFormer,SCC_4-9-_jpg,1,0.9325845241546631
+SegFormer,scc_1-1-_jpg,1,0.7973518967628479
+SegFormer,scc_1-11-_jpg,1,0.9506850242614746
+SegFormer,scc_1-12-_jpg,1,0.8943178653717041
+SegFormer,scc_1-14-_jpg,1,0.061104048043489456
+SegFormer,scc_1-15-_jpg,1,0.6588432788848877
+SegFormer,scc_1-16-_jpg,1,0.932179868221283
+SegFormer,scc_1-17-_jpg,1,0.992510199546814
+SegFormer,scc_1-19-_jpg,1,0.6548222899436951
+SegFormer,scc_1-2-_jpg,1,0.3157344162464142
+SegFormer,scc_1-20-_jpg,1,0.13280494511127472
+SegFormer,scc_1-21-_jpg,1,0.5346396565437317
+SegFormer,scc_1-3-_jpg,1,0.6367135047912598
+SegFormer,scc_1-4-_jpg,1,0.2822963297367096
+SegFormer,scc_1-5-_jpg,1,0.25266605615615845
+SegFormer,scc_1-6-_jpg,1,0.704971194267273
+SegFormer,scc_1-7-_jpg,1,0.8897726535797119
+SegFormer,scc_1-8-_jpg,1,0.6644566655158997
+SegFormer,scc_1-9-_jpg,1,0.14936083555221558
+SegFormer,scc_2-10-_jpg,1,0.9994063377380371
+SegFormer,scc_2-11-_jpg,1,0.9985710978507996
+SegFormer,scc_2-13-_jpg,1,0.9979669451713562
+SegFormer,scc_2-14-_jpg,1,0.9993858337402344
+SegFormer,scc_2-15-_jpg,1,0.9997997283935547
+SegFormer,scc_2-16-_jpg,1,0.9992907643318176
+SegFormer,scc_2-18-_jpg,1,0.9921665191650391
+SegFormer,scc_2-19-_jpg,1,0.99742591381073
+SegFormer,scc_2-20-_jpg,1,0.9982202649116516
+SegFormer,scc_2-21-_jpg,1,0.9996704459190369
+SegFormer,scc_2-24-_jpg,1,0.9968884587287903
+SegFormer,scc_2-3-_jpg,1,0.9996044039726257
+SegFormer,scc_2-4-_jpg,1,0.9990221858024597
+SegFormer,scc_2-5-_jpg,1,0.9997650980949402
+SegFormer,scc_2-6-_jpg,1,0.9978920817375183
+SegFormer,scc_2-7-_jpg,1,0.9964327812194824
+SegFormer,scc_2-8-_jpg,1,0.9998669624328613
+SegFormer,HSIL_1-10-_jpg,1,0.6282888650894165
+SegFormer,HSIL_1-4-_jpg,1,0.9475396871566772
+SegFormer,HSIL_10-10-_jpg,1,0.9812476634979248
+SegFormer,HSIL_10-13-_jpg,1,0.9915171265602112
+SegFormer,HSIL_10-19-_jpg,1,0.9774952530860901
+SegFormer,HSIL_10-5-_jpg,1,0.9945734143257141
+SegFormer,HSIL_10-9-_jpg,1,0.9953612089157104
+SegFormer,HSIL_2-13-1-_jpg,1,0.9816209077835083
+SegFormer,HSIL_2-15-1-_jpg,1,0.920863687992096
+SegFormer,HSIL_2-16-1-_jpg,1,0.9901942014694214
+SegFormer,HSIL_2-18-_jpg,1,0.8834992051124573
+SegFormer,HSIL_2-20-1-_jpg,1,0.9986817836761475
+SegFormer,HSIL_3-1-_jpg,1,0.889372706413269
+SegFormer,HSIL_4-16-_jpg,1,0.993787407875061
+SegFormer,HSIL_4-2-_jpg,1,0.7332670092582703
+SegFormer,HSIL_4-9-_jpg,1,0.9234200119972229
+SegFormer,HSIL_5-2-_jpg,1,0.9720198512077332
+SegFormer,HSIL_5-20-_jpg,1,0.9968689680099487
+SegFormer,HSIL_5-23-_jpg,1,0.9931585192680359
+SegFormer,HSIL_6-11-_jpg,1,0.33741137385368347
+SegFormer,HSIL_6-19-_jpg,1,0.9926092028617859
+SegFormer,HSIL_6-21-_jpg,1,0.707993745803833
+SegFormer,HSIL_6-22-_jpg,1,0.32203713059425354
+SegFormer,HSIL_6-23-_jpg,1,0.9813449382781982
+SegFormer,HSIL_6-27-_jpg,1,0.6220453977584839
+SegFormer,HSIL_6-5-_jpg,1,0.6608737707138062
+SegFormer,HSIL_7-11-_jpg,1,0.9978188872337341
+SegFormer,HSIL_7-15-_jpg,1,0.9990332722663879
+SegFormer,HSIL_8-3-_jpg,1,0.9967664480209351
+SegFormer,HSIL_8-4-_jpg,1,0.27840274572372437
+SegFormer,LSIL_1-13-_jpg,1,0.700534462928772
+SegFormer,LSIL_1-18-_jpg,1,0.13532063364982605
+SegFormer,LSIL_1-7-_jpg,1,0.3695918321609497
+SegFormer,LSIL_1-9-_jpg,1,0.5302801132202148
+SegFormer,LSIL_2-12-_jpg,1,0.8722147941589355
+SegFormer,LSIL_2-8-_jpg,1,0.20585095882415771
+SegFormer,LSIL_3-13-_jpg,1,0.606911838054657
+SegFormer,LSIL_3-20-_jpg,1,0.8642388582229614
+SegFormer,LSIL_3-21-_jpg,1,0.9932846426963806
+SegFormer,LSIL_3-22-_jpg,1,0.9168733954429626
+SegFormer,LSIL_3-25-_jpg,1,0.6189504265785217
+SegFormer,LSIL_3-3-_jpg,1,0.17119722068309784
+SegFormer,LSIL_3-6-_jpg,1,0.32614296674728394
+SegFormer,LSIL_4-11-_jpg,1,0.0828687995672226
+SegFormer,LSIL_4-13-_jpg,1,0.05831482633948326
+SegFormer,LSIL_4-16-_jpg,1,0.8870340585708618
+SegFormer,LSIL_4-25-_jpg,1,0.1246001124382019
+SegFormer,LSIL_4-29-_jpg,1,0.6979168057441711
+SegFormer,LSIL_4-3-_jpg,1,0.012732354924082756
+SegFormer,LSIL_4-31-_jpg,1,0.30042967200279236
+SegFormer,NL_10_-10-_jpg,0,0.00797202531248331
+SegFormer,NL_10_-12-_jpg,0,0.9642837047576904
+SegFormer,NL_10_-15-_jpg,0,0.0029704910703003407
+SegFormer,NL_10_-2-_jpg,0,0.01558583602309227
+SegFormer,NL_10_-4-_jpg,0,0.011425131000578403
+SegFormer,NL_11_-1-_jpg,0,0.001634869258850813
+SegFormer,NL_11_-12-_jpg,0,0.008489284664392471
+SegFormer,NL_11_-5-_jpg,0,0.003728892421349883
+SegFormer,NL_11_-9-_jpg,0,0.0023287313524633646
+SegFormer,NL_13_-10-_jpg,0,0.0026468043215572834
+SegFormer,NL_13_-4-_jpg,0,0.6972365975379944
+SegFormer,NL_13_-5-_jpg,0,0.018829405307769775
+SegFormer,NL_14_-18-_jpg,0,0.0036865591537207365
+SegFormer,NL_14_-20-_jpg,0,0.006796380039304495
+SegFormer,NL_14_-25-_jpg,0,0.1593116670846939
+SegFormer,NL_14_-8-_jpg,0,0.053309593349695206
+SegFormer,NL_15_-3-_jpg,0,0.11862068623304367
+SegFormer,NL_16_-7-_jpg,0,0.023498473688960075
+SegFormer,NL_18_-12-_jpg,0,0.00343917403370142
+SegFormer,NL_18_-13-_jpg,1,0.0017719402676448226
+SegFormer,NL_18_-14-_jpg,0,0.002456286456435919
+SegFormer,NL_18_-17-_jpg,0,0.004020043648779392
+SegFormer,NL_18_-19-_jpg,0,0.0016233895439654589
+SegFormer,NL_18_-7-_jpg,0,0.001435140031389892
+SegFormer,NL_19_-1-_jpg,0,0.026682179421186447
+SegFormer,NL_1_-13-_jpg,0,0.000704142265021801
+SegFormer,NL_1_-15-_jpg,0,0.001356224063783884
+SegFormer,NL_1_-18-_jpg,0,0.0006410548812709749
+SegFormer,NL_1_-2-_jpg,0,0.0005571302608586848
+SegFormer,NL_1_-20-_jpg,0,0.13927260041236877
+SegFormer,NL_1_-6-_jpg,0,0.001573840156197548
+SegFormer,NL_1_-7-_jpg,0,0.0006439073476940393
+SegFormer,NL_1_-8-_jpg,0,0.0009081467287614942
+SegFormer,NL_21_-13-_jpg,0,0.0009415351087227464
+SegFormer,NL_22_-5-_jpg,0,0.061878640204668045
+SegFormer,NL_22_-9-_jpg,0,0.0014519264223054051
+SegFormer,NL_23_-1-_jpg,0,0.005776942707598209
+SegFormer,NL_23_-10-_jpg,0,0.6627581119537354
+SegFormer,NL_23_-3-_jpg,0,0.14188694953918457
+SegFormer,NL_23_-7-_jpg,0,0.3755001127719879
+SegFormer,NL_24_-9-_jpg,0,0.8759897947311401
+SegFormer,NL_25_-2-_jpg,0,0.27151715755462646
+SegFormer,NL_25_-3-_jpg,0,0.24649278819561005
+SegFormer,NL_26_-10-_jpg,0,0.0019383331527933478
+SegFormer,NL_26_-13-_jpg,0,0.004340391606092453
+SegFormer,NL_26_-5-_jpg,0,0.005746690556406975
+SegFormer,NL_27_-2-_jpg,0,0.259827196598053
+SegFormer,NL_28_-10-_jpg,0,0.027591222897171974
+SegFormer,NL_28_-13-_jpg,0,0.004414128139615059
+SegFormer,NL_28_-15-_jpg,0,0.7150124311447144
+SegFormer,NL_28_-3-_jpg,0,0.6670752763748169
+SegFormer,NL_29_-1-_jpg,0,0.010225355625152588
+SegFormer,NL_29_-11-_jpg,0,0.005362336989492178
+SegFormer,NL_29_-15-_jpg,0,0.00520341144874692
+SegFormer,NL_29_-7-_jpg,0,0.002187943086028099
+SegFormer,NL_2_-10-_jpg,0,0.0853084847331047
+SegFormer,NL_2_-14-_jpg,0,0.0008509996114298701
+SegFormer,NL_2_-16-_jpg,0,0.0012133228592574596
+SegFormer,NL_2_-17-_jpg,0,0.0006202042568475008
+SegFormer,NL_2_-18-_jpg,0,0.000716165523044765
+SegFormer,NL_2_-3-_jpg,0,0.0006958824233151972
+SegFormer,NL_2_-8-_jpg,0,0.0007666517631150782
+SegFormer,NL_2_-9-_jpg,0,0.011740831658244133
+SegFormer,NL_30_-1-_jpg,0,0.127897709608078
+SegFormer,NL_30_-10-_jpg,0,0.7422977089881897
+SegFormer,NL_30_-2-_jpg,0,0.0023427268024533987
+SegFormer,NL_30_-3-_jpg,0,0.006689334288239479
+SegFormer,NL_30_-7-_jpg,0,0.0008547615143470466
+SegFormer,NL_32_-12-_jpg,0,0.001252232352271676
+SegFormer,NL_32_-2-_jpg,0,0.002346158493310213
+SegFormer,NL_32_-6-_jpg,0,0.0037642649840563536
+SegFormer,NL_33_-10-_jpg,0,0.002739544026553631
+SegFormer,NL_33_-12-_jpg,0,0.00542491814121604
+SegFormer,NL_33_-13-_jpg,0,0.23083190619945526
+SegFormer,NL_33_-5-_jpg,0,0.0011221404420211911
+SegFormer,NL_35_-3-_jpg,0,0.0015986966900527477
+SegFormer,NL_35_-4-_jpg,0,0.0008918616222217679
+SegFormer,NL_35_-9-_jpg,0,0.01758676767349243
+SegFormer,NL_36_-3-_jpg,0,0.003288791747763753
+SegFormer,NL_36_-7-_jpg,0,0.006759847514331341
+SegFormer,NL_37_-1-_jpg,0,0.27149033546447754
+SegFormer,NL_37_-15-_jpg,0,0.004949256312102079
+SegFormer,NL_37_-6-_jpg,0,0.0032554364297538996
+SegFormer,NL_38_-11-_jpg,0,0.0037696915678679943
+SegFormer,NL_38_-15-_jpg,0,0.0019512921571731567
+SegFormer,NL_38_-16-_jpg,0,0.03443440422415733
+SegFormer,NL_38_-5-_jpg,0,0.4752540588378906
+SegFormer,NL_38_-8-_jpg,0,0.011834748089313507
+SegFormer,NL_39_-11-_jpg,0,0.7520529627799988
+SegFormer,NL_39_-14-_jpg,0,0.22086496651172638
+SegFormer,NL_39_-5-_jpg,0,0.9253275990486145
+SegFormer,NL_39_-7-_jpg,0,0.855374276638031
+SegFormer,NL_39_-9-_jpg,0,0.27309224009513855
+SegFormer,NL_3_-10-_jpg,0,0.00478323781862855
+SegFormer,NL_3_-11-_jpg,0,0.019546743482351303
+SegFormer,NL_3_-3-_jpg,0,0.0012320383684709668
+SegFormer,NL_3_-4-_jpg,0,0.004891956225037575
+SegFormer,NL_40_-13-_jpg,0,0.0512210838496685
+SegFormer,NL_40_-14-_jpg,0,0.013131207786500454
+SegFormer,NL_40_-3-_jpg,0,0.01163809560239315
+SegFormer,NL_41_-10-_jpg,0,0.0017719176830723882
+SegFormer,NL_41_-12-_jpg,0,0.001581952441483736
+SegFormer,NL_41_-13-_jpg,0,0.0008199253352358937
+SegFormer,NL_41_-14-_jpg,0,0.0008249575621448457
+SegFormer,NL_41_-3-_jpg,0,0.006811012048274279
+SegFormer,NL_41_-8-_jpg,0,0.02354106865823269
+SegFormer,NL_42_-1-_jpg,0,0.4980930984020233
+SegFormer,NL_42_-11-_jpg,0,0.03684816509485245
+SegFormer,NL_42_-14-_jpg,0,0.0010564362164586782
+SegFormer,NL_42_-17-_jpg,0,0.6144961714744568
+SegFormer,NL_42_-3-_jpg,0,0.00306042842566967
+SegFormer,NL_42_-7-_jpg,0,0.001484020845964551
+SegFormer,NL_43_-10-_jpg,0,0.000615447002928704
+SegFormer,NL_43_-12-_jpg,0,0.0015987340593710542
+SegFormer,NL_43_-13-_jpg,0,0.0033505395986139774
+SegFormer,NL_43_-2-_jpg,0,0.03291856870055199
+SegFormer,NL_4_-4-_jpg,0,0.48742398619651794
+SegFormer,NL_5_-13-_jpg,0,0.019095439463853836
+SegFormer,NL_5_-6-_jpg,0,0.05155069753527641
+SegFormer,NL_6_-3-_jpg,0,0.09819304198026657
+SegFormer,NL_6_-6-_jpg,0,0.011117739602923393
+SegFormer,NL_7_-14-_jpg,0,0.049446746706962585
+SegFormer,NL_7_-6-_jpg,0,0.005055952817201614
+SegFormer,NL_7_-7-_jpg,0,0.00306064379401505
+SegFormer,NL_8_-10-_jpg,0,0.0038965041749179363
+SegFormer,NL_8_-3-_jpg,0,0.14728328585624695
+SegFormer,NL_8_-8-_jpg,0,0.035387441515922546
+SegFormer,NL_9_-10-_jpg,0,0.0008716161246411502
+SegFormer,NL_9_-12-_jpg,0,0.0007864614017307758
+SegFormer,NL_9_-5-_jpg,0,0.0018625356024131179
+SegFormer,SCC_3-10-_jpg,1,0.992544412612915
+SegFormer,SCC_4-3-_jpg,1,0.997366189956665
+SegFormer,SCC_4-4-_jpg,1,0.9848324656486511
+SegFormer,SCC_4-5-_jpg,1,0.9930838346481323
+SegFormer,scc_1-13-_jpg,1,0.6724764704704285
+SegFormer,scc_2-1-_jpg,1,0.9996887445449829
+SegFormer,scc_2-12-_jpg,1,0.9989544153213501
+SegFormer,scc_2-17-_jpg,1,0.9987878203392029
+SegFormer,scc_2-23-_jpg,1,0.9643095135688782
+SegFormer,scc_2-27-_jpg,1,0.998481035232544
+SegFormer,scc_2-9-_jpg,1,0.9985546469688416
+U-Net++,HSIL_10-1-_jpg,1,0.15516766905784607
+U-Net++,HSIL_2-6-_jpg,1,0.9925593137741089
+U-Net++,HSIL_4-13-_jpg,1,0.35936006903648376
+U-Net++,HSIL_5-13-_jpg,1,0.9889103174209595
+U-Net++,HSIL_6-14-_jpg,1,0.6404895782470703
+U-Net++,HSIL_6-25-_jpg,1,0.9692130088806152
+U-Net++,HSIL_6-3-_jpg,1,0.9942315220832825
+U-Net++,HSIL_6-8-_jpg,1,0.9932763576507568
+U-Net++,HSIL_7-5-_jpg,1,0.9910069108009338
+U-Net++,HSIL_7-8-_jpg,1,0.9929338693618774
+U-Net++,HSIL_8-2-_jpg,1,0.8199416399002075
+U-Net++,LSIL_1-14-_jpg,1,0.0816027820110321
+U-Net++,LSIL_1-17-_jpg,1,0.057661544531583786
+U-Net++,LSIL_1-19-_jpg,1,0.06237262859940529
+U-Net++,LSIL_1-26-_jpg,1,0.015297519974410534
+U-Net++,LSIL_1-4-_jpg,1,0.01183233130723238
+U-Net++,LSIL_1-8-_jpg,1,0.009385205805301666
+U-Net++,LSIL_2-1-_jpg,1,0.9887230396270752
+U-Net++,LSIL_2-14-_jpg,1,0.7407967448234558
+U-Net++,LSIL_2-20-_jpg,1,0.996609628200531
+U-Net++,LSIL_3-26-_jpg,1,0.9648959040641785
+U-Net++,LSIL_4-17-_jpg,1,0.6929659247398376
+U-Net++,NL_10_-13-_jpg,0,0.41207554936408997
+U-Net++,NL_10_-14-_jpg,0,0.5363308191299438
+U-Net++,NL_10_-5-_jpg,0,0.9574963450431824
+U-Net++,NL_11_-2-_jpg,0,0.08383181691169739
+U-Net++,NL_11_-6-_jpg,0,0.005028981249779463
+U-Net++,NL_11_-8-_jpg,0,0.20121444761753082
+U-Net++,NL_12_-2-_jpg,0,0.3334759473800659
+U-Net++,NL_14_-12-_jpg,0,0.08848463743925095
+U-Net++,NL_14_-22-_jpg,0,0.6716058850288391
+U-Net++,NL_15_-12-_jpg,0,0.5280318856239319
+U-Net++,NL_16_-6-_jpg,0,0.024356205016374588
+U-Net++,NL_17_-10-_jpg,0,0.008065328001976013
+U-Net++,NL_17_-13-_jpg,0,0.023567408323287964
+U-Net++,NL_17_-5-_jpg,0,0.01144219096750021
+U-Net++,NL_17_-6-_jpg,0,0.007174172904342413
+U-Net++,NL_17_-8-_jpg,0,0.006883534602820873
+U-Net++,NL_18_-5-_jpg,0,0.016893165186047554
+U-Net++,NL_19_-5-_jpg,0,0.004232111386954784
+U-Net++,NL_1_-4-_jpg,0,0.0037595629692077637
+U-Net++,NL_21_-3-_jpg,0,0.0044669779017567635
+U-Net++,NL_22_-13-_jpg,0,0.005154126789420843
+U-Net++,NL_22_-2-_jpg,0,0.004866839852184057
+U-Net++,NL_23_-2-_jpg,0,0.07238037139177322
+U-Net++,NL_23_-8-_jpg,0,0.22784844040870667
+U-Net++,NL_24_-10-_jpg,0,0.5471459627151489
+U-Net++,NL_24_-6-_jpg,0,0.889133632183075
+U-Net++,NL_25_-4-_jpg,0,0.9328181147575378
+U-Net++,NL_25_-5-_jpg,0,0.8015434741973877
+U-Net++,NL_26_-12-_jpg,0,0.004209669306874275
+U-Net++,NL_26_-9-_jpg,0,0.004365689121186733
+U-Net++,NL_28_-12-_jpg,0,0.03351171314716339
+U-Net++,NL_29_-14-_jpg,0,0.1758125275373459
+U-Net++,NL_2_-12-_jpg,0,0.004049461800605059
+U-Net++,NL_2_-19-_jpg,0,0.004279760178178549
+U-Net++,NL_31_-4-_jpg,0,0.9066014885902405
+U-Net++,NL_31_-5-_jpg,0,0.3940712511539459
+U-Net++,NL_32_-13-_jpg,0,0.0050772326067090034
+U-Net++,NL_32_-8-_jpg,0,0.0055855331011116505
+U-Net++,NL_33_-1-_jpg,0,0.004506505094468594
+U-Net++,NL_33_-11-_jpg,0,0.0038983032573014498
+U-Net++,NL_33_-15-_jpg,0,0.004821764770895243
+U-Net++,NL_34_-13-_jpg,0,0.003937030676752329
+U-Net++,NL_34_-6-_jpg,0,0.006652165204286575
+U-Net++,NL_35_-11-_jpg,0,0.004653655458241701
+U-Net++,NL_35_-8-_jpg,0,0.07277074456214905
+U-Net++,NL_36_-11-_jpg,0,0.006303229369223118
+U-Net++,NL_36_-6-_jpg,0,0.006866495590656996
+U-Net++,NL_36_-8-_jpg,0,0.005197790451347828
+U-Net++,NL_37_-16-_jpg,0,0.0063835927285254
+U-Net++,NL_38_-2-_jpg,0,0.7444615960121155
+U-Net++,NL_3_-2-_jpg,0,0.005813616327941418
+U-Net++,NL_3_-5-_jpg,0,0.07298894226551056
+U-Net++,NL_40_-2-_jpg,0,0.019830934703350067
+U-Net++,NL_42_-10-_jpg,0,0.8204038143157959
+U-Net++,NL_42_-16-_jpg,0,0.007569720037281513
+U-Net++,NL_42_-4-_jpg,0,0.008557996712625027
+U-Net++,NL_43_-1-_jpg,0,0.01110023446381092
+U-Net++,NL_4_-1-_jpg,0,0.6590697169303894
+U-Net++,NL_4_-3-_jpg,0,0.2494061440229416
+U-Net++,NL_5_-1-_jpg,0,0.031187137588858604
+U-Net++,NL_6_-4-_jpg,0,0.00861586444079876
+U-Net++,NL_7_-10-_jpg,0,0.005368096753954887
+U-Net++,NL_7_-13-_jpg,0,0.018034417182207108
+U-Net++,NL_7_-5-_jpg,0,0.008834722451865673
+U-Net++,NL_9_-11-_jpg,0,0.004611142911016941
+U-Net++,NL_9_-6-_jpg,0,0.004809535574167967
+U-Net++,NL_9_-8-_jpg,0,0.0048189726658165455
+U-Net++,SCC_3-1-_jpg,1,0.44752877950668335
+U-Net++,SCC_3-8-_jpg,1,0.011700885370373726
+U-Net++,scc_1-10-_jpg,1,0.7539892792701721
+U-Net++,scc_1-18-_jpg,1,0.9840373992919922
+U-Net++,scc_2-2-_jpg,1,0.9820475578308105
+U-Net++,scc_2-22-_jpg,1,0.99730384349823
+U-Net++,scc_2-25-_jpg,1,0.9723042845726013
+U-Net++,scc_2-26-_jpg,1,0.9920322895050049
+U-Net++,HSIL_1-1-_jpg,1,0.997986912727356
+U-Net++,HSIL_1-11-_jpg,1,0.4675510823726654
+U-Net++,HSIL_1-12-_jpg,1,0.9970149993896484
+U-Net++,HSIL_1-13-_jpg,1,0.9975894689559937
+U-Net++,HSIL_1-14-_jpg,1,0.9873257875442505
+U-Net++,HSIL_1-15-_jpg,1,0.9949618577957153
+U-Net++,HSIL_1-2-_jpg,1,0.9787915349006653
+U-Net++,HSIL_1-3-_jpg,1,0.9890401363372803
+U-Net++,HSIL_1-5-_jpg,1,0.9932150840759277
+U-Net++,HSIL_1-6-_jpg,1,0.9846031069755554
+U-Net++,HSIL_1-7-_jpg,1,0.9960297346115112
+U-Net++,HSIL_1-8-_jpg,1,0.9831146001815796
+U-Net++,HSIL_1-9-_jpg,1,0.9938578009605408
+U-Net++,HSIL_10-11-_jpg,1,0.909034788608551
+U-Net++,HSIL_10-12-_jpg,1,0.9897239804267883
+U-Net++,HSIL_10-14-_jpg,1,0.9124962687492371
+U-Net++,HSIL_10-15-_jpg,1,0.9949348568916321
+U-Net++,HSIL_10-16-_jpg,1,0.3320115804672241
+U-Net++,HSIL_10-17-_jpg,1,0.33123698830604553
+U-Net++,HSIL_10-18-_jpg,1,0.035932883620262146
+U-Net++,HSIL_10-2-_jpg,1,0.5722893476486206
+U-Net++,HSIL_10-3-_jpg,1,0.967373251914978
+U-Net++,HSIL_10-4-_jpg,1,0.848198413848877
+U-Net++,HSIL_10-6-_jpg,1,0.9919164180755615
+U-Net++,HSIL_10-7-_jpg,1,0.42455267906188965
+U-Net++,HSIL_10-8-_jpg,1,0.27602922916412354
+U-Net++,HSIL_2-1-_jpg,1,0.7845625281333923
+U-Net++,HSIL_2-10-_jpg,1,0.6523196697235107
+U-Net++,HSIL_2-11-1-_jpg,1,0.9539231061935425
+U-Net++,HSIL_2-12-1-_jpg,1,0.5592567920684814
+U-Net++,HSIL_2-14-1-_jpg,1,0.6542811393737793
+U-Net++,HSIL_2-17-1-_jpg,1,0.9886243343353271
+U-Net++,HSIL_2-19-1-_jpg,1,0.14096365869045258
+U-Net++,HSIL_2-2-_jpg,1,0.9618943929672241
+U-Net++,HSIL_2-3-_jpg,1,0.30963900685310364
+U-Net++,HSIL_2-4-_jpg,1,0.9514241218566895
+U-Net++,HSIL_2-5-_jpg,1,0.981472909450531
+U-Net++,HSIL_2-7-_jpg,1,0.2633103132247925
+U-Net++,HSIL_2-8-_jpg,1,0.9662785530090332
+U-Net++,HSIL_2-9-_jpg,1,0.014620878733694553
+U-Net++,HSIL_3-2-_jpg,1,0.6200445294380188
+U-Net++,HSIL_3-3-_jpg,1,0.3168163299560547
+U-Net++,HSIL_3-4-_jpg,1,0.45661211013793945
+U-Net++,HSIL_3-5-_jpg,1,0.24986496567726135
+U-Net++,HSIL_4-1-_jpg,1,0.9804837107658386
+U-Net++,HSIL_4-10-_jpg,1,0.25757524371147156
+U-Net++,HSIL_4-11-_jpg,1,0.6035710573196411
+U-Net++,HSIL_4-12-_jpg,1,0.47063353657722473
+U-Net++,HSIL_4-14-_jpg,1,0.954807460308075
+U-Net++,HSIL_4-15-_jpg,1,0.9805496335029602
+U-Net++,HSIL_4-17-_jpg,1,0.9973616600036621
+U-Net++,HSIL_4-3-_jpg,1,0.9344602227210999
+U-Net++,HSIL_4-4-_jpg,1,0.2604184150695801
+U-Net++,HSIL_4-5-_jpg,1,0.8912249803543091
+U-Net++,HSIL_4-6-_jpg,1,0.09715147316455841
+U-Net++,HSIL_4-7-_jpg,1,0.24841320514678955
+U-Net++,HSIL_4-8-_jpg,1,0.7836482524871826
+U-Net++,HSIL_5-1-_jpg,1,0.9876163005828857
+U-Net++,HSIL_5-10-_jpg,1,0.9936410784721375
+U-Net++,HSIL_5-11-_jpg,1,0.9912343621253967
+U-Net++,HSIL_5-12-_jpg,1,0.9953034520149231
+U-Net++,HSIL_5-14-_jpg,1,0.9959338903427124
+U-Net++,HSIL_5-15-_jpg,1,0.9971332550048828
+U-Net++,HSIL_5-16-_jpg,1,0.9964829087257385
+U-Net++,HSIL_5-17-_jpg,1,0.9890979528427124
+U-Net++,HSIL_5-18-_jpg,1,0.9726455211639404
+U-Net++,HSIL_5-19-_jpg,1,0.9914167523384094
+U-Net++,HSIL_5-21-_jpg,1,0.9817629456520081
+U-Net++,HSIL_5-22-_jpg,1,0.9939319491386414
+U-Net++,HSIL_5-3-_jpg,1,0.9858730435371399
+U-Net++,HSIL_5-4-_jpg,1,0.9937600493431091
+U-Net++,HSIL_5-5-_jpg,1,0.9889293313026428
+U-Net++,HSIL_5-6-_jpg,1,0.9827813506126404
+U-Net++,HSIL_5-7-_jpg,1,0.9965034127235413
+U-Net++,HSIL_5-8-_jpg,1,0.990756630897522
+U-Net++,HSIL_5-9-_jpg,1,0.9734299778938293
+U-Net++,HSIL_6-1-_jpg,1,0.6243258118629456
+U-Net++,HSIL_6-10-_jpg,1,0.9295744299888611
+U-Net++,HSIL_6-12-_jpg,1,0.665779709815979
+U-Net++,HSIL_6-13-_jpg,1,0.6595643758773804
+U-Net++,HSIL_6-15-_jpg,1,0.6075214743614197
+U-Net++,HSIL_6-16-_jpg,1,0.9963529109954834
+U-Net++,HSIL_6-17-_jpg,1,0.8724198937416077
+U-Net++,HSIL_6-18-_jpg,1,0.9619965553283691
+U-Net++,HSIL_6-2-_jpg,1,0.9733685851097107
+U-Net++,HSIL_6-20-_jpg,1,0.9863914847373962
+U-Net++,HSIL_6-24-_jpg,1,0.9047055244445801
+U-Net++,HSIL_6-26-_jpg,1,0.9964075088500977
+U-Net++,HSIL_6-28-_jpg,1,0.9954838156700134
+U-Net++,HSIL_6-4-_jpg,1,0.7924745678901672
+U-Net++,HSIL_6-6-_jpg,1,0.9636532664299011
+U-Net++,HSIL_6-7-_jpg,1,0.9903075098991394
+U-Net++,HSIL_6-9-_jpg,1,0.3503153622150421
+U-Net++,HSIL_7-1-_jpg,1,0.9934102892875671
+U-Net++,HSIL_7-10-_jpg,1,0.9971510767936707
+U-Net++,HSIL_7-12-_jpg,1,0.9967281818389893
+U-Net++,HSIL_7-13-_jpg,1,0.9923866391181946
+U-Net++,HSIL_7-14-_jpg,1,0.9965026378631592
+U-Net++,HSIL_7-2-_jpg,1,0.9935659766197205
+U-Net++,HSIL_7-3-_jpg,1,0.9948944449424744
+U-Net++,HSIL_7-4-_jpg,1,0.9979516863822937
+U-Net++,HSIL_7-6-_jpg,1,0.9922969341278076
+U-Net++,HSIL_7-7-_jpg,1,0.995644748210907
+U-Net++,HSIL_7-9-_jpg,1,0.9959474205970764
+U-Net++,HSIL_8-1-_jpg,1,0.7979792952537537
+U-Net++,HSIL_8-10-_jpg,1,0.9707391858100891
+U-Net++,HSIL_8-11-_jpg,1,0.6192224025726318
+U-Net++,HSIL_8-12-_jpg,1,0.5455421209335327
+U-Net++,HSIL_8-13-_jpg,1,0.9781675934791565
+U-Net++,HSIL_8-14-_jpg,1,0.9708208441734314
+U-Net++,HSIL_8-5-_jpg,1,0.9967687129974365
+U-Net++,HSIL_8-6-_jpg,1,0.9846127033233643
+U-Net++,HSIL_8-7-_jpg,1,0.9931870698928833
+U-Net++,HSIL_8-8-_jpg,1,0.958594799041748
+U-Net++,HSIL_8-9-_jpg,1,0.9521597623825073
+U-Net++,HSIL_9-1-_jpg,1,0.3736601173877716
+U-Net++,HSIL_9-2-_jpg,1,0.9886444807052612
+U-Net++,HSIL_9-3-_jpg,1,0.9215666055679321
+U-Net++,HSIL_9-4-_jpg,1,0.8493562340736389
+U-Net++,HSIL_9-5-_jpg,1,0.50931715965271
+U-Net++,HSIL_9-6-_jpg,1,0.46344873309135437
+U-Net++,HSIL_9-7-_jpg,1,0.963231086730957
+U-Net++,LSIL_1-1-_jpg,1,0.014733587391674519
+U-Net++,LSIL_1-10-_jpg,1,0.028576459735631943
+U-Net++,LSIL_1-11-_jpg,1,0.2508663535118103
+U-Net++,LSIL_1-12-_jpg,1,0.06071772426366806
+U-Net++,LSIL_1-15-_jpg,1,0.013165692798793316
+U-Net++,LSIL_1-16-_jpg,1,0.010412093251943588
+U-Net++,LSIL_1-2-_jpg,1,0.008371212519705296
+U-Net++,LSIL_1-20-_jpg,1,0.03570504114031792
+U-Net++,LSIL_1-21-_jpg,1,0.01579696126282215
+U-Net++,LSIL_1-22-_jpg,1,0.03202215954661369
+U-Net++,LSIL_1-23-_jpg,1,0.3087718188762665
+U-Net++,LSIL_1-24-_jpg,1,0.32756295800209045
+U-Net++,LSIL_1-25-_jpg,1,0.1467369645833969
+U-Net++,LSIL_1-27-_jpg,1,0.5250670313835144
+U-Net++,LSIL_1-3-_jpg,1,0.05321740359067917
+U-Net++,LSIL_1-5-_jpg,1,0.680131196975708
+U-Net++,LSIL_1-6-_jpg,1,0.020004093647003174
+U-Net++,LSIL_2-10-_jpg,1,0.8792601227760315
+U-Net++,LSIL_2-11-_jpg,1,0.5537108778953552
+U-Net++,LSIL_2-13-_jpg,1,0.7356781959533691
+U-Net++,LSIL_2-15-_jpg,1,0.9490272998809814
+U-Net++,LSIL_2-16-_jpg,1,0.8590095043182373
+U-Net++,LSIL_2-17-_jpg,1,0.4831811487674713
+U-Net++,LSIL_2-18-_jpg,1,0.7984133362770081
+U-Net++,LSIL_2-19-_jpg,1,0.7274782657623291
+U-Net++,LSIL_2-2-_jpg,1,0.9432236552238464
+U-Net++,LSIL_2-21-_jpg,1,0.913427472114563
+U-Net++,LSIL_2-3-_jpg,1,0.8287122845649719
+U-Net++,LSIL_2-4-_jpg,1,0.6251519322395325
+U-Net++,LSIL_2-5-_jpg,1,0.316588819026947
+U-Net++,LSIL_2-6-_jpg,1,0.8083664178848267
+U-Net++,LSIL_2-7-_jpg,1,0.9905216693878174
+U-Net++,LSIL_2-9-_jpg,1,0.562944769859314
+U-Net++,LSIL_3-1-_jpg,1,0.9945166707038879
+U-Net++,LSIL_3-10-_jpg,1,0.9695650339126587
+U-Net++,LSIL_3-11-_jpg,1,0.9955445528030396
+U-Net++,LSIL_3-12-_jpg,1,0.974175214767456
+U-Net++,LSIL_3-14-_jpg,1,0.9964410662651062
+U-Net++,LSIL_3-15-_jpg,1,0.994042158126831
+U-Net++,LSIL_3-16-_jpg,1,0.9640573263168335
+U-Net++,LSIL_3-17-_jpg,1,0.9766267538070679
+U-Net++,LSIL_3-18-_jpg,1,0.9625459909439087
+U-Net++,LSIL_3-19-_jpg,1,0.7863172888755798
+U-Net++,LSIL_3-2-_jpg,1,0.9864069223403931
+U-Net++,LSIL_3-23-_jpg,1,0.9836940169334412
+U-Net++,LSIL_3-24-_jpg,1,0.9501878619194031
+U-Net++,LSIL_3-27-_jpg,1,0.9967089891433716
+U-Net++,LSIL_3-28-_jpg,1,0.9893386960029602
+U-Net++,LSIL_3-4-_jpg,1,0.9250937104225159
+U-Net++,LSIL_3-5-_jpg,1,0.7172309756278992
+U-Net++,LSIL_3-7-_jpg,1,0.7521342039108276
+U-Net++,LSIL_3-8-_jpg,1,0.9969965815544128
+U-Net++,LSIL_3-9-_jpg,1,0.9682909250259399
+U-Net++,LSIL_4-1-_jpg,1,0.39485040307044983
+U-Net++,LSIL_4-10-_jpg,1,0.6538208723068237
+U-Net++,LSIL_4-12-_jpg,1,0.7259542942047119
+U-Net++,LSIL_4-14-_jpg,1,0.30865049362182617
+U-Net++,LSIL_4-15-_jpg,1,0.9705908894538879
+U-Net++,LSIL_4-18-_jpg,1,0.01362474076449871
+U-Net++,LSIL_4-19-_jpg,1,0.021998576819896698
+U-Net++,LSIL_4-2-_jpg,1,0.33754560351371765
+U-Net++,LSIL_4-20-_jpg,1,0.007035667542368174
+U-Net++,LSIL_4-21-_jpg,1,0.8039710521697998
+U-Net++,LSIL_4-22-_jpg,1,0.90483158826828
+U-Net++,LSIL_4-23-_jpg,1,0.9803884029388428
+U-Net++,LSIL_4-24-_jpg,1,0.4398324489593506
+U-Net++,LSIL_4-26-_jpg,1,0.6546206474304199
+U-Net++,LSIL_4-27-_jpg,1,0.8675770163536072
+U-Net++,LSIL_4-28-_jpg,1,0.19014865159988403
+U-Net++,LSIL_4-30-_jpg,1,0.6405940651893616
+U-Net++,LSIL_4-32-_jpg,1,0.2817746698856354
+U-Net++,LSIL_4-33-_jpg,1,0.9815084338188171
+U-Net++,LSIL_4-34-_jpg,1,0.8146300911903381
+U-Net++,LSIL_4-35-_jpg,1,0.04308484494686127
+U-Net++,LSIL_4-36-_jpg,1,0.10555396229028702
+U-Net++,LSIL_4-37-_jpg,1,0.8154997825622559
+U-Net++,LSIL_4-4-_jpg,1,0.9838563203811646
+U-Net++,LSIL_4-5-_jpg,1,0.03101387247443199
+U-Net++,LSIL_4-6-_jpg,1,0.9625822901725769
+U-Net++,LSIL_4-7-_jpg,1,0.9826958775520325
+U-Net++,LSIL_4-8-_jpg,1,0.7683759331703186
+U-Net++,LSIL_4-9-_jpg,1,0.9577373266220093
+U-Net++,NL_10_-1-_jpg,0,0.5661070942878723
+U-Net++,NL_10_-11-_jpg,0,0.7068837285041809
+U-Net++,NL_10_-3-_jpg,0,0.41559118032455444
+U-Net++,NL_10_-6-_jpg,0,0.09527528285980225
+U-Net++,NL_10_-7-_jpg,0,0.6591240763664246
+U-Net++,NL_10_-8-_jpg,0,0.7600640654563904
+U-Net++,NL_10_-9-_jpg,0,0.3983862102031708
+U-Net++,NL_11_-10-_jpg,0,0.44539985060691833
+U-Net++,NL_11_-11-_jpg,0,0.01360545214265585
+U-Net++,NL_11_-13-_jpg,0,0.010265333577990532
+U-Net++,NL_11_-14-_jpg,0,0.028538066893815994
+U-Net++,NL_11_-15-_jpg,0,0.049386635422706604
+U-Net++,NL_11_-3-_jpg,0,0.15669547021389008
+U-Net++,NL_11_-4-_jpg,0,0.006261645816266537
+U-Net++,NL_11_-7-_jpg,0,0.014929026365280151
+U-Net++,NL_12_-1-_jpg,0,0.5154792666435242
+U-Net++,NL_12_-10-_jpg,0,0.5946656465530396
+U-Net++,NL_12_-11-_jpg,0,0.34502869844436646
+U-Net++,NL_12_-12-_jpg,0,0.3076642155647278
+U-Net++,NL_12_-13-_jpg,0,0.22110456228256226
+U-Net++,NL_12_-14-_jpg,0,0.11178181320428848
+U-Net++,NL_12_-15-_jpg,0,0.009827692992985249
+U-Net++,NL_12_-16-_jpg,0,0.24509599804878235
+U-Net++,NL_12_-3-_jpg,0,0.1929403841495514
+U-Net++,NL_12_-4-_jpg,0,0.44591057300567627
+U-Net++,NL_12_-5-_jpg,0,0.3011578321456909
+U-Net++,NL_12_-6-_jpg,0,0.616060197353363
+U-Net++,NL_12_-7-_jpg,0,0.11759812384843826
+U-Net++,NL_12_-8-_jpg,0,0.22211198508739471
+U-Net++,NL_12_-9-_jpg,0,0.2600579857826233
+U-Net++,NL_13_-1-_jpg,0,0.264875203371048
+U-Net++,NL_13_-11-_jpg,0,0.03319152817130089
+U-Net++,NL_13_-12-_jpg,0,0.039621513336896896
+U-Net++,NL_13_-13-_jpg,0,0.5289799571037292
+U-Net++,NL_13_-14-_jpg,0,0.497402548789978
+U-Net++,NL_13_-15-_jpg,0,0.7868391871452332
+U-Net++,NL_13_-2-_jpg,0,0.45391392707824707
+U-Net++,NL_13_-3-_jpg,0,0.9656680226325989
+U-Net++,NL_13_-6-_jpg,0,0.8867523074150085
+U-Net++,NL_13_-7-_jpg,0,0.016020452603697777
+U-Net++,NL_13_-8-_jpg,0,0.622323215007782
+U-Net++,NL_13_-9-_jpg,0,0.010098021477460861
+U-Net++,NL_14_-1-_jpg,0,0.012500626035034657
+U-Net++,NL_14_-10-_jpg,0,0.6346653699874878
+U-Net++,NL_14_-11-_jpg,0,0.054827526211738586
+U-Net++,NL_14_-13-_jpg,0,0.008742673322558403
+U-Net++,NL_14_-14-_jpg,0,0.0132637619972229
+U-Net++,NL_14_-15-_jpg,0,0.004576793406158686
+U-Net++,NL_14_-16-_jpg,0,0.005834200419485569
+U-Net++,NL_14_-17-_jpg,0,0.10845757275819778
+U-Net++,NL_14_-19-_jpg,0,0.11530343443155289
+U-Net++,NL_14_-2-_jpg,0,0.007266397122293711
+U-Net++,NL_14_-21-_jpg,0,0.004729200154542923
+U-Net++,NL_14_-23-_jpg,0,0.28351861238479614
+U-Net++,NL_14_-24-_jpg,0,0.26826179027557373
+U-Net++,NL_14_-3-_jpg,0,0.2902672290802002
+U-Net++,NL_14_-4-_jpg,0,0.004289359785616398
+U-Net++,NL_14_-5-_jpg,0,0.22896495461463928
+U-Net++,NL_14_-6-_jpg,0,0.07125677168369293
+U-Net++,NL_14_-7-_jpg,0,0.004409946966916323
+U-Net++,NL_14_-9-_jpg,0,0.3264561891555786
+U-Net++,NL_15_-1-_jpg,0,0.9805176258087158
+U-Net++,NL_15_-10-_jpg,0,0.26453539729118347
+U-Net++,NL_15_-11-_jpg,0,0.1365380436182022
+U-Net++,NL_15_-13-_jpg,0,0.7783088684082031
+U-Net++,NL_15_-14-_jpg,0,0.3381570279598236
+U-Net++,NL_15_-15-_jpg,0,0.889215350151062
+U-Net++,NL_15_-2-_jpg,0,0.7819197773933411
+U-Net++,NL_15_-4-_jpg,0,0.6646673083305359
+U-Net++,NL_15_-5-_jpg,0,0.9885366559028625
+U-Net++,NL_15_-6-_jpg,0,0.9656776785850525
+U-Net++,NL_15_-7-_jpg,0,0.47781842947006226
+U-Net++,NL_15_-8-_jpg,0,0.866123378276825
+U-Net++,NL_15_-9-_jpg,0,0.14196377992630005
+U-Net++,NL_16_-1-_jpg,0,0.24074877798557281
+U-Net++,NL_16_-10-_jpg,0,0.006073413882404566
+U-Net++,NL_16_-11-_jpg,0,0.007202432490885258
+U-Net++,NL_16_-12-_jpg,0,0.0490979440510273
+U-Net++,NL_16_-13-_jpg,0,0.012680280022323132
+U-Net++,NL_16_-14-_jpg,0,0.12864819169044495
+U-Net++,NL_16_-15-_jpg,0,0.01704184152185917
+U-Net++,NL_16_-2-_jpg,0,0.013984570279717445
+U-Net++,NL_16_-3-_jpg,0,0.7701364159584045
+U-Net++,NL_16_-4-_jpg,0,0.022491371259093285
+U-Net++,NL_16_-5-_jpg,0,0.07814572751522064
+U-Net++,NL_16_-8-_jpg,0,0.6345831751823425
+U-Net++,NL_16_-9-_jpg,0,0.6019312739372253
+U-Net++,NL_17_-1-_jpg,0,0.008905238471925259
+U-Net++,NL_17_-11-_jpg,0,0.005806536413729191
+U-Net++,NL_17_-12-_jpg,0,0.3992229402065277
+U-Net++,NL_17_-14-_jpg,0,0.19993282854557037
+U-Net++,NL_17_-15-_jpg,0,0.015035336837172508
+U-Net++,NL_17_-2-_jpg,0,0.005145001690834761
+U-Net++,NL_17_-3-_jpg,0,0.02673291228711605
+U-Net++,NL_17_-4-_jpg,0,0.010538080707192421
+U-Net++,NL_17_-7-_jpg,0,0.18758219480514526
+U-Net++,NL_17_-9-_jpg,0,0.005632657557725906
+U-Net++,NL_18_-1-_jpg,0,0.3003363311290741
+U-Net++,NL_18_-10-_jpg,0,0.004635454621165991
+U-Net++,NL_18_-11-_jpg,0,0.005139552988111973
+U-Net++,NL_18_-15-_jpg,0,0.008358057588338852
+U-Net++,NL_18_-16-_jpg,0,0.0061647119000554085
+U-Net++,NL_18_-18-_jpg,0,0.008808690123260021
+U-Net++,NL_18_-2-_jpg,0,0.01650937646627426
+U-Net++,NL_18_-20-_jpg,0,0.009403396397829056
+U-Net++,NL_18_-21-_jpg,0,0.006592985708266497
+U-Net++,NL_18_-3-_jpg,0,0.004616605117917061
+U-Net++,NL_18_-4-_jpg,0,0.00867486372590065
+U-Net++,NL_18_-6-_jpg,0,0.010528071783483028
+U-Net++,NL_18_-8-_jpg,0,0.00525134289637208
+U-Net++,NL_18_-9-_jpg,0,0.019237462431192398
+U-Net++,NL_19_-10-_jpg,0,0.3110445439815521
+U-Net++,NL_19_-2-_jpg,0,0.38994890451431274
+U-Net++,NL_19_-3-_jpg,0,0.035584792494773865
+U-Net++,NL_19_-4-_jpg,0,0.05486191809177399
+U-Net++,NL_19_-6-_jpg,0,0.004990703891962767
+U-Net++,NL_19_-7-_jpg,0,0.07592204958200455
+U-Net++,NL_19_-8-_jpg,0,0.016031650826334953
+U-Net++,NL_19_-9-_jpg,0,0.006832479033619165
+U-Net++,NL_1_-1-_jpg,0,0.004434180445969105
+U-Net++,NL_1_-10-_jpg,0,0.004100728314369917
+U-Net++,NL_1_-11-_jpg,0,0.00407973350957036
+U-Net++,NL_1_-12-_jpg,0,0.0051279570907354355
+U-Net++,NL_1_-14-_jpg,0,0.004095796495676041
+U-Net++,NL_1_-16-_jpg,0,0.003738658968359232
+U-Net++,NL_1_-17-_jpg,0,0.003846107516437769
+U-Net++,NL_1_-19-_jpg,0,0.003894319524988532
+U-Net++,NL_1_-5-_jpg,0,0.005584291182458401
+U-Net++,NL_1_-9-_jpg,0,0.003817040240392089
+U-Net++,NL_20_-1-_jpg,0,0.00407616700977087
+U-Net++,NL_20_-2-_jpg,0,0.022191250696778297
+U-Net++,NL_21_-1-_jpg,0,0.004807467106729746
+U-Net++,NL_21_-10-_jpg,0,0.00417108740657568
+U-Net++,NL_21_-11-_jpg,0,0.004233267158269882
+U-Net++,NL_21_-12-_jpg,0,0.004203521180897951
+U-Net++,NL_21_-14-_jpg,0,0.0042057158425450325
+U-Net++,NL_21_-15-_jpg,0,0.008426702581346035
+U-Net++,NL_21_-2-_jpg,0,0.004462710581719875
+U-Net++,NL_21_-4-_jpg,0,0.004145159386098385
+U-Net++,NL_21_-5-_jpg,0,0.0045914179645478725
+U-Net++,NL_21_-6-_jpg,0,0.00417574867606163
+U-Net++,NL_21_-7-_jpg,0,0.004816449247300625
+U-Net++,NL_21_-8-_jpg,0,0.006892727687954903
+U-Net++,NL_21_-9-_jpg,0,0.035852331668138504
+U-Net++,NL_22_-1-_jpg,0,0.21785423159599304
+U-Net++,NL_22_-10-_jpg,0,0.012992153875529766
+U-Net++,NL_22_-11-_jpg,0,0.007802060339599848
+U-Net++,NL_22_-12-_jpg,0,0.09282194077968597
+U-Net++,NL_22_-14-_jpg,0,0.005255548749119043
+U-Net++,NL_22_-15-_jpg,0,0.010874032974243164
+U-Net++,NL_22_-3-_jpg,0,0.1790442317724228
+U-Net++,NL_22_-4-_jpg,0,0.004214058630168438
+U-Net++,NL_22_-6-_jpg,0,0.005988961551338434
+U-Net++,NL_22_-7-_jpg,0,0.005702097900211811
+U-Net++,NL_22_-8-_jpg,0,0.004476449452340603
+U-Net++,NL_23_-4-_jpg,0,0.006491713225841522
+U-Net++,NL_23_-5-_jpg,0,0.44673672318458557
+U-Net++,NL_23_-6-_jpg,0,0.28154510259628296
+U-Net++,NL_23_-9-_jpg,0,0.21176357567310333
+U-Net++,NL_24_-1-_jpg,0,0.9889228343963623
+U-Net++,NL_24_-2-_jpg,0,0.9085702300071716
+U-Net++,NL_24_-3-_jpg,0,0.8168302774429321
+U-Net++,NL_24_-4-_jpg,0,0.44447609782218933
+U-Net++,NL_24_-5-_jpg,0,0.29760274291038513
+U-Net++,NL_24_-7-_jpg,0,0.8449465036392212
+U-Net++,NL_24_-8-_jpg,0,0.9203855991363525
+U-Net++,NL_25_-1-_jpg,0,0.19701293110847473
+U-Net++,NL_25_-10-_jpg,0,0.6974603533744812
+U-Net++,NL_25_-6-_jpg,0,0.9630730152130127
+U-Net++,NL_25_-7-_jpg,0,0.9543611407279968
+U-Net++,NL_25_-8-_jpg,0,0.14389169216156006
+U-Net++,NL_25_-9-_jpg,0,0.903296947479248
+U-Net++,NL_26_-1-_jpg,0,0.0049173058941960335
+U-Net++,NL_26_-11-_jpg,0,0.004567028023302555
+U-Net++,NL_26_-14-_jpg,0,0.004760049283504486
+U-Net++,NL_26_-15-_jpg,0,0.005639609880745411
+U-Net++,NL_26_-2-_jpg,0,0.008877396583557129
+U-Net++,NL_26_-3-_jpg,0,0.0042623309418559074
+U-Net++,NL_26_-4-_jpg,0,0.005293215624988079
+U-Net++,NL_26_-6-_jpg,0,0.004408514592796564
+U-Net++,NL_26_-7-_jpg,0,0.004610981792211533
+U-Net++,NL_26_-8-_jpg,0,0.006323173176497221
+U-Net++,NL_27_-1-_jpg,0,0.03448066860437393
+U-Net++,NL_27_-3-_jpg,0,0.4971593916416168
+U-Net++,NL_27_-4-_jpg,0,0.38108232617378235
+U-Net++,NL_27_-5-_jpg,0,0.326386421918869
+U-Net++,NL_28_-1-_jpg,0,0.2785625159740448
+U-Net++,NL_28_-11-_jpg,0,0.011287041008472443
+U-Net++,NL_28_-14-_jpg,0,0.0050903791561722755
+U-Net++,NL_28_-2-_jpg,0,0.007531746290624142
+U-Net++,NL_28_-4-_jpg,0,0.3065055012702942
+U-Net++,NL_28_-5-_jpg,0,0.018788764253258705
+U-Net++,NL_28_-6-_jpg,0,0.007238113787025213
+U-Net++,NL_28_-7-_jpg,0,0.07896549254655838
+U-Net++,NL_28_-8-_jpg,0,0.004595496691763401
+U-Net++,NL_28_-9-_jpg,0,0.009242774918675423
+U-Net++,NL_29_-10-_jpg,0,0.316587895154953
+U-Net++,NL_29_-12-_jpg,0,0.35931146144866943
+U-Net++,NL_29_-13-_jpg,0,0.24674858152866364
+U-Net++,NL_29_-2-_jpg,0,0.7948616147041321
+U-Net++,NL_29_-3-_jpg,0,0.9630187153816223
+U-Net++,NL_29_-4-_jpg,0,0.1875045895576477
+U-Net++,NL_29_-5-_jpg,0,0.09354964643716812
+U-Net++,NL_29_-6-_jpg,0,0.08866433799266815
+U-Net++,NL_29_-8-_jpg,0,0.433799147605896
+U-Net++,NL_29_-9-_jpg,0,0.3350474238395691
+U-Net++,NL_2_-1-_jpg,0,0.004034265875816345
+U-Net++,NL_2_-11-_jpg,0,0.004756145179271698
+U-Net++,NL_2_-13-_jpg,0,0.004511016886681318
+U-Net++,NL_2_-15-_jpg,0,0.0368749238550663
+U-Net++,NL_2_-2-_jpg,0,0.003974494058638811
+U-Net++,NL_2_-20-_jpg,0,0.006268920376896858
+U-Net++,NL_2_-4-_jpg,0,0.0038730506785213947
+U-Net++,NL_2_-5-_jpg,0,0.004042427055537701
+U-Net++,NL_2_-6-_jpg,0,0.004065408371388912
+U-Net++,NL_2_-7-_jpg,0,0.0041629658080637455
+U-Net++,NL_30_-4-_jpg,0,0.3322392404079437
+U-Net++,NL_30_-5-_jpg,0,0.013059580698609352
+U-Net++,NL_30_-6-_jpg,0,0.3708845376968384
+U-Net++,NL_30_-8-_jpg,0,0.02101953886449337
+U-Net++,NL_30_-9-_jpg,0,0.013051042333245277
+U-Net++,NL_31_-1-_jpg,0,0.11653827130794525
+U-Net++,NL_31_-2-_jpg,0,0.7383299469947815
+U-Net++,NL_31_-3-_jpg,0,0.7460187673568726
+U-Net++,NL_32_-1-_jpg,0,0.00455694692209363
+U-Net++,NL_32_-10-_jpg,0,0.006217223592102528
+U-Net++,NL_32_-11-_jpg,0,0.004295608028769493
+U-Net++,NL_32_-14-_jpg,0,0.00414196215569973
+U-Net++,NL_32_-15-_jpg,0,0.004517009947448969
+U-Net++,NL_32_-3-_jpg,0,0.004213476087898016
+U-Net++,NL_32_-4-_jpg,0,0.004168241284787655
+U-Net++,NL_32_-5-_jpg,0,0.006473851390182972
+U-Net++,NL_32_-7-_jpg,0,0.00401364965364337
+U-Net++,NL_32_-9-_jpg,0,0.007956849411129951
+U-Net++,NL_33_-14-_jpg,0,0.005648622289299965
+U-Net++,NL_33_-2-_jpg,0,0.01312373299151659
+U-Net++,NL_33_-3-_jpg,0,0.014032329432666302
+U-Net++,NL_33_-4-_jpg,0,0.005141507834196091
+U-Net++,NL_33_-6-_jpg,0,0.003918408416211605
+U-Net++,NL_33_-7-_jpg,0,0.004078828729689121
+U-Net++,NL_33_-8-_jpg,0,0.0043736607767641544
+U-Net++,NL_33_-9-_jpg,0,0.004208032041788101
+U-Net++,NL_34_-1-_jpg,0,0.004614715930074453
+U-Net++,NL_34_-10-_jpg,0,0.004009985364973545
+U-Net++,NL_34_-11-_jpg,0,0.004987985827028751
+U-Net++,NL_34_-12-_jpg,0,0.004066237714141607
+U-Net++,NL_34_-14-_jpg,0,0.02192530781030655
+U-Net++,NL_34_-15-_jpg,0,0.00544587429612875
+U-Net++,NL_34_-2-_jpg,0,0.005131101701408625
+U-Net++,NL_34_-3-_jpg,0,0.43851083517074585
+U-Net++,NL_34_-4-_jpg,0,0.005645570810884237
+U-Net++,NL_34_-5-_jpg,0,0.005434434395283461
+U-Net++,NL_34_-7-_jpg,0,0.00466565927490592
+U-Net++,NL_34_-8-_jpg,0,0.8397756814956665
+U-Net++,NL_34_-9-_jpg,0,0.004189321305602789
+U-Net++,NL_35_-1-_jpg,0,0.009583435952663422
+U-Net++,NL_35_-10-_jpg,0,0.3001173436641693
+U-Net++,NL_35_-12-_jpg,0,0.009920977056026459
+U-Net++,NL_35_-13-_jpg,0,0.004072799813002348
+U-Net++,NL_35_-14-_jpg,0,0.12294329702854156
+U-Net++,NL_35_-15-_jpg,0,0.009289269335567951
+U-Net++,NL_35_-16-_jpg,0,0.004226840566843748
+U-Net++,NL_35_-17-_jpg,0,0.07784953713417053
+U-Net++,NL_35_-2-_jpg,0,0.005737903993576765
+U-Net++,NL_35_-5-_jpg,0,0.06579678505659103
+U-Net++,NL_35_-6-_jpg,0,0.0052774157375097275
+U-Net++,NL_35_-7-_jpg,0,0.3605096936225891
+U-Net++,NL_36_-1-_jpg,0,0.005316456779837608
+U-Net++,NL_36_-10-_jpg,0,0.23645730316638947
+U-Net++,NL_36_-12-_jpg,0,0.004935947246849537
+U-Net++,NL_36_-13-_jpg,0,0.005485579837113619
+U-Net++,NL_36_-14-_jpg,0,0.004491813946515322
+U-Net++,NL_36_-15-_jpg,0,0.017225608229637146
+U-Net++,NL_36_-16-_jpg,0,0.005297891795635223
+U-Net++,NL_36_-17-_jpg,0,0.007697043474763632
+U-Net++,NL_36_-18-_jpg,0,0.00619894452393055
+U-Net++,NL_36_-19-_jpg,0,0.005560265854001045
+U-Net++,NL_36_-2-_jpg,0,0.641684889793396
+U-Net++,NL_36_-20-_jpg,0,0.270963191986084
+U-Net++,NL_36_-4-_jpg,0,0.004464827477931976
+U-Net++,NL_36_-5-_jpg,0,0.5808367729187012
+U-Net++,NL_36_-9-_jpg,0,0.04315780848264694
+U-Net++,NL_37_-10-_jpg,0,0.005948376841843128
+U-Net++,NL_37_-11-_jpg,0,0.005556248128414154
+U-Net++,NL_37_-12-_jpg,0,0.6143583655357361
+U-Net++,NL_37_-13-_jpg,0,0.015569787472486496
+U-Net++,NL_37_-14-_jpg,0,0.4097467362880707
+U-Net++,NL_37_-17-_jpg,0,0.006236376240849495
+U-Net++,NL_37_-18-_jpg,0,0.961108386516571
+U-Net++,NL_37_-2-_jpg,0,0.3307895362377167
+U-Net++,NL_37_-3-_jpg,0,0.8200212717056274
+U-Net++,NL_37_-4-_jpg,0,0.007035294082015753
+U-Net++,NL_37_-5-_jpg,0,0.004090282134711742
+U-Net++,NL_37_-7-_jpg,0,0.33536243438720703
+U-Net++,NL_37_-8-_jpg,0,0.1330568939447403
+U-Net++,NL_37_-9-_jpg,0,0.0040651713497936726
+U-Net++,NL_38_-1-_jpg,0,0.9390286803245544
+U-Net++,NL_38_-10-_jpg,0,0.37657803297042847
+U-Net++,NL_38_-12-_jpg,0,0.005286278203129768
+U-Net++,NL_38_-13-_jpg,0,0.010781929828226566
+U-Net++,NL_38_-14-_jpg,0,0.3067722022533417
+U-Net++,NL_38_-3-_jpg,0,0.9102466106414795
+U-Net++,NL_38_-4-_jpg,0,0.9503397345542908
+U-Net++,NL_38_-6-_jpg,0,0.020051104947924614
+U-Net++,NL_38_-7-_jpg,0,0.06292910873889923
+U-Net++,NL_38_-9-_jpg,0,0.16149336099624634
+U-Net++,NL_39_-1-_jpg,0,0.4724237024784088
+U-Net++,NL_39_-10-_jpg,0,0.569321870803833
+U-Net++,NL_39_-12-_jpg,0,0.0656626746058464
+U-Net++,NL_39_-13-_jpg,0,0.6304739713668823
+U-Net++,NL_39_-15-_jpg,0,0.2814159095287323
+U-Net++,NL_39_-16-_jpg,0,0.15033487975597382
+U-Net++,NL_39_-2-_jpg,0,0.9936777949333191
+U-Net++,NL_39_-3-_jpg,0,0.030491970479488373
+U-Net++,NL_39_-4-_jpg,0,0.7887457013130188
+U-Net++,NL_39_-6-_jpg,0,0.32397201657295227
+U-Net++,NL_39_-8-_jpg,0,0.5408567786216736
+U-Net++,NL_3_-1-_jpg,0,0.008908450603485107
+U-Net++,NL_3_-12-_jpg,0,0.13063840568065643
+U-Net++,NL_3_-13-_jpg,0,0.07459672540426254
+U-Net++,NL_3_-14-_jpg,0,0.013613988645374775
+U-Net++,NL_3_-15-_jpg,0,0.538374662399292
+U-Net++,NL_3_-6-_jpg,0,0.005847468972206116
+U-Net++,NL_3_-7-_jpg,0,0.14696529507637024
+U-Net++,NL_3_-8-_jpg,0,0.10164760053157806
+U-Net++,NL_3_-9-_jpg,0,0.03756595402956009
+U-Net++,NL_40_-1-_jpg,0,0.011875656433403492
+U-Net++,NL_40_-10-_jpg,0,0.006852730177342892
+U-Net++,NL_40_-11-_jpg,0,0.017033560201525688
+U-Net++,NL_40_-12-_jpg,0,0.32314154505729675
+U-Net++,NL_40_-15-_jpg,0,0.024095308035612106
+U-Net++,NL_40_-4-_jpg,0,0.48711422085762024
+U-Net++,NL_40_-5-_jpg,0,0.02375882863998413
+U-Net++,NL_40_-6-_jpg,0,0.4970528185367584
+U-Net++,NL_40_-7-_jpg,0,0.26005589962005615
+U-Net++,NL_40_-8-_jpg,0,0.008373475633561611
+U-Net++,NL_40_-9-_jpg,0,0.05034131929278374
+U-Net++,NL_41_-1-_jpg,0,0.004343187902122736
+U-Net++,NL_41_-11-_jpg,0,0.6088992953300476
+U-Net++,NL_41_-15-_jpg,0,0.03563208505511284
+U-Net++,NL_41_-16-_jpg,0,0.1267675906419754
+U-Net++,NL_41_-2-_jpg,0,0.0065072099678218365
+U-Net++,NL_41_-4-_jpg,0,0.01893468014895916
+U-Net++,NL_41_-5-_jpg,0,0.1341516226530075
+U-Net++,NL_41_-6-_jpg,0,0.0716673955321312
+U-Net++,NL_41_-7-_jpg,0,0.09000729024410248
+U-Net++,NL_41_-9-_jpg,0,0.08317180722951889
+U-Net++,NL_42_-12-_jpg,0,0.3909633457660675
+U-Net++,NL_42_-13-_jpg,0,0.02901865914463997
+U-Net++,NL_42_-15-_jpg,0,0.00576814915984869
+U-Net++,NL_42_-2-_jpg,0,0.00536515936255455
+U-Net++,NL_42_-5-_jpg,0,0.06394315510988235
+U-Net++,NL_42_-6-_jpg,0,0.00681346794590354
+U-Net++,NL_42_-8-_jpg,0,0.010104837827384472
+U-Net++,NL_42_-9-_jpg,0,0.03462899848818779
+U-Net++,NL_43_-11-_jpg,0,0.013285194523632526
+U-Net++,NL_43_-14-_jpg,0,0.0039976187981665134
+U-Net++,NL_43_-15-_jpg,0,0.029785294085741043
+U-Net++,NL_43_-3-_jpg,0,0.016402538865804672
+U-Net++,NL_43_-4-_jpg,0,0.03054937534034252
+U-Net++,NL_43_-5-_jpg,0,0.059820834547281265
+U-Net++,NL_43_-6-_jpg,0,0.00871057715266943
+U-Net++,NL_43_-7-_jpg,0,0.3225461542606354
+U-Net++,NL_43_-8-_jpg,0,0.009182849898934364
+U-Net++,NL_43_-9-_jpg,0,0.004060578532516956
+U-Net++,NL_4_-2-_jpg,0,0.03653267025947571
+U-Net++,NL_4_-5-_jpg,0,0.041764549911022186
+U-Net++,NL_4_-6-_jpg,0,0.36430850625038147
+U-Net++,NL_5_-10-_jpg,0,0.03195915371179581
+U-Net++,NL_5_-11-_jpg,0,0.010849607177078724
+U-Net++,NL_5_-12-_jpg,0,0.03910601884126663
+U-Net++,NL_5_-14-_jpg,0,0.1851867139339447
+U-Net++,NL_5_-2-_jpg,0,0.011538919061422348
+U-Net++,NL_5_-3-_jpg,0,0.020527902990579605
+U-Net++,NL_5_-4-_jpg,0,0.007832762785255909
+U-Net++,NL_5_-5-_jpg,0,0.008378949016332626
+U-Net++,NL_5_-7-_jpg,0,0.12565205991268158
+U-Net++,NL_5_-8-_jpg,0,0.06401466578245163
+U-Net++,NL_5_-9-_jpg,0,0.013745696283876896
+U-Net++,NL_6_-1-_jpg,0,0.004258798900991678
+U-Net++,NL_6_-2-_jpg,0,0.02221742644906044
+U-Net++,NL_6_-5-_jpg,0,0.017884768545627594
+U-Net++,NL_7_-1-_jpg,0,0.017067711800336838
+U-Net++,NL_7_-11-_jpg,0,0.020946456119418144
+U-Net++,NL_7_-12-_jpg,0,0.012520303949713707
+U-Net++,NL_7_-15-_jpg,0,0.15622711181640625
+U-Net++,NL_7_-16-_jpg,0,0.01132846251130104
+U-Net++,NL_7_-2-_jpg,0,0.014137553051114082
+U-Net++,NL_7_-3-_jpg,0,0.0109802121296525
+U-Net++,NL_7_-4-_jpg,0,0.012656787410378456
+U-Net++,NL_7_-8-_jpg,0,0.36205556988716125
+U-Net++,NL_7_-9-_jpg,0,0.005306513048708439
+U-Net++,NL_8_-1-_jpg,0,0.24819688498973846
+U-Net++,NL_8_-11-_jpg,0,0.008416895754635334
+U-Net++,NL_8_-12-_jpg,0,0.5015511512756348
+U-Net++,NL_8_-13-_jpg,0,0.004553625360131264
+U-Net++,NL_8_-14-_jpg,0,0.005600981414318085
+U-Net++,NL_8_-15-_jpg,0,0.17382760345935822
+U-Net++,NL_8_-2-_jpg,0,0.024755150079727173
+U-Net++,NL_8_-4-_jpg,0,0.3120000958442688
+U-Net++,NL_8_-5-_jpg,0,0.3156658113002777
+U-Net++,NL_8_-6-_jpg,0,0.022101299837231636
+U-Net++,NL_8_-7-_jpg,0,0.02283181995153427
+U-Net++,NL_8_-9-_jpg,0,0.01334121823310852
+U-Net++,NL_9_-1-_jpg,0,0.0067296321503818035
+U-Net++,NL_9_-13-_jpg,0,0.004507646430283785
+U-Net++,NL_9_-14-_jpg,0,0.005132594611495733
+U-Net++,NL_9_-2-_jpg,0,0.005369303282350302
+U-Net++,NL_9_-3-_jpg,0,0.004575187340378761
+U-Net++,NL_9_-4-_jpg,0,0.00434584217146039
+U-Net++,NL_9_-7-_jpg,0,0.0046789138577878475
+U-Net++,NL_9_-9-_jpg,0,0.0050786081701517105
+U-Net++,SCC_3-11-_jpg,1,0.9247527122497559
+U-Net++,SCC_3-2-_jpg,1,0.8580902814865112
+U-Net++,SCC_3-3-_jpg,1,0.2678951621055603
+U-Net++,SCC_3-4-_jpg,1,0.18475358188152313
+U-Net++,SCC_3-5-_jpg,1,0.07247330248355865
+U-Net++,SCC_3-6-_jpg,1,0.8882352113723755
+U-Net++,SCC_3-7-_jpg,1,0.7241970300674438
+U-Net++,SCC_3-9-_jpg,1,0.05826413631439209
+U-Net++,SCC_4-1-_jpg,1,0.28906282782554626
+U-Net++,SCC_4-10-_jpg,1,0.07352626323699951
+U-Net++,SCC_4-11-_jpg,1,0.018282821401953697
+U-Net++,SCC_4-12-_jpg,1,0.26212918758392334
+U-Net++,SCC_4-13-_jpg,1,0.730974018573761
+U-Net++,SCC_4-14-_jpg,1,0.974403440952301
+U-Net++,SCC_4-15-_jpg,1,0.36501532793045044
+U-Net++,SCC_4-2-_jpg,1,0.020023344084620476
+U-Net++,SCC_4-6-_jpg,1,0.08632710576057434
+U-Net++,SCC_4-7-_jpg,1,0.6630434393882751
+U-Net++,SCC_4-8-_jpg,1,0.33384692668914795
+U-Net++,SCC_4-9-_jpg,1,0.07505869120359421
+U-Net++,scc_1-1-_jpg,1,0.9993817806243896
+U-Net++,scc_1-11-_jpg,1,0.9870076179504395
+U-Net++,scc_1-12-_jpg,1,0.9930320978164673
+U-Net++,scc_1-14-_jpg,1,0.721589207649231
+U-Net++,scc_1-15-_jpg,1,0.9954361319541931
+U-Net++,scc_1-16-_jpg,1,0.9721478819847107
+U-Net++,scc_1-17-_jpg,1,0.9293973445892334
+U-Net++,scc_1-19-_jpg,1,0.9137220978736877
+U-Net++,scc_1-2-_jpg,1,0.9689171314239502
+U-Net++,scc_1-20-_jpg,1,0.414972722530365
+U-Net++,scc_1-21-_jpg,1,0.9545421004295349
+U-Net++,scc_1-3-_jpg,1,0.9741799235343933
+U-Net++,scc_1-4-_jpg,1,0.9920349717140198
+U-Net++,scc_1-5-_jpg,1,0.7706233859062195
+U-Net++,scc_1-6-_jpg,1,0.8451703190803528
+U-Net++,scc_1-7-_jpg,1,0.9958218336105347
+U-Net++,scc_1-8-_jpg,1,0.9246752858161926
+U-Net++,scc_1-9-_jpg,1,0.933426022529602
+U-Net++,scc_2-10-_jpg,1,0.9773539900779724
+U-Net++,scc_2-11-_jpg,1,0.9834330081939697
+U-Net++,scc_2-13-_jpg,1,0.26475897431373596
+U-Net++,scc_2-14-_jpg,1,0.9950925707817078
+U-Net++,scc_2-15-_jpg,1,0.9952652454376221
+U-Net++,scc_2-16-_jpg,1,0.9914810061454773
+U-Net++,scc_2-18-_jpg,1,0.9668413400650024
+U-Net++,scc_2-19-_jpg,1,0.984862208366394
+U-Net++,scc_2-20-_jpg,1,0.9852684140205383
+U-Net++,scc_2-21-_jpg,1,0.9939135909080505
+U-Net++,scc_2-24-_jpg,1,0.8271068334579468
+U-Net++,scc_2-3-_jpg,1,0.9959006905555725
+U-Net++,scc_2-4-_jpg,1,0.9920532703399658
+U-Net++,scc_2-5-_jpg,1,0.9951412677764893
+U-Net++,scc_2-6-_jpg,1,0.9916138052940369
+U-Net++,scc_2-7-_jpg,1,0.9939945936203003
+U-Net++,scc_2-8-_jpg,1,0.9989144802093506
+U-Net++,HSIL_1-10-_jpg,1,0.73475581407547
+U-Net++,HSIL_1-4-_jpg,1,0.9416444897651672
+U-Net++,HSIL_10-10-_jpg,1,0.3726428747177124
+U-Net++,HSIL_10-13-_jpg,1,0.9734153151512146
+U-Net++,HSIL_10-19-_jpg,1,0.962165117263794
+U-Net++,HSIL_10-5-_jpg,1,0.7653183937072754
+U-Net++,HSIL_10-9-_jpg,1,0.2525080740451813
+U-Net++,HSIL_2-13-1-_jpg,1,0.5991968512535095
+U-Net++,HSIL_2-15-1-_jpg,1,0.6392152905464172
+U-Net++,HSIL_2-16-1-_jpg,1,0.6368791460990906
+U-Net++,HSIL_2-18-_jpg,1,0.7417240738868713
+U-Net++,HSIL_2-20-1-_jpg,1,0.9971422553062439
+U-Net++,HSIL_3-1-_jpg,1,0.7817044854164124
+U-Net++,HSIL_4-16-_jpg,1,0.6733648180961609
+U-Net++,HSIL_4-2-_jpg,1,0.03195657953619957
+U-Net++,HSIL_4-9-_jpg,1,0.9182953834533691
+U-Net++,HSIL_5-2-_jpg,1,0.6731358766555786
+U-Net++,HSIL_5-20-_jpg,1,0.9949260950088501
+U-Net++,HSIL_5-23-_jpg,1,0.9897007942199707
+U-Net++,HSIL_6-11-_jpg,1,0.636405348777771
+U-Net++,HSIL_6-19-_jpg,1,0.7993298768997192
+U-Net++,HSIL_6-21-_jpg,1,0.2711963951587677
+U-Net++,HSIL_6-22-_jpg,1,0.3395465016365051
+U-Net++,HSIL_6-23-_jpg,1,0.8618051409721375
+U-Net++,HSIL_6-27-_jpg,1,0.3308492600917816
+U-Net++,HSIL_6-5-_jpg,1,0.9543246030807495
+U-Net++,HSIL_7-11-_jpg,1,0.9901973009109497
+U-Net++,HSIL_7-15-_jpg,1,0.9954254031181335
+U-Net++,HSIL_8-3-_jpg,1,0.9918433427810669
+U-Net++,HSIL_8-4-_jpg,1,0.9720749258995056
+U-Net++,LSIL_1-13-_jpg,1,0.028872741386294365
+U-Net++,LSIL_1-18-_jpg,1,0.1789838671684265
+U-Net++,LSIL_1-7-_jpg,1,0.10600259900093079
+U-Net++,LSIL_1-9-_jpg,1,0.21882517635822296
+U-Net++,LSIL_2-12-_jpg,1,0.9917588233947754
+U-Net++,LSIL_2-8-_jpg,1,0.9908592104911804
+U-Net++,LSIL_3-13-_jpg,1,0.7343100905418396
+U-Net++,LSIL_3-20-_jpg,1,0.5755616426467896
+U-Net++,LSIL_3-21-_jpg,1,0.9952681660652161
+U-Net++,LSIL_3-22-_jpg,1,0.9685002565383911
+U-Net++,LSIL_3-25-_jpg,1,0.19500739872455597
+U-Net++,LSIL_3-3-_jpg,1,0.4411240220069885
+U-Net++,LSIL_3-6-_jpg,1,0.9682391285896301
+U-Net++,LSIL_4-11-_jpg,1,0.2865586280822754
+U-Net++,LSIL_4-13-_jpg,1,0.6915870904922485
+U-Net++,LSIL_4-16-_jpg,1,0.08049825578927994
+U-Net++,LSIL_4-25-_jpg,1,0.04648831486701965
+U-Net++,LSIL_4-29-_jpg,1,0.9952011704444885
+U-Net++,LSIL_4-3-_jpg,1,0.009380696341395378
+U-Net++,LSIL_4-31-_jpg,1,0.5775764584541321
+U-Net++,NL_10_-10-_jpg,0,0.6047534346580505
+U-Net++,NL_10_-12-_jpg,0,0.8778110146522522
+U-Net++,NL_10_-15-_jpg,0,0.0385366789996624
+U-Net++,NL_10_-2-_jpg,0,0.4525282680988312
+U-Net++,NL_10_-4-_jpg,0,0.3395436704158783
+U-Net++,NL_11_-1-_jpg,0,0.015827979892492294
+U-Net++,NL_11_-12-_jpg,0,0.6588730216026306
+U-Net++,NL_11_-5-_jpg,0,0.008044563233852386
+U-Net++,NL_11_-9-_jpg,0,0.4301426112651825
+U-Net++,NL_13_-10-_jpg,0,0.9024543166160583
+U-Net++,NL_13_-4-_jpg,0,0.9542574882507324
+U-Net++,NL_13_-5-_jpg,0,0.8498286008834839
+U-Net++,NL_14_-18-_jpg,0,0.010024121962487698
+U-Net++,NL_14_-20-_jpg,0,0.24404305219650269
+U-Net++,NL_14_-25-_jpg,0,0.6480857133865356
+U-Net++,NL_14_-8-_jpg,0,0.006149284541606903
+U-Net++,NL_15_-3-_jpg,0,0.8120622634887695
+U-Net++,NL_16_-7-_jpg,0,0.4534960389137268
+U-Net++,NL_18_-12-_jpg,0,0.04266791045665741
+U-Net++,NL_18_-13-_jpg,1,0.00646062521263957
+U-Net++,NL_18_-14-_jpg,0,0.008882511407136917
+U-Net++,NL_18_-17-_jpg,0,0.014116540551185608
+U-Net++,NL_18_-19-_jpg,0,0.006679197307676077
+U-Net++,NL_18_-7-_jpg,0,0.006709601730108261
+U-Net++,NL_19_-1-_jpg,0,0.031421832740306854
+U-Net++,NL_1_-13-_jpg,0,0.003771166317164898
+U-Net++,NL_1_-15-_jpg,0,0.0038665805477648973
+U-Net++,NL_1_-18-_jpg,0,0.0038567788433283567
+U-Net++,NL_1_-2-_jpg,0,0.003853402566164732
+U-Net++,NL_1_-20-_jpg,0,0.0055480580776929855
+U-Net++,NL_1_-6-_jpg,0,0.6846970319747925
+U-Net++,NL_1_-7-_jpg,0,0.00375094055198133
+U-Net++,NL_1_-8-_jpg,0,0.004027920309454203
+U-Net++,NL_21_-13-_jpg,0,0.004296451807022095
+U-Net++,NL_22_-5-_jpg,0,0.6437869071960449
+U-Net++,NL_22_-9-_jpg,0,0.021088236942887306
+U-Net++,NL_23_-1-_jpg,0,0.02519999071955681
+U-Net++,NL_23_-10-_jpg,0,0.010708289220929146
+U-Net++,NL_23_-3-_jpg,0,0.027579085901379585
+U-Net++,NL_23_-7-_jpg,0,0.07283511012792587
+U-Net++,NL_24_-9-_jpg,0,0.9643721580505371
+U-Net++,NL_25_-2-_jpg,0,0.7970023155212402
+U-Net++,NL_25_-3-_jpg,0,0.9424207210540771
+U-Net++,NL_26_-10-_jpg,0,0.0046166623942554
+U-Net++,NL_26_-13-_jpg,0,0.0044716522097587585
+U-Net++,NL_26_-5-_jpg,0,0.004497961141169071
+U-Net++,NL_27_-2-_jpg,0,0.01602018065750599
+U-Net++,NL_28_-10-_jpg,0,0.004576502833515406
+U-Net++,NL_28_-13-_jpg,0,0.011102540418505669
+U-Net++,NL_28_-15-_jpg,0,0.08843515813350677
+U-Net++,NL_28_-3-_jpg,0,0.6290038228034973
+U-Net++,NL_29_-1-_jpg,0,0.39086195826530457
+U-Net++,NL_29_-11-_jpg,0,0.7720128893852234
+U-Net++,NL_29_-15-_jpg,0,0.8823168873786926
+U-Net++,NL_29_-7-_jpg,0,0.02198135107755661
+U-Net++,NL_2_-10-_jpg,0,0.11572875827550888
+U-Net++,NL_2_-14-_jpg,0,0.004011604469269514
+U-Net++,NL_2_-16-_jpg,0,0.008137750439345837
+U-Net++,NL_2_-17-_jpg,0,0.004168092273175716
+U-Net++,NL_2_-18-_jpg,0,0.00403679208829999
+U-Net++,NL_2_-3-_jpg,0,0.004367126151919365
+U-Net++,NL_2_-8-_jpg,0,0.005671270191669464
+U-Net++,NL_2_-9-_jpg,0,0.00729158753529191
+U-Net++,NL_30_-1-_jpg,0,0.04887601360678673
+U-Net++,NL_30_-10-_jpg,0,0.12422087043523788
+U-Net++,NL_30_-2-_jpg,0,0.004451357293874025
+U-Net++,NL_30_-3-_jpg,0,0.008462554775178432
+U-Net++,NL_30_-7-_jpg,0,0.003983620088547468
+U-Net++,NL_32_-12-_jpg,0,0.006635845173150301
+U-Net++,NL_32_-2-_jpg,0,0.026520177721977234
+U-Net++,NL_32_-6-_jpg,0,0.004657055251300335
+U-Net++,NL_33_-10-_jpg,0,0.005745047237724066
+U-Net++,NL_33_-12-_jpg,0,0.004243819043040276
+U-Net++,NL_33_-13-_jpg,0,0.028783567249774933
+U-Net++,NL_33_-5-_jpg,0,0.004023433197289705
+U-Net++,NL_35_-3-_jpg,0,0.02542184665799141
+U-Net++,NL_35_-4-_jpg,0,0.007552720606327057
+U-Net++,NL_35_-9-_jpg,0,0.08947969228029251
+U-Net++,NL_36_-3-_jpg,0,0.0054312231950461864
+U-Net++,NL_36_-7-_jpg,0,0.13189108669757843
+U-Net++,NL_37_-1-_jpg,0,0.4503961503505707
+U-Net++,NL_37_-15-_jpg,0,0.021782729774713516
+U-Net++,NL_37_-6-_jpg,0,0.004170776344835758
+U-Net++,NL_38_-11-_jpg,0,0.005835997872054577
+U-Net++,NL_38_-15-_jpg,0,0.005809507332742214
+U-Net++,NL_38_-16-_jpg,0,0.06828400492668152
+U-Net++,NL_38_-5-_jpg,0,0.860533595085144
+U-Net++,NL_38_-8-_jpg,0,0.04367188364267349
+U-Net++,NL_39_-11-_jpg,0,0.11656003445386887
+U-Net++,NL_39_-14-_jpg,0,0.03800322115421295
+U-Net++,NL_39_-5-_jpg,0,0.23893636465072632
+U-Net++,NL_39_-7-_jpg,0,0.647236704826355
+U-Net++,NL_39_-9-_jpg,0,0.018897954374551773
+U-Net++,NL_3_-10-_jpg,0,0.009103920310735703
+U-Net++,NL_3_-11-_jpg,0,0.008594091050326824
+U-Net++,NL_3_-3-_jpg,0,0.00454558664932847
+U-Net++,NL_3_-4-_jpg,0,0.0068237013183534145
+U-Net++,NL_40_-13-_jpg,0,0.5787069201469421
+U-Net++,NL_40_-14-_jpg,0,0.06398596614599228
+U-Net++,NL_40_-3-_jpg,0,0.23547199368476868
+U-Net++,NL_41_-10-_jpg,0,0.00547392712906003
+U-Net++,NL_41_-12-_jpg,0,0.011885728687047958
+U-Net++,NL_41_-13-_jpg,0,0.01908130943775177
+U-Net++,NL_41_-14-_jpg,0,0.009597805328667164
+U-Net++,NL_41_-3-_jpg,0,0.11291634291410446
+U-Net++,NL_41_-8-_jpg,0,0.6399683952331543
+U-Net++,NL_42_-1-_jpg,0,0.8094634413719177
+U-Net++,NL_42_-11-_jpg,0,0.01397278718650341
+U-Net++,NL_42_-14-_jpg,0,0.00436400668695569
+U-Net++,NL_42_-17-_jpg,0,0.7064279317855835
+U-Net++,NL_42_-3-_jpg,0,0.049013830721378326
+U-Net++,NL_42_-7-_jpg,0,0.008833639323711395
+U-Net++,NL_43_-10-_jpg,0,0.006963013671338558
+U-Net++,NL_43_-12-_jpg,0,0.30727916955947876
+U-Net++,NL_43_-13-_jpg,0,0.006313069257885218
+U-Net++,NL_43_-2-_jpg,0,0.005904828198254108
+U-Net++,NL_4_-4-_jpg,0,0.6514803171157837
+U-Net++,NL_5_-13-_jpg,0,0.3102198541164398
+U-Net++,NL_5_-6-_jpg,0,0.5944579243659973
+U-Net++,NL_6_-3-_jpg,0,0.18214409053325653
+U-Net++,NL_6_-6-_jpg,0,0.0040417686104774475
+U-Net++,NL_7_-14-_jpg,0,0.012977330014109612
+U-Net++,NL_7_-6-_jpg,0,0.009485259652137756
+U-Net++,NL_7_-7-_jpg,0,0.005485406145453453
+U-Net++,NL_8_-10-_jpg,0,0.008239769376814365
+U-Net++,NL_8_-3-_jpg,0,0.2625505030155182
+U-Net++,NL_8_-8-_jpg,0,0.0252753347158432
+U-Net++,NL_9_-10-_jpg,0,0.004955003038048744
+U-Net++,NL_9_-12-_jpg,0,0.004850219935178757
+U-Net++,NL_9_-5-_jpg,0,0.004539141897112131
+U-Net++,SCC_3-10-_jpg,1,0.8170973658561707
+U-Net++,SCC_4-3-_jpg,1,0.9020234942436218
+U-Net++,SCC_4-4-_jpg,1,0.33322060108184814
+U-Net++,SCC_4-5-_jpg,1,0.9891837239265442
+U-Net++,scc_1-13-_jpg,1,0.879754900932312
+U-Net++,scc_2-1-_jpg,1,0.9900330901145935
+U-Net++,scc_2-12-_jpg,1,0.9772049784660339
+U-Net++,scc_2-17-_jpg,1,0.9666433334350586
+U-Net++,scc_2-23-_jpg,1,0.9332396388053894
+U-Net++,scc_2-27-_jpg,1,0.9941392540931702
+U-Net++,scc_2-9-_jpg,1,0.9694705605506897

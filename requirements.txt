@@ -1,0 +1,17 @@
+# Unpinned dependencies; use original environment versions for exact reproduction.
+torch
+segmentation-models-pytorch
+albumentations
+opencv-python-headless
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+statsmodels
+matplotlib
+Pillow
+tqdm
+PyWavelets
+requests
+PyYAML
