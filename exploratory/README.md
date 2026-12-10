@@ -1,0 +1,2 @@
+# Historical analysis archive
+Not invoked by the manuscript notebook. The archived code may depend on the original main notebook setup or preceding zero-shot cells, and may write to historical result locations. Execute only in a separate session with an isolated copy of the project. No historical outputs are presented as independent manuscript results. A separate SIPaKMeD implementation was not found in the uploaded notebook. Earlier ablation history CSVs and root configs can be archived with the export utility.

@@ -1,0 +1,17 @@
+Model,Seed,Epochs completed,Best epoch,Best validation mDice (%),History file
+U-Net (R34),42,40,35,66.15386046663734,U_Net__R34_history.csv
+U-Net++ (R34),42,40,34,66.62824436314057,U_Net____R34_history.csv
+DeepLabV3+ (R34),42,40,33,65.07365996507212,DeepLabV3___R34_history.csv
+MA-Net (R34),42,40,32,66.7712091251502,MA_Net__R34_history.csv
+SegFormer (MiT-B2),42,40,35,68.41642021595358,SegFormer__MiT_B2_history.csv
+UPerNet (ConvNeXt-T),42,28,18,65.2359976892471,UPerNet__ConvNeXt_T_history.csv
+MTA-TransUNet,42,31,21,68.57829847695429,w_o_scSE_attention_history.csv
++ scSE attention,42,34,24,67.92980070402956,MTA_TransUNet_history.csv
+− auxiliary head,42,25,15,67.59122694194846,minus_auxiliary_head_history.csv
+− transformer encoder,42,40,32,66.40773480091664,minus_transformer_encoder_history.csv
+MTA-TransUNet,7,40,30,68.74405180809381,w_o_scSE_attention_seed7_history.csv
+MTA-TransUNet,2024,40,32,68.42436990739145,w_o_scSE_attention_seed2024_history.csv
+SegFormer,7,40,32,68.27589547691207,SegFormer__MiT_B2_seed7_history.csv
+SegFormer,2024,35,34,67.78545513035245,SegFormer__MiT_B2_seed2024_history.csv
+U-Net++,7,36,26,66.57642027753371,U_Net____R34_seed7_history.csv
+U-Net++,2024,40,32,66.9624752602548,U_Net____R34_seed2024_history.csv

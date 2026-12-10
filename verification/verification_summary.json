@@ -1,0 +1,9 @@
+{
+  "manifest_files_verified": 24,
+  "training_histories_verified": 16,
+  "evaluation_records": 72558,
+  "friedman_chi_squared": 80.07280219780205,
+  "friedman_p": 3.4512648163189383e-15,
+  "nemenyi_critical_difference": 0.8832351407472481,
+  "note": "CSV-based audit only; raw data, checkpoint binaries, timing and full pipeline execution are not verified."
+}
